@@ -1,5 +1,7 @@
 # Part 01 validation report
 
+This document preserves incremental historical validation reports. Results and environment restrictions below belong to their original Parts. For the final private delivery and later hosted/Cloud evidence, see [current release readiness](release-readiness.md) and [project handover](project-handover.md). No historical test outcome is replaced by a new claim here.
+
 Windows 11 Pro 26H2 x64, build 26300. CMake and CTest 4.3.1-msvc1, MSVC 19.52.37029, SDK 10.0.26100.0, Codex-bundled Python 3.12.14. Commands ran only in the independent laboratory workspace.
 
 | Check | Command or method | Exit | Result |

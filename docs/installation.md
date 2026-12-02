@@ -18,9 +18,9 @@ For manual builds from a source checkout the native helper is discovered under `
 
 For full validation use the [Part 10 test plan](test-plan.md). Optional Ghidra work uses Ghidra 12.2 and Temurin 25.0.5.1+2. Advanced Volatility requires a separately approved image and environment. Neither tool is a clean demo dependency.
 
-## Ubuntu 24.04 x86-64 target
+## Ubuntu 24.04 x86-64
 
-Use CPython 3.12 with venv support, CMake, Ninja and a C++17 GCC or Clang toolchain. Run `scripts/demo.sh` with an approved verified Linux wheel cache. It selects the Linux runtime and validation locks and places the native helper in the same fixed libexec directory with a Linux executable name. Linux installation and execution remain **NOT RUN**. [Platform evidence](release-readiness.md)
+Use CPython 3.12 with venv support, CMake, Ninja and a C++17 GCC or Clang toolchain. Run `scripts/demo.sh` with an approved verified Linux wheel cache. It selects the Linux runtime and validation locks and places the native helper in the same fixed libexec directory with a Linux executable name. The hosted Ubuntu 24.04 GCC Release clean installed demo passed in run [46942756267](https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46942756267); GCC/Clang core and Clang sanitizer jobs also passed. Mandatory OS-level isolation remained BLOCKED. Cloud Debian 13 is a distinct environment and its mount restrictions prevented full integration validation. [Platform evidence](release-readiness.md)
 
 For failed installation or path discovery, consult the [troubleshooting guide](troubleshooting.md).
 

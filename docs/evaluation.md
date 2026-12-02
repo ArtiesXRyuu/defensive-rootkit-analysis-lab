@@ -1,6 +1,6 @@
 # Part 10 evaluation
 
-The Windows integration is implemented. Cross-platform and security acceptance remain blocked. The release gate is closed. The [acceptance matrix](../evidence/test-reports/validation-matrix.json) records actual and outstanding checks.
+This is the historical Part 10 evaluation. Its measurements, acceptance matrix and statements about unavailable environments describe that stage, not the completed private source delivery. Later hosted Windows and Ubuntu core validation and demos passed, while mandatory OS-level isolation remains blocked. See [current release readiness](release-readiness.md). The [original acceptance matrix](../evidence/test-reports/validation-matrix.json) remains unchanged.
 
 ## Local test environment
 

@@ -1,38 +1,49 @@
 # Release readiness
 
-Release gate **CLOSED**. Part 02 remains implemented with conditional progression. V01 and V02 are BLOCKED and V03 is PASS. Part 11 documentation outcomes are evaluated separately.
+## Current status — 2026-12-02
 
-| Check | Current result | Required environment and next action | Evidence and release impact |
-| --- | --- | --- | --- |
-| Ubuntu runtime, GCC and Clang | BLOCKED | Isolated Ubuntu 24.04 x64. Run both compilers through validate.sh. | Part 10 matrix. Blocks V01. |
-| Linux CTest and dependency install | NOT RUN | Install hash-locked wheels from a verified cache and execute actual Linux CTest. | Linux locks are prepared. Blocks V01. |
-| Linux YARA-X, Sigma and installed CLI | NOT RUN | Run the core suites and demo on that host. | Windows evidence exists. Blocks cross-platform claims. |
-| Linux ASan and UBSan | BLOCKED | Run the Clang sanitized matrix job on the Linux host. | Windows ASan passed. Blocks V01. |
-| POSIX supervision | NOT VERIFIED | Exercise process groups, deadlines and child cleanup on Linux. | Windows Job Object passed. Blocks platform security validation. |
-| Windows symlink and S02 | BLOCKED | Use a test host already authorized for actual symlink creation. Run native CTest and probe_report_links.py. | Error 1314. Junction and hardlink passed. Blocks V02. |
-| OS-level network isolation | NOT VERIFIED | Run documented negative and normal workflows within an approved OS-level egress restriction. | Offline file-based runs passed. Blocks V02. |
-| Comprehensive secret scanner and Git history audit | NOT RUN | Use a trusted scanner and authorized repository history review in Part 12. | Targeted local text audit passed. Publication gate stays closed. |
-| Hosted GitHub Actions | NOT RUN | Obtain authorization for remote execution and inspect matrix evidence. | Workflow and local core checks passed. Hosted status remains unverified. |
-| CMake 3.20 Unicode path | Limitation | Use modern CMake or a separately scoped ASCII path with Ninja. | CMake 3.20.5 ASCII test passed. State limitation in installation docs. |
-| Dependency and tool signatures | Outstanding where applicable | Verify available signatures using trusted publisher keys before publication. | Archive digests were verified. Record individual signature results. |
+Development of Parts 01–12 and private GitHub source delivery are **COMPLETE** by the owner's closure decision. Application version **0.1.0** remains unreleased. The target v1.0.0 is not a certified release. **Final release gate: CLOSED.** All three PRs were merged; the delivered source snapshot is `3644a2e1642097ade4506a9c6c87f10ce9254b1d` (370 tracked files). The final Cloud branch `aeafdb5df11727e355381bbff50c752f8f07946e` had an identical tracked file tree. This is a delivery record, not a claim that all mandatory checks passed.
 
-Optional checks are tracked separately. Ghidra headless analysis passed. Ghidra GUI screenshot remains BLOCKED. Debugger is OPTIONAL NOT RUN. Advanced Volatility is OPTIONAL BLOCKED and actual execution is NOT RUN. No approved memory image or live acquisition belongs to this exercise.
+Latest completed hosted validation at this review: [46942756267](https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46942756267), PR #3 head `aeafdb5df11727e355381bbff50c752f8f07946e`. It completed **6/7 jobs**. No separate run for the merge SHA had been observed at the review. Subsequent documentation-only changes do not create new runtime evidence.
 
-[Part 10 acceptance](../evidence/test-reports/validation-matrix.json) · [Local workflow](../.github/workflows/ci.yml) · [Dependency records](dependencies.md)
+| Check | Observed status | Scope / limitation |
+| --- | --- | --- |
+| Windows MSVC Debug and Release | PASS — hosted | Both jobs passed. Release log: 25/25 CTest, 102 Python tests, 133 subtests. |
+| Windows installed demo | PASS — hosted | Windows Release clean installed demo succeeded. |
+| Ubuntu 24.04 GCC/Clang Debug and Release | PASS — core steps | All four ordinary Linux core steps passed; GCC Release subsequently failed isolation. Normal Linux core: 101 pytest passes, one skip, 132 passing subtests. |
+| Ubuntu Clang ASan/UBSan | PASS — hosted | Sanitized job succeeded. |
+| Linux installed demo, locked dependencies and report verification | PASS — hosted scope | GCC Release clean demo passed. Cloud Debian separately verified hash-locked wheel acquisition, offline install, pip check and engine imports. |
+| Native and report link objects | PASS — tested hosted scope | Real Windows symlink, junction and hardlink and Linux symlink/hardlink tests passed, including report storage probes. Local Windows 11 symlink creation remained BLOCKED (1314). Full S02 closure is not asserted. |
+| POSIX supervision | PASS — recorded Cloud probe | Real process-group cleanup passed; Windows Job Object had earlier local evidence. |
+| OS-level network isolation | BLOCKED | Hosted GCC Release could not create an unprivileged network namespace. The mandatory probe correctly returns nonzero; no egress-isolation PASS. |
+| Debian 13 Cloud full integration | BLOCKED / failed tests | GCC Debug/Release builds succeeded. Mount confinement produced UNSAFE_PATH in affected cases; CTest 12 PASS, 12 FAIL, 1 skip; Python core 63 PASS, 21 FAIL, 23 ERROR, 1 skip. These are not Ubuntu runner results. |
+| Secret scanning and history | PASS — scoped historical evidence | Part 12 full candidate and accessible history scan had zero findings; later Cloud changed-file and two new commit scans had zero findings. No new whole-history scan for the final main snapshot is claimed. |
+| Dependency audit and SBOM | PASS — observed Windows scope | Latest Windows Release SBOM/advisory step passed; pip-audit reported no known vulnerabilities. No broader security guarantee. |
+| Artifact integrity | Historical verified Windows artifacts | Earlier wheel, sdist and native helper have source-bound hashes. No fresh full release artifact set is claimed for the final merge. |
+| CMake minimum / Unicode | Documented limitation | CMake 3.20.5 with Ninja passed in an ASCII mirror; use modern CMake on Unicode paths. |
+| Independent tool signatures | Outstanding where applicable | Publisher archive checksums were checked; independent signature verification was not completed. |
 
+## Acceptance matrix
 
-## Part 12 decision for the current candidate
+| Criterion | Current decision |
+| --- | --- |
+| S02 | BLOCKED / conditional — hosted link evidence passed; scope-complete acceptance including local-host limitation not established. |
+| V01 | BLOCKED — hosted core and demos passed, but full Cloud integration and final artifact validation remain incomplete. |
+| V02 | BLOCKED — mandatory OS-level network isolation unverified. |
+| V03 | PASS — preserved Part 10 synthetic holdout; no new evaluation claimed. |
+| G01–G03 | Historical PASS within documented Part 11 scope; no new academic evaluation claimed. |
+| L01 | Scoped PASS — previous candidate and Cloud changed-content audits; no fresh final full-history audit. |
+| L02 | BLOCKED — mandatory isolation and outstanding release evidence. |
+| L03 | PASS — private source delivery; not final publication authorization. |
 
-The source and private delivery audits passed. Mandatory validation remains blocked. Earlier hosted Ubuntu runs passed GCC and Clang, CTest, ASan/UBSan, pytest, the installed demo and report verification. Windows Debug passed in the same historical run. Windows Release rejected its configured fixture root. The current candidate uses a fixed NTFS fixture directory and includes additional link and isolation checks. Their hosted results remain unverified for the exact current SHA.
+Ghidra headless analysis passed in its original educational scope. GUI screenshot remains BLOCKED; debugger and actual Volatility execution remain OPTIONAL NOT RUN (advanced memory exercise prerequisites BLOCKED). No live endpoint collection or real malware analysis is claimed.
 
-The local Windows candidate smoke test passed. Local Windows symlink creation is blocked by error 1314. OS-level egress isolation, full current platform evidence and independent signatures where applicable remain open. The local Part 12 Gitleaks checks passed. No final tag or release was created. [Final evidence](../evidence/release/final-status.md)
+## Historical evidence and remediation
 
-## Cloud remediation follow-up — 2026-12-02
+Earlier hosted runs failed because of Bash CRLF and Windows temporary fixture-root problems. The LF policy and fixed NTFS temporary root were corrected. A subsequent Windows Release job failed because the Python test expected a Debug native helper that the job had not built. PR #3 corrected `scripts/validate.ps1` to build and verify both configurations and run CTest for the requested matrix configuration. Both Windows jobs subsequently passed. PR #2 added `workflow_dispatch` and made the isolation probe fail on BLOCKED or FAIL rather than silently pass. The final observed CI result above confirms the mandatory gate still detects the environment limitation.
 
-PR #2 targets main at `72ccdf297da9b9e9857171a9dd8595e9dc95239a`. Its run `46937814005` used PR head `4125353fde360ad0991c953472debfa8ce9d49de`; Windows Debug passed, while Windows Release and Ubuntu GCC Release failed. The Windows Release failure is the missing Debug native helper: CTest passed 25/25, but `test_native_and_python_sizes_match` failed its Debug subtest because that job built only Release. `scripts/validate.ps1` now builds and checks both configuration binaries before running CTest in the requested configuration. A Windows rerun is still required.
+Cloud Debian 13 used GCC 14.2.0 and isolated hash-verified CMake/CTest 3.31.6 and Ninja 1.11.1.4 wheels. Its 9/9 selected native checks passed, while full integration encountered the container's mount boundary. User namespace creation failed with a read-only `/proc/self/uid_map`. Keep all security boundaries intact.
 
-The Cloud container is Debian 13, not Ubuntu. GCC 14.2.0 Debug and Release builds succeeded after CMake/CTest 3.31.6 and Ninja 1.11.1.4 were installed in the ignored project virtual environment from SHA-256-verified PyPI wheels. Cloud CTest's native CLI/unit subset passed 9/9. The broader suite is blocked by the container's `/workspace` mount boundary: the native reader's `RESOLVE_NO_XDEV` policy correctly rejects fixture paths crossing that boundary, producing 12 failures and 12 passes with one platform skip out of 25. Do not weaken that confinement for the Cloud container. Cloud Python core remains 63 passed, 21 failed, 23 errors and 1 skipped; native-backed operations encounter the same boundary.
+Preserved records refer to the exact historical source snapshots, not current repository state: [Part 10 acceptance](../evidence/test-reports/validation-matrix.json), [Part 12 receipt](../evidence/release/final-status.md), [original acceptance](../evidence/release/acceptance.json), [source inventory](../evidence/release/final-source-inventory.json), [initial hosted history](../evidence/release/ci-results.json), [Cloud validation](../evidence/release/cloud-validation-2026-12-02.json), [Cloud follow-up](../evidence/release/cloud-remediation-followup-2026-12-02.json). Their recorded statuses, hashes and test counts must not be rewritten to imply new execution.
 
-POSIX report symlink/hardlink checks and process-group cleanup passed in the earlier recorded Cloud run. Network namespace isolation remains BLOCKED: `unshare --user --map-root-user --net` cannot access `/proc/self/uid_map` because it is read-only. The mandatory probe now fails CI when isolation is BLOCKED or FAIL. The PR run consequently failed Ubuntu GCC Release at this control; no egress-isolation PASS is claimed. Current detailed records: [Cloud validation](../evidence/release/cloud-validation-2026-12-02.json) and [remediation follow-up](../evidence/release/cloud-remediation-followup-2026-12-02.json). Release gate remains CLOSED.
-
-PR #2 was merged by the repository owner at its earlier head (`4125353fde360ad0991c953472debfa8ce9d49de`) before the Windows helper correction was pushed. The remaining fix is in PR #3 at `a26657c3325009974345fe981fd163224a617e21`. Hosted run [46941195230](https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46941195230) completed 6/7 jobs: both Windows jobs, Ubuntu GCC Debug, Ubuntu Clang Debug/Release, and Clang Sanitized passed. Windows Release local tests and the real report-link probe passed. Ubuntu GCC Release passed local tests and clean demo, then failed the mandatory OS-level network-isolation probe because the namespace is BLOCKED. Do not count that as an application regression or release PASS. PR #3 remains open, and release gate remains CLOSED.
+Development is closed. No additional work is scheduled. Any future formal release would require actual outstanding acceptance evidence and separate publication authorization. See [handover](project-handover.md), [release checklist](release-checklist.md) and [dependency records](dependencies.md).

@@ -1,5 +1,7 @@
 # Test plan
 
+This is the preserved incremental test plan for Parts 01–10. Backlog and environment statements describe their original stages. Parts 11–12 and Cloud remediation have since completed private source delivery. Consult [current readiness](release-readiness.md) for the final observed hosted results and remaining mandatory limitations.
+
 Configure and build C++ outside the source tree, using Windows x64 Release first. Use CTest to assert stdout, stderr and exit codes for help, version, unknown, empty and extra arguments. Check the shared version.
 
 Compile Python sources in memory, import quietly and run unittest against fresh subprocesses. Parse five UTF-8 contracts with `json` and check draft metadata. Full schema validation is a separate check.
