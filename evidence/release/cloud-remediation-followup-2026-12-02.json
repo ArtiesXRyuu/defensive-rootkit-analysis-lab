@@ -33,7 +33,7 @@
   "remediation": {
     "file": "scripts/validate.ps1",
     "change": "Build requested configuration, build the complementary Debug/Release configuration, verify both native helper executables exist, then run CTest for requested matrix configuration and Python core tests",
-    "windows_execution": "NOT RUN; requires next hosted Windows PR run"
+    "windows_execution": "PASS on hosted Windows MSVC Debug and Release jobs in run 46941195230; Windows Release local tests and report-link probe passed"
   },
   "cloud_linux": {
     "environment": "Debian GNU/Linux 13 x86_64, kernel 6.18.64, workspace and tmp are separate overlay mount points",
@@ -49,7 +49,8 @@
     "gcc_ctest": "12 PASS, 12 FAIL, 1 SKIP of 25; security integration cases reject paths crossing the Cloud /workspace mount boundary with UNSAFE_PATH",
     "gcc_selected_native_tests": "9/9 PASS (CLI, arithmetic, serialization, endian and JSON native test groups)",
     "core_python": "FAIL; 190 cases in XML: 63 passed, 21 failed, 23 errors, 1 skipped; native-backed tests remain affected by mount-confined UNSAFE_PATH; schemas and packaging consumers also invoke these operations",
-    "clang": "BLOCKED; compiler unavailable"
+    "clang": "BLOCKED; compiler unavailable",
+    "core_python_hosted_scope": "Hosted Ubuntu Linux local tests passed in all four non-Windows normal/sanitized jobs, and GCC Release Linux local tests passed before the mandatory namespace blocker; Cloud Debian Python test failures remain caused by Cloud mount confinement."
   },
   "network_isolation": {
     "unprivileged_network_namespace": "BLOCKED",
@@ -70,5 +71,36 @@
     "git_history_audit": "NOT RUN",
     "sbom_consistency": "NOT RUN; no new project dependency or lockfile was added"
   },
-  "release_gate": "CLOSED"
+  "release_gate": "CLOSED",
+  "pr2": {
+    "state": "MERGED",
+    "merged_at": "2026-12-02T18:29:54Z",
+    "merged_head": "4125353fde360ad0991c953472debfa8ce9d49de",
+    "merge_commit": "1275c9e3a131645a6d458d9ba9d621ffabe971ad",
+    "merged_by": "repository owner",
+    "note": "Merged before the Windows fix commit was pushed; the fix is delivered through PR #3."
+  },
+  "pr3": {
+    "state": "OPEN",
+    "head_sha": "a26657c3325009974345fe981fd163224a617e21",
+    "url": "https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/pull/3"
+  },
+  "latest_hosted_validation_run": {
+    "id": 46941195230,
+    "url": "https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46941195230",
+    "event": "pull_request",
+    "head_sha": "a26657c3325009974345fe981fd163224a617e21",
+    "conclusion": "FAIL; 6/7 jobs passed",
+    "jobs": {
+      "ubuntu_gcc_debug": "PASS",
+      "ubuntu_gcc_release": "FAIL; Linux local tests and clean demo passed, mandatory network namespace probe failed because isolation is BLOCKED",
+      "ubuntu_clang_debug": "PASS",
+      "ubuntu_clang_release": "PASS",
+      "ubuntu_clang_sanitized": "PASS",
+      "windows_msvc_debug": "PASS",
+      "windows_msvc_release": "PASS; Windows local tests and actual report-link probe steps passed"
+    },
+    "windows_release_detail": "Windows CTest and Python core validation are covered by the successful Windows local tests step. Exact test counts and clean demo/SBOM step conclusions were not available from the Actions REST job-step record or downloadable logs/artifacts.",
+    "source_checkout": "actions/checkout used the pull request head SHA"
+  }
 }
