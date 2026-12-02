@@ -60,9 +60,13 @@ The 39-case classroom holdout separates YARA-X file, Sigma event and correlation
 
 [Academic presentation](education/presentation/README.md) · [Interview preparation](docs/interview.md) · [CV wording](docs/cv-project-summary.md) · [Claim and evidence matrix](docs/claim-evidence-matrix.md) · [References and third-party notices](docs/references.md) · [Release readiness](docs/release-readiness.md)
 
-The project license and publication decision remain pending. Confirm distribution terms and notices in the dependency inventory for any proposed publication. [Part 11 documentation acceptance](evidence/demo/acceptance.md) passed. Part 12 private source delivery is complete; final publication remains a separate decision.
+The owner approved MIT on 2026-12-02 for original project material; publication remains a separate decision. Confirm distribution terms and notices in the dependency inventory for any proposed publication. [Part 11 documentation acceptance](evidence/demo/acceptance.md) passed. Part 12 private source delivery is complete; final publication remains a separate decision.
 
 
 ## Private project delivery
 
 Application 0.1.0 remains unreleased. All three delivery and remediation PRs are merged into the private repository's `main` branch. Read [release notes](docs/release-notes.md), [current validation status](docs/release-readiness.md), the [project handover](docs/project-handover.md), and the preserved [historical Part 12 receipt](evidence/release/final-status.md).
+
+## License
+
+[MIT License](LICENSE). Independently authored defensive laboratory code, original rules, synthetic fixtures and documentation only. External tools, historical archives and third-party material are excluded. See [license scope](LICENSE-SCOPE.md). All third-party terms remain applicable.
