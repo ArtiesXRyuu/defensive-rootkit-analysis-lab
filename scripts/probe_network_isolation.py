@@ -10,6 +10,7 @@ import socket
 import subprocess
 import sys
 import tempfile
+from time import monotonic, sleep
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "build/part10/ci-network-isolation.json"
@@ -42,13 +43,50 @@ def isolated(parent):
     return 0
 
 
+def verify_process_group():
+    from defensive_lab.contracts import LabError
+    from defensive_lab.supervisor import run_command
+
+    with tempfile.TemporaryDirectory(prefix="defensive-lab-process-") as folder:
+        pidfile = Path(folder, "child.pid")
+        worker = Path(folder, "worker.py")
+        worker.write_text(
+            "from pathlib import Path\nimport subprocess, sys, time\n"
+            "sys.stdin.buffer.read(1)\n"
+            "child = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(20)'])\n"
+            "Path(sys.argv[1]).write_text(str(child.pid))\n"
+            "time.sleep(20)\n",
+            encoding="utf-8",
+        )
+        try:
+            run_command([str(pidfile)], seconds=2, worker=worker)
+        except LabError as exc:
+            if (exc.code, exc.exit_code) != ("COMMAND_TIMEOUT", 4) or not pidfile.is_file():
+                return False
+        else:
+            return False
+        status = Path("/proc", pidfile.read_text(encoding="utf-8"), "stat")
+        end = monotonic() + 4
+        while monotonic() < end:
+            try:
+                if status.read_text().rsplit(")", 1)[-1].split()[0] == "Z":
+                    break
+            except FileNotFoundError:
+                break
+            sleep(0.05)
+        else:
+            return False
+        return True
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--parent-namespace")
     args = parser.parse_args()
     if args.parent_namespace:
         return isolated(args.parent_namespace)
-    utility = shutil.which("unshare") if sys.platform.startswith("linux") else None
+    linux = sys.platform.startswith("linux")
+    cleanup = ("PASS" if verify_process_group() else "FAIL") if linux else "NOT RUN"
+    utility = shutil.which("unshare") if linux else None
     status, reason = "BLOCKED", "An unprivileged Linux network namespace is unavailable."
     if utility:
         parent = os.readlink("/proc/self/ns/net")
@@ -60,10 +98,10 @@ def main():
         elif MARKER.encode() in process.stdout or process.returncode != 1:
             status, reason = "FAIL", "Namespace or isolated hash verification failed."
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps({"status": status, "detail": reason, "scope": "Linux hosted validation"},
+    OUTPUT.write_text(json.dumps({"status": status, "detail": reason, "posix_process_group_cleanup": cleanup, "scope": "Linux hosted validation"},
                                  indent=2) + "\n", encoding="utf-8")
     print(status, reason)
-    return int(status == "FAIL")
+    return int(status == "FAIL" or cleanup == "FAIL")
 
 
 if __name__ == "__main__":
