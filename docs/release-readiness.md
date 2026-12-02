@@ -20,3 +20,9 @@ Optional checks are tracked separately. Ghidra headless analysis passed. Ghidra 
 
 [Part 10 acceptance](../evidence/test-reports/validation-matrix.json) · [Local workflow](../.github/workflows/ci.yml) · [Dependency records](dependencies.md)
 
+
+## Part 12 decision for the current candidate
+
+The source and private delivery audits passed. Mandatory validation remains blocked. Earlier hosted Ubuntu runs passed GCC and Clang, CTest, ASan/UBSan, pytest, the installed demo and report verification. Windows Debug passed in the same historical run. Windows Release rejected its configured fixture root. The current candidate uses a fixed NTFS fixture directory and includes additional link and isolation checks. Their hosted results remain unverified for the exact current SHA.
+
+The local Windows candidate smoke test passed. Local Windows symlink creation is blocked by error 1314. OS-level egress isolation, full current platform evidence and independent signatures where applicable remain open. The local Part 12 Gitleaks checks passed. No final tag or release was created. [Final evidence](../evidence/release/final-status.md)

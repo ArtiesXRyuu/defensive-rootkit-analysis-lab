@@ -25,3 +25,20 @@ The [evaluation](evaluation.md) contains test results, historical holdout and ti
 
 The [academic presentation](../education/presentation/README.md), [interview questions](interview.md) and [CV descriptions](cv-project-summary.md) cite actual evidence. The intended private repository and application version are documented in release records. The final release gate stays closed until mandatory validations and publication-specific approvals are available.
 
+
+## Delivery receipt
+
+The private candidate was pushed to `release/v1.0.0` and Draft PR #1 remains open. See the [repository receipt](../evidence/release/repository-state.json), [candidate CI record](../evidence/release/ci-results.json) and [artifact SHA-256 manifest](../evidence/release/artifact-manifest.json). No final release is published.
+
+## GitHub-connected Cloud validation handover
+
+The private `release/v1.0.0` branch and PR #1 carry the 0.1.0 development snapshot. Use the current PR head as the source SHA for new validation. The release evidence inventory, artifact hashes and hosted run history retain their original source SHAs. An earlier passing run does not establish acceptance for a later commit.
+
+1. In GitHub-connected Codex Cloud, confirm the PR head and inspect Actions and branch-required checks. Start or inspect the existing workflow for that exact head and collect Windows and Ubuntu job results separately. Keep the first failed runs and the later GCC, Clang and Windows Debug evidence as historical records.
+2. On Ubuntu 24.04, verify the locked offline installation, GCC and Clang, CTest, pytest, ASan/UBSan and the installed demo. Confirm real final-file and linked-directory rejections, report storage link handling and POSIX descendant cleanup. The Linux probe reports network namespace isolation separately. Record BLOCKED if the unprivileged namespace is unavailable.
+3. On the Windows runner, confirm the ordinary fixed NTFS fixture root, Debug and Release jobs, clean demo and actual symlink, junction and hardlink rejections where permitted. The workstation symlink attempt returned Win32 1314. Preserve the distinction between runner and workstation results. Verify operating-system egress separately on approved environments.
+4. Tie each result to a run ID, head SHA, toolchain, count, and exit code. Use `scripts/validate.sh`, `scripts/validate.ps1`, `scripts/probe_report_links.py` and `scripts/probe_network_isolation.py` through the existing workflow. Avoid rerunning the frozen holdout unless an application behavior change requires a separately designed evaluation.
+
+Review and any manual merge concern the development snapshot. Mandatory branch rules and required checks still apply. S02, V01, V02 and L02 remain open. Final release stays closed and version 0.1.0 remains unchanged.
+
+[CI history](../evidence/release/ci-results.json) · [Readiness](release-readiness.md) · [Source evidence](../evidence/release/final-source-inventory.json)

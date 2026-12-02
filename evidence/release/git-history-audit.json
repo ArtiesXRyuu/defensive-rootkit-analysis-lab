@@ -1,0 +1,28 @@
+{
+  "special_whitespace": "Preserved evidence bytes. CRLF allowances are restricted to immutable transcript and standard carriage return at EOL.",
+  "main": "5d76a884563a8c2cccff34c2b4881fd49b467ca0",
+  "status": "PASS",
+  "reachable_commits": [
+    "9fd278a39a432492d3ef0100452d883d74692925",
+    "37bef8fde126d678389bf137ac22bf0dc53c0896",
+    "460ef32a495338148e1eef70dea10addc5500c42",
+    "17259a9c337a75870bd553128c9be67fa9527d6f",
+    "86c0d5f71da4f23a7a8e655090a00580a637b3d4",
+    "bcfdad4399ebbfa23523219923f0531ce3dd6459",
+    "5d76a884563a8c2cccff34c2b4881fd49b467ca0"
+  ],
+  "mode": "100644 for scripts invoked explicitly through Bash",
+  "branch": "release/v1.0.0",
+  "refs": [
+    "refs/heads/main",
+    "refs/heads/release/v1.0.0",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "refs/remotes/origin/release/v1.0.0"
+  ],
+  "lf_remediation_commit": "86c0d5f71da4f23a7a8e655090a00580a637b3d4",
+  "staged_check_exit_code": 0,
+  "git_version": "git version 2.53.0.windows.2",
+  "head": "9fd278a39a432492d3ef0100452d883d74692925",
+  "object_integrity_exit_code": 0
+}

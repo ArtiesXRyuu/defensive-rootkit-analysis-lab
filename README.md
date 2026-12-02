@@ -54,3 +54,7 @@ The 39-case classroom holdout separates YARA-X file, Sigma event and correlation
 
 The project license and publication decision remain pending. Confirm distribution terms and notices in the dependency inventory for any proposed publication. [Part 11 documentation acceptance](evidence/demo/acceptance.md) passed. Part 12 requires separate authorization.
 
+
+## Private candidate delivery
+
+Application 0.1.0 remains unreleased. The private candidate branch and Draft PR #1 are verified. Read [release notes](docs/release-notes.md), [final validation evidence](evidence/release/final-status.md) and the [project handover](docs/project-handover.md).

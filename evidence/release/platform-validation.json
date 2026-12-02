@@ -1,17 +1,35 @@
 {
-  "s02": "BLOCKED",
-  "linux_local": "BLOCKED",
+  "candidate": "9fd278a39a432492d3ef0100452d883d74692925",
+  "hosted_current": "NOT VERIFIED",
+  "hosted_extended_link_checks": "NOT VERIFIED",
+  "os_level_isolation": "NOT VERIFIED",
+  "hosted_prior": {
+    "sha": "17259a9c337a75870bd553128c9be67fa9527d6f",
+    "windows": "Debug passed; Release failed when the temporary fixture root was rejected",
+    "ubuntu": "Five jobs passed, including Clang ASan/UBSan and GCC Release installed demo",
+    "run_id": 46841947654
+  },
+  "local_linux": "BLOCKED: no installed WSL or local Linux runner",
+  "windows_local_links": {
+    "junction": "PASS",
+    "hardlink": "PASS",
+    "symlink": "BLOCKED: Win32 1314"
+  },
+  "posix_descendant_cleanup": "NOT VERIFIED",
   "local_windows": {
-    "cli_calls": 31,
-    "architecture": "x64",
-    "msvc": "19.52.37029.0",
-    "exit_code": 0,
+    "demo_exit_code": 0,
+    "current_build_inputs": "byte-identical",
+    "invocations": 31,
+    "python": "3.12.16",
+    "clean_checkout_build_sha": "37bef8fde126d678389bf137ac22bf0dc53c0896",
+    "cmake": "4.3.1-msvc1",
+    "controlled_rejections": 5,
+    "contract_examples": 16,
+    "os": "Windows 11 x64",
+    "successful": 26,
     "report": "verified",
     "status": "PASS",
-    "python": "3.12.16",
-    "cmake": "4.3.1-msvc1",
-    "wrapper": "scripts/demo.ps1"
-  },
-  "hosted_ci": "candidate run recorded separately when available",
-  "os_network_isolation": "NOT VERIFIED"
+    "msvc": "19.52.37029.0",
+    "internal_links": 337
+  }
 }

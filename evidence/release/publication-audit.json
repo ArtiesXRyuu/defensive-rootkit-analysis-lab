@@ -4,7 +4,7 @@
   "unchanged_entries": 0,
   "reviewed_changes": [],
   "unexpected_changes": [],
-  "publication_candidates": 360,
+  "publication_candidates": 368,
   "content_issues": [],
   "scope": "Local text allowlist and selected secret patterns; no Git history or ignored build outputs."
 }

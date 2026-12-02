@@ -1,0 +1,19 @@
+{
+  "remote_tags": [],
+  "authorization": "Explicit local commits, branch-only push, draft PR and Actions verification.",
+  "branch_protection": "NOT VERIFIED",
+  "release_operation": "NOT RUN",
+  "main_sha": "5d76a884563a8c2cccff34c2b4881fd49b467ca0",
+  "branch": "release/v1.0.0",
+  "remote_sha": "9fd278a39a432492d3ef0100452d883d74692925",
+  "local_sha": "9fd278a39a432492d3ef0100452d883d74692925",
+  "repository": "ArtiesXRyuu/defensive-rootkit-analysis-lab",
+  "authenticated_login": "ArtiesXRyuu",
+  "visibility": "PRIVATE",
+  "pull_request": {
+    "state": "OPEN DRAFT",
+    "number": 1,
+    "merged": false,
+    "url": "https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/pull/1"
+  }
+}

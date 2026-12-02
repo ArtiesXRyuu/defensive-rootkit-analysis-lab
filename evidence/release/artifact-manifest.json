@@ -1,41 +1,45 @@
 {
-  "native_helper": {
-    "filename": "defensive-lab-native.exe",
-    "published": false,
-    "sha256": "dd07d699a611cb1d0106126a7daed2100c16aaa41437130c88a4fd539b51ff3d",
-    "size_bytes": 73728,
-    "scope": "Separate local MSVC helper tested through wheel demo",
-    "platform": "Windows x86-64"
-  },
-  "target": "v1.0.0",
+  "version": "0.1.0",
+  "status": "UNRELEASED",
+  "published": false,
+  "current_candidate": "9fd278a39a432492d3ef0100452d883d74692925",
   "artifacts": [
     {
-      "size_bytes": 106436,
-      "architecture": "portable Python, tested on Windows x86-64",
-      "sha256": "2780a6b7eec2cbaeb46091b6a91f0d22271b3d10601c955e2389df4137b86f66",
-      "status": "BUILT",
-      "source_commit": null,
-      "smoke": "PASS - installed Windows CLI and 31 demo invocations",
       "version": "0.1.0",
+      "signed": false,
       "filename": "defensive_rootkit_analysis_lab-0.1.0-py3-none-any.whl",
-      "platform": "Python source or pure Python wheel",
-      "provenance": "Fresh source staging before candidate commit",
-      "signature": "NOT RUN"
+      "target": "Python 3.12, built and verified on Windows x86-64",
+      "size_bytes": 106436,
+      "sha256": "fe5534412a50f77a51286bfd795148f33195e311c799b4e48ec65d8a4b94cd0d",
+      "verification": "PASS - safe archive and installed demo with 31 calls",
+      "kind": "wheel"
     },
     {
-      "size_bytes": 71431,
-      "architecture": "portable Python, tested on Windows x86-64",
-      "sha256": "e68a4e70e216aca34894da7f74378157f56b97348d0748e6c5b40412b0b13a94",
-      "status": "BUILT",
-      "source_commit": null,
-      "smoke": "ARCHIVE BUILT",
       "version": "0.1.0",
+      "signed": false,
       "filename": "defensive_rootkit_analysis_lab-0.1.0.tar.gz",
-      "platform": "Python source or pure Python wheel",
-      "provenance": "Fresh source staging before candidate commit",
-      "signature": "NOT RUN"
+      "target": "Python 3.12, built and verified on Windows x86-64",
+      "size_bytes": 70353,
+      "sha256": "8a6007aa831336a85028c95c578becf753281bf1649102fabb907c685eab069c",
+      "verification": "PASS - safe archive and successful offline wheel rebuild",
+      "kind": "sdist"
+    },
+    {
+      "version": "0.1.0",
+      "signed": false,
+      "filename": "defensive-lab-native.exe",
+      "target": "Windows x86-64 MSVC 19.52.37029.0",
+      "size_bytes": 73728,
+      "sha256": "7ab7306935dcade0e4cbd30d30263827e2c2453d95ad990e6a5427e17fac2163",
+      "verification": "PASS - version and fixed helper used through installed CLI",
+      "kind": "native-helper"
     }
   ],
-  "status": "UNRELEASED",
-  "current_version": "0.1.0"
+  "artifact_build_commit": "37bef8fde126d678389bf137ac22bf0dc53c0896",
+  "source_equivalence": "Verified Git diff: build and demo inputs byte-identical. The subsequent commit changes only the CI workflow.",
+  "verification": {
+    "wheel_members": 75,
+    "sdist_members": 89
+  },
+  "target": "v1.0.0"
 }

@@ -1,26 +1,33 @@
 {
-  "L03": {
-    "status": "PENDING",
-    "reason": "Private delivery and remote verification under authorized workflow. Final publication requires separate eligibility."
-  },
-  "target_release": "v1.0.0",
   "release_gate": "CLOSED",
-  "L01": {
-    "status": "PENDING",
-    "reason": "Index, working tree and candidate history scans required"
-  },
-  "application_version": "0.1.0",
+  "tag": "NOT RUN",
+  "private_delivery": "PASS",
   "L02": {
     "status": "BLOCKED",
-    "reason": "Full platform, egress proof and required link scope outstanding"
+    "reason": "No current-head hosted run confirmed. Windows local symlink, full cross-platform security and OS egress proof outstanding."
   },
-  "preserved": {
-    "S02": "BLOCKED",
-    "G01": "PASS Windows",
-    "V02": "BLOCKED",
-    "G03": "PASS",
-    "V03": "PASS",
+  "L01": {
+    "status": "PASS",
+    "scope": "Allowlisted source, index and reachable history audited. Provenance, license inventory and Windows SBOM verified."
+  },
+  "release": "NOT RUN",
+  "final_release": "NOT RUN",
+  "version": "0.1.0",
+  "L03": {
+    "status": "PASS",
+    "scope": "Candidate private delivery only. Confirmed identity, private repository, local and remote SHA, existing open Draft PR #1. Final publication remains ineligible."
+  },
+  "target": "v1.0.0",
+  "head": "9fd278a39a432492d3ef0100452d883d74692925",
+  "prior": {
     "G02": "PASS",
-    "V01": "BLOCKED"
-  }
+    "V01": "BLOCKED",
+    "V02": "BLOCKED",
+    "S02": "BLOCKED",
+    "G01": "PASS - Windows",
+    "V03": "PASS",
+    "G03": "PASS"
+  },
+  "mandatory_validation": "BLOCKED",
+  "core_development": "IMPLEMENTED"
 }
