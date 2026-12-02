@@ -6,6 +6,7 @@ name: Defensive laboratory validation
   pull_request:
     types: [opened, synchronize, reopened, edited]
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read

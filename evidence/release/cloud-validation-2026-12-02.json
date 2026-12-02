@@ -1,0 +1,57 @@
+{
+  "recorded_at": "2026-12-02",
+  "source_commit": "72ccdf297da9b9e9857171a9dd8595e9dc95239a",
+  "working_tree_changes": [
+    ".github/workflows/ci.yml",
+    "scripts/probe_network_isolation.py"
+  ],
+  "cloud_environment": {
+    "distribution": "Debian GNU/Linux 13 (trixie)",
+    "kernel": "Linux 6.18.64",
+    "architecture": "x86_64",
+    "python": "3.12.14",
+    "pip": "26.2.2",
+    "gcc": "14.2.0",
+    "clang": "unavailable",
+    "cmake": "unavailable",
+    "ctest": "unavailable",
+    "git": "2.56.1",
+    "privileges": "unprivileged agent user"
+  },
+  "repository": {
+    "visibility": "private; authenticated read access verified",
+    "pr_1": "MERGED",
+    "pr_head": "136063e0b5c22f3860b8727c8c4a5b84f5f2e4da",
+    "main": "72ccdf297da9b9e9857171a9dd8595e9dc95239a",
+    "release_candidate_ancestor_of_main": true,
+    "publication_eligible_files_in_candidate": 368
+  },
+  "checks": {
+    "locked_linux_wheel_download": "PASS; both runtime and validation locks; pip --require-hashes; exit 0",
+    "offline_locked_install": "PASS; pip install --no-index --require-hashes; exit 0",
+    "pip_check": "PASS; exit 0",
+    "yara_x_import": "PASS; yara-x 1.25.0",
+    "pysigma_import": "PASS; pysigma 2.2.0",
+    "jsonschema_import": "PASS; jsonschema 4.26.0",
+    "shell_line_endings": "PASS; tracked Bash scripts are LF, no CR characters, git attributes eol=lf",
+    "bash_syntax": "PASS; bash -n scripts/validate.sh scripts/demo.sh; exit 0",
+    "report_link_probe": "PASS; actual symlink and hardlink objects; rejected with UNSAFE_REPORT_PATH and INVALID_REPORT_PACKAGE",
+    "posix_process_group_cleanup": "PASS; probe observed child termination and zombie/reaped state",
+    "network_namespace_isolation": "BLOCKED; unprivileged Linux network namespace unavailable",
+    "native_build_and_ctest": "BLOCKED; Cloud image has no CMake, CTest, Ninja or Clang",
+    "local_full_ci_core": "FAIL; native helper unavailable; 190 pytest cases enumerated: 63 passed, 21 failed, 23 errors, 1 skipped; failures/errors arise where CLI integration requires the unbuilt native helper; packaging and schemas likewise require generated native helper",
+    "hosted_current_main_ci": "FAIL; 6/7 matrix jobs passed; Windows MSVC Release failed; run logs returned HTTP Forbidden",
+    "hosted_linux_matrix": "PASS; Ubuntu GCC Debug/Release, Clang Debug/Release, Clang Sanitized; Linux Release network-isolation result remains BLOCKED in artifact"
+  },
+  "changes": {
+    "workflow_dispatch": "added; requires this workflow version on default branch before GitHub enables manual dispatch",
+    "network_probe_exit_status": "changed so BLOCKED or FAIL mandatory isolation result fails the workflow step while preserving JSON status evidence"
+  },
+  "limitations": [
+    "Cloud is Debian 13, not Ubuntu 24.04.",
+    "Windows Release exact failure cause could not be determined because GitHub Actions log downloads returned Forbidden; the existing NTFS fixture-root step itself passed.",
+    "Hosted Windows link-object tests and new patch CI were not run.",
+    "No commit, push, tag, release or PR was created."
+  ],
+  "release_gate": "CLOSED"
+}

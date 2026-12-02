@@ -101,7 +101,10 @@ def main():
     OUTPUT.write_text(json.dumps({"status": status, "detail": reason, "posix_process_group_cleanup": cleanup, "scope": "Linux hosted validation"},
                                  indent=2) + "\n", encoding="utf-8")
     print(status, reason)
-    return int(status == "FAIL" or cleanup == "FAIL")
+    # Isolation is a mandatory release control. Preserve the JSON evidence, but
+    # make both an observed failure and an unavailable isolation mechanism
+    # visible as a failed CI step instead of silently passing the matrix job.
+    return int(status != "PASS" or cleanup != "PASS")
 
 
 if __name__ == "__main__":
