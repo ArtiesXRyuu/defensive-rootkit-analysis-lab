@@ -1,0 +1,8 @@
+{
+  "distributions": 53,
+  "scope": "Windows pinned Python packages; external tools and native code are outside advisory scope",
+  "matches": 0,
+  "status": "PASS",
+  "service": "PyPI via pip-audit 2.10.1",
+  "audit_date": "2026-12-02"
+}

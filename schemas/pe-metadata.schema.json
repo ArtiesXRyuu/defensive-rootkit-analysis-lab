@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:pe-metadata:0.1.0",
+  "title": "PE header metadata",
+  "description": "Successful bounded PE metadata for approved local fixtures. Integer equality between section count and array length is checked by the application.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "relative_path",
+    "size_bytes",
+    "file_type",
+    "analysis_status",
+    "tool_version",
+    "errors",
+    "limitations",
+    "pe_format",
+    "architecture",
+    "machine",
+    "number_of_sections",
+    "characteristics",
+    "timestamp_raw",
+    "optional_header_size",
+    "entry_point_rva",
+    "image_base",
+    "section_alignment",
+    "file_alignment",
+    "size_of_image",
+    "size_of_headers",
+    "subsystem",
+    "sections"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "0.1.0"
+    },
+    "relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*[\\u0000-\\u001f\\u007f\\\\:\"<>|?*])[^/]+(?:/[^/]+)*$(?![\\s\\S])"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 16777216
+    },
+    "file_type": {
+      "type": "string",
+      "const": "regular"
+    },
+    "analysis_status": {
+      "type": "string",
+      "const": "completed"
+    },
+    "tool_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "errors": {
+      "type": "array",
+      "maxItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "message"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512
+      }
+    },
+    "pe_format": {
+      "enum": [
+        "PE32",
+        "PE32+"
+      ]
+    },
+    "architecture": {
+      "enum": [
+        "x86",
+        "x86_64"
+      ]
+    },
+    "machine": {
+      "enum": [
+        332,
+        34404
+      ]
+    },
+    "number_of_sections": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 96
+    },
+    "characteristics": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "timestamp_raw": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "optional_header_size": {
+      "type": "integer",
+      "minimum": 96,
+      "maximum": 65535
+    },
+    "entry_point_rva": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "image_base": {
+      "type": "string",
+      "pattern": "^0x[0-9a-f]{16}$"
+    },
+    "section_alignment": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "file_alignment": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "size_of_image": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "size_of_headers": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "subsystem": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 96,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "name_bytes_hex",
+          "virtual_size",
+          "virtual_address",
+          "raw_size",
+          "raw_offset",
+          "characteristics"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 32
+          },
+          "name_bytes_hex": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{16}$"
+          },
+          "virtual_size": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          },
+          "virtual_address": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          },
+          "raw_size": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          },
+          "raw_offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          },
+          "characteristics": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "pe_format": {
+        "const": "PE32"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "architecture": {
+        "const": "x86"
+      },
+      "machine": {
+        "const": 332
+      },
+      "image_base": {
+        "pattern": "^0x00000000[0-9a-f]{8}$"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "architecture": {
+        "const": "x86_64"
+      },
+      "machine": {
+        "const": 34404
+      },
+      "optional_header_size": {
+        "type": "integer",
+        "minimum": 112,
+        "maximum": 65535
+      }
+    }
+  }
+}

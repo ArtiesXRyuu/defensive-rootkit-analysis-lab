@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1.0",
+  "synthetic": true,
+  "expectations": {
+    "complete": "Verified inputs with Part 04–08 records produce one complete package and educational findings.",
+    "normal": "A valid benign evidence record has no positive findings.",
+    "incomplete": "An explicitly missing source and untimed record remain visible.",
+    "wrong_hash": "Reject before publication.",
+    "missing_file": "Reject before publication.",
+    "duplicate_evidence": "Reject case references.",
+    "invalid_history": "Reject a noncontiguous synthetic historical record.",
+    "invalid_timestamp": "Reject the malformed UTC timestamp.",
+    "output_policy": "Reject unsafe path or duplicate package.",
+    "markup": "Escape benign markup in HTML.",
+    "memory": "Distinguish agreement, a gap, changed data, PID reuse and ambiguous association."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "s02": "BLOCKED",
+  "linux_local": "BLOCKED",
+  "local_windows": {
+    "cli_calls": 31,
+    "architecture": "x64",
+    "msvc": "19.52.37029.0",
+    "exit_code": 0,
+    "report": "verified",
+    "status": "PASS",
+    "python": "3.12.16",
+    "cmake": "4.3.1-msvc1",
+    "wrapper": "scripts/demo.ps1"
+  },
+  "hosted_ci": "candidate run recorded separately when available",
+  "os_network_isolation": "NOT VERIFIED"
+}

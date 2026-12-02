@@ -1,0 +1,28 @@
+if(CASE STREQUAL "help")
+    set(args --help)
+elseif(CASE STREQUAL "version")
+    set(args --version)
+elseif(CASE STREQUAL "invalid")
+    set(args --unknown)
+elseif(CASE STREQUAL "extra")
+    set(args --version --help)
+elseif(NOT CASE STREQUAL "empty")
+    message(FATAL_ERROR "Unknown test case: ${CASE}")
+endif()
+
+execute_process(COMMAND "${CLI}" ${args}
+    RESULT_VARIABLE status OUTPUT_VARIABLE out ERROR_VARIABLE err
+    OUTPUT_STRIP_TRAILING_WHITESPACE ERROR_STRIP_TRAILING_WHITESPACE)
+message(STATUS "${CASE}: exit=${status}, stdout=[${out}], stderr=[${err}]")
+
+if(CASE STREQUAL "help")
+    if(NOT status STREQUAL "0" OR NOT out MATCHES "^Usage: " OR NOT err STREQUAL "")
+        message(FATAL_ERROR "Unexpected help response")
+    endif()
+elseif(CASE STREQUAL "version")
+    if(NOT status STREQUAL "0" OR NOT out STREQUAL EXPECTED_VERSION OR NOT err STREQUAL "")
+        message(FATAL_ERROR "Unexpected version response")
+    endif()
+elseif(NOT status STREQUAL "2" OR NOT out STREQUAL "" OR NOT err MATCHES "^Error: ")
+    message(FATAL_ERROR "Unexpected invalid invocation response")
+endif()

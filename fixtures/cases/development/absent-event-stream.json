@@ -1,0 +1,118 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "absent-event-stream",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-absent-event-stream"
+  },
+  "scope": [
+    {
+      "host_id": "host-absent-event-stream",
+      "session_id": "session-absent-event-stream"
+    }
+  ],
+  "sources": {
+    "events": null,
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "absent-event-stream-before",
+        "scope_id": "scope-absent-event-stream",
+        "source": "lab-synthetic",
+        "fixture_label": "absent-event-stream-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-45614000f1ffe0c35861244a4c9eff7b0b117b840b8d7f94f0d0fb464521d2d8",
+            "relative_path": "absent-event-stream.txt",
+            "size_bytes": 50,
+            "sha256": "a0f29e288961747ed09fcbbc4aee9af5e01200a635bcedf947e87c1547bfcc62",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "absent-event-stream-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "absent-event-stream-after",
+        "scope_id": "scope-absent-event-stream",
+        "source": "lab-synthetic",
+        "fixture_label": "absent-event-stream-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-45614000f1ffe0c35861244a4c9eff7b0b117b840b8d7f94f0d0fb464521d2d8",
+            "relative_path": "absent-event-stream.txt",
+            "size_bytes": 49,
+            "sha256": "2c1cefc0b37510d8d9aa4c67d29ee688470c8701369960810cce51d0bea1422a",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "absent-event-stream-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "absent-event-stream-before",
+        "current_manifest_id": "absent-event-stream-after",
+        "scope_id": "scope-absent-event-stream",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "absent-event-stream.txt",
+            "artifact_id": "artifact-45614000f1ffe0c35861244a4c9eff7b0b117b840b8d7f94f0d0fb464521d2d8",
+            "previous": {
+              "size_bytes": 50,
+              "sha256": "a0f29e288961747ed09fcbbc4aee9af5e01200a635bcedf947e87c1547bfcc62"
+            },
+            "current": {
+              "size_bytes": 49,
+              "sha256": "2c1cefc0b37510d8d9aa4c67d29ee688470c8701369960810cce51d0bea1422a"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-absent-event-stream",
+        "session_id": "session-absent-event-stream",
+        "baseline_utc": "2026-01-20T00:00:00Z",
+        "current_utc": "2026-01-20T00:06:00Z"
+      }
+    },
+    "inventory": null,
+    "ioc": null,
+    "detections": [],
+    "snapshot": null
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

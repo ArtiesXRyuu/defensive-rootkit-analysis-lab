@@ -1,0 +1,39 @@
+{
+  "scope": "Windows external tooling. Advisory lookup applies to Python requirements only.",
+  "tools": [
+    {
+      "signature_status": "NOT RUN",
+      "source": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build",
+      "archive_sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+      "version": "12.2",
+      "license": "Apache-2.0; bundled third-party notices apply",
+      "name": "Ghidra"
+    },
+    {
+      "signature_status": "NOT RUN",
+      "source": "https://github.com/adoptium/temurin25-binaries/releases/tag/jdk-25.0.5.1%2B2",
+      "archive_sha256": "849d380ab0a64d9098e7d3a2de28beb73841c3b255c8284f019ccd8748c5eb5b",
+      "version": "25.0.5.1+2",
+      "license": "GPL-2.0 with Classpath Exception; bundled notices apply",
+      "name": "Eclipse Temurin"
+    },
+    {
+      "license": "Microsoft Visual Studio license",
+      "name": "Microsoft Visual C++",
+      "version": "19.52.37029.0",
+      "provenance": "Existing Visual Studio Windows installation"
+    },
+    {
+      "license": "Microsoft Windows SDK license",
+      "name": "Windows SDK",
+      "version": "10.0.26100.0",
+      "provenance": "Existing Visual Studio Windows installation"
+    },
+    {
+      "license": "BSD-3-Clause upstream",
+      "name": "CMake",
+      "version": "4.3.1-msvc1",
+      "provenance": "Existing Visual Studio Windows installation"
+    }
+  ]
+}

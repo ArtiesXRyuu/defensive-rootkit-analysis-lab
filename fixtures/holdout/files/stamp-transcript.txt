@@ -1,0 +1,4 @@
+LAB SYNTHETIC FIXTURE
+STAMP
+LAB_TRAINING_SIZE
+Group B owns the sample tray.

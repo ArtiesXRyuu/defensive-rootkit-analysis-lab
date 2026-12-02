@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:operation-history:0.1.0",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/operation"
+  },
+  "maxItems": 4096,
+  "minItems": 0,
+  "uniqueItems": false,
+  "$defs": {
+    "operation": {
+      "type": "object",
+      "required": [
+        "operation_id",
+        "sequence",
+        "case_id",
+        "actor",
+        "operation_type",
+        "object_id",
+        "description",
+        "timestamp_utc",
+        "input_sha256",
+        "output_sha256",
+        "status",
+        "provenance",
+        "limitations"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "operation_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "pattern": "^(?:operation|history)-[0-9]{4}$"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4096
+        },
+        "case_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "operation_type": {
+          "enum": [
+            "evidence_registered",
+            "integrity_verified",
+            "analysis_started",
+            "analysis_completed",
+            "report_generated",
+            "report_verified"
+          ]
+        },
+        "object_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            },
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 105,
+              "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+            }
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "(?:Z|[+-][0-9]{2}:[0-9]{2})$",
+          "format": "date-time"
+        },
+        "input_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64,
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "output_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64,
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "const": "completed"
+        },
+        "provenance": {
+          "enum": [
+            "actual_execution",
+            "synthetic_history_fixture"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "maxItems": 8,
+          "minItems": 1,
+          "uniqueItems": false
+        }
+      }
+    }
+  }
+}

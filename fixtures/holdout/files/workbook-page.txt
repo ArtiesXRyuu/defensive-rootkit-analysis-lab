@@ -1,0 +1,3 @@
+LAB SYNTHETIC FIXTURE
+Question 4. Define a marker and list one reason to label a training notebook.
+Answer: identify the lesson.

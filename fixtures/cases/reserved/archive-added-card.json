@@ -1,0 +1,265 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "archive-added-card",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-archive-added-card"
+  },
+  "scope": [
+    {
+      "host_id": "host-archive-added-card",
+      "session_id": "session-archive-added-card"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "archive-added-card-start",
+          "timestamp_utc": "2026-01-22T00:01:10.000000Z",
+          "host_id": "host-archive-added-card",
+          "session_id": "session-archive-added-card",
+          "event_type": "process_start",
+          "process_id": 30,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "archive-added-card-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "archive-added-card-file",
+          "timestamp_utc": "2026-01-22T00:02:00.000000Z",
+          "host_id": "host-archive-added-card",
+          "session_id": "session-archive-added-card",
+          "event_type": "file_created",
+          "process_id": 30,
+          "parent_id": null,
+          "artifact_id": "artifact-1ec5158d2c1b12acac218c246a617d6a530ce78e583932131026070ad951de11",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "archive-added-card-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "archive-added-card-stop",
+          "timestamp_utc": "2026-01-22T00:06:40.000000Z",
+          "host_id": "host-archive-added-card",
+          "session_id": "session-archive-added-card",
+          "event_type": "process_stop",
+          "process_id": 30,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "archive-added-card-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "archive-added-card-after",
+      "artifact_references": [
+        {
+          "event_id": "archive-added-card-file",
+          "artifact_id": "artifact-1ec5158d2c1b12acac218c246a617d6a530ce78e583932131026070ad951de11",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "archive-added-card-before",
+        "scope_id": "scope-archive-added-card",
+        "source": "lab-synthetic",
+        "fixture_label": "archive-added-card-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "archive-added-card-after",
+        "scope_id": "scope-archive-added-card",
+        "source": "lab-synthetic",
+        "fixture_label": "archive-added-card-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-1ec5158d2c1b12acac218c246a617d6a530ce78e583932131026070ad951de11",
+            "relative_path": "archive-added-card.txt",
+            "size_bytes": 48,
+            "sha256": "1726849139f1645cbcb8f9e5c93cf22bc27807463ca54f059302a788ffc74a77",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "archive-added-card-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "archive-added-card-before",
+        "current_manifest_id": "archive-added-card-after",
+        "scope_id": "scope-archive-added-card",
+        "added": [
+          {
+            "relative_path": "archive-added-card.txt",
+            "artifact_id": "artifact-1ec5158d2c1b12acac218c246a617d6a530ce78e583932131026070ad951de11",
+            "previous": null,
+            "current": {
+              "size_bytes": 48,
+              "sha256": "1726849139f1645cbcb8f9e5c93cf22bc27807463ca54f059302a788ffc74a77"
+            }
+          }
+        ],
+        "modified": [],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 1,
+          "modified": 0,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-archive-added-card",
+        "session_id": "session-archive-added-card",
+        "baseline_utc": "2026-01-22T00:00:00Z",
+        "current_utc": "2026-01-22T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-archive-added-card-start",
+          "host_id": "host-archive-added-card",
+          "session_id": "session-archive-added-card",
+          "process_id": 30,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "archive-added-card-start",
+          "stop_event_id": "archive-added-card-stop",
+          "start_timestamp_utc": "2026-01-22T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-22T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "archive-added-card-start",
+            "archive-added-card-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "archive-added-card-snapshot",
+        "host_id": "host-archive-added-card",
+        "session_id": "session-archive-added-card",
+        "timestamp_utc": "2026-01-22T00:02:30Z",
+        "processes": [
+          {
+            "process_id": 30,
+            "parent_id": null,
+            "process_instance_id": null,
+            "start_event_id": "archive-added-card-start",
+            "start_timestamp_utc": null
+          }
+        ],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "archive-added-card-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "archive-added-card-snapshot",
+        "host_id": "host-archive-added-card",
+        "session_id": "session-archive-added-card",
+        "timestamp_utc": "2026-01-22T00:02:30.000000Z",
+        "both": [
+          {
+            "process_id": 30,
+            "event_instance_ids": [
+              "process-archive-added-card-start"
+            ],
+            "snapshot_process": {
+              "process_id": 30,
+              "parent_id": null,
+              "process_instance_id": null,
+              "start_event_id": "archive-added-card-start",
+              "start_timestamp_utc": null
+            },
+            "reason": "matching_instance_observations"
+          }
+        ],
+        "event_only": [],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 1,
+          "event_only": 0,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "actual_commands": {
+        "link": "<msvc>\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:\"<project>\\build\\part08\\sample\\Debug\\benign-sample.exe\" /INCREMENTAL /ILK:\"benign-sample.dir\\Debug\\benign-sample.ilk\" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:\"level='asInvoker' uiAccess='false'\" /manifest:embed /DEBUG /PDB:\"<project>/build/part08/sample/Debug/benign-sample.pdb\" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:\"<project>/build/part08/sample/Debug/benign-sample.lib\" /MACHINE:X64  /machine:x64 /PDBALTPATH:%%%%_PDB%%%% \"benign-sample.dir\\Debug\\main.obj\"",
+        "main.cpp": "<msvc>\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /I\"<project>\\education\\re\\benign_sample\\include\" /Zi /nologo /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D \"CMAKE_INTDIR=\\\"Debug\\\"\" /EHsc /RTC1 /MDd /std:c++17 /Fo\"benign-sample.dir\\Debug\\\\\" /Fd\"benign-sample.dir\\Debug\\vc145.pdb\" /external:W1 /TP /errorReport:queue \"<project>\\education\\re\\benign_sample\\src\\main.cpp\"",
+        "worksheet.cpp": "<msvc>\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /I\"<project>\\education\\re\\benign_sample\\include\" /Zi /nologo /W4 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D WORKSHEET_PE_EXPORTS /D \"CMAKE_INTDIR=\\\"Debug\\\"\" /EHsc /RTC1 /MDd /std:c++17 /Fo\"worksheet.dir\\Debug\\\\\" /Fd\"worksheet.dir\\Debug\\worksheet.pdb\" /external:W4 /TP /errorReport:queue \"<project>\\education\\re\\benign_sample\\src\\worksheet.cpp\""
+      },
+      "analysis_eligible": true,
+      "architecture": "x86_64",
+      "artifact_id": "artifact-7b4ee3e0d2cac8b9a5d0195a5d15f33253cdeb21ae5fe46753f29e565a6e3c15",
+      "build_command": "cmake --build build/part08/sample --config Debug --clean-first -- /v:diag",
+      "build_exit_code": 0,
+      "configuration": "Debug",
+      "kind": "pe-executable",
+      "limitations": [
+        "Use only for static analysis of this classroom build.",
+        "Rebuilds can change PE metadata and the binary SHA-256."
+      ],
+      "pdb": {
+        "available": true,
+        "sha256": "1d738f082af2f231cd70e69f113596f6bdb93e95727f1fbaa9d8ce58371a609c",
+        "used_by_ghidra": false
+      },
+      "provenance": "self-compiled",
+      "relative_path": "build/part08/sample/Debug/benign-sample.exe",
+      "sample_id": "classroom-worksheet",
+      "sha256": "846417e8bf1a824d437fcd37b020aaaf9cbd238bff5df12890dbd5fc79e34cf6",
+      "size_bytes": 54784,
+      "source_files": [
+        {
+          "path": "education/re/benign_sample/CMakeLists.txt",
+          "sha256": "df5bc286eee73ecd328f15e2d88880cd4f5947d58c982fb7ef756b2d04260db3"
+        },
+        {
+          "path": "education/re/benign_sample/include/worksheet.hpp",
+          "sha256": "3bed1ebb4e53ccb17582611c942148ee93d7b47a9de2ca1a14aef7bb1d3f57d4"
+        },
+        {
+          "path": "education/re/benign_sample/src/worksheet.cpp",
+          "sha256": "82b10a1004de6bfbe39798164b491d64ef63fd3ae2eb1ef075c56cccda0c3091"
+        },
+        {
+          "path": "education/re/benign_sample/src/main.cpp",
+          "sha256": "6150f24ab9a0d810d0a44a77d877edb4f8d340d12273fb85eb46714483e06fb9"
+        },
+        {
+          "path": "education/re/benign_sample/tests/worksheet_test.cpp",
+          "sha256": "6e59240e683f7f45cd6e9d87cd57391fbb2eca42af8cc041c5279735994abab0"
+        },
+        {
+          "path": "education/re/benign_sample/tests/expectations.md",
+          "sha256": "082a118955b7c883b4f10cf5e30762f0a2cbc8accdfb5b6bf7913d37ea11baa8"
+        }
+      ],
+      "synthetic": true,
+      "tool_versions": {
+        "cmake": "4.3.1-msvc1",
+        "compiler": "MSVC 19.52.37029.0",
+        "ctest": "4.3.1-msvc1",
+        "dumpbin": "14.52.37029.0",
+        "ghidra": "12.2",
+        "jdk": "Temurin 25.0.5.1+2"
+      }
+    },
+    {
+      "actual_commands": {
+        "link": "<msvc>\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:\"<project>\\build\\part08\\sample\\Release\\benign-sample.exe\" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:\"level='asInvoker' uiAccess='false'\" /manifest:embed /PDB:\"<project>/build/part08/sample/Release/benign-sample.pdb\" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:\"<project>/build/part08/sample/Release/benign-sample.lib\" /MACHINE:X64  /machine:x64 \"benign-sample.dir\\Release\\main.obj\"",
+        "main.cpp": "<msvc>\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /I\"<project>\\education\\re\\benign_sample\\include\" /nologo /W1 /WX- /diagnostics:column /O2 /Ob2 /D _MBCS /D WIN32 /D _WINDOWS /D NDEBUG /D \"CMAKE_INTDIR=\\\"Release\\\"\" /EHsc /MD /std:c++17 /Fo\"benign-sample.dir\\Release\\\\\" /Fd\"benign-sample.dir\\Release\\vc145.pdb\" /external:W1 /TP /errorReport:queue \"<project>\\education\\re\\benign_sample\\src\\main.cpp\"",
+        "worksheet.cpp": "<msvc>\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /I\"<project>\\education\\re\\benign_sample\\include\" /nologo /W4 /WX- /diagnostics:column /O2 /Ob2 /D _MBCS /D WIN32 /D _WINDOWS /D NDEBUG /D WORKSHEET_PE_EXPORTS /D \"CMAKE_INTDIR=\\\"Release\\\"\" /EHsc /MD /std:c++17 /Fo\"worksheet.dir\\Release\\\\\" /Fd\"worksheet.dir\\Release\\worksheet.pdb\" /external:W4 /TP /errorReport:queue \"<project>\\education\\re\\benign_sample\\src\\worksheet.cpp\""
+      },
+      "analysis_eligible": true,
+      "architecture": "x86_64",
+      "artifact_id": "artifact-4c4a25c2d2c4ffd028982673e0839a10a69efa2ca6a75a7f77cf60ca23f862c3",
+      "build_command": "cmake --build build/part08/sample --config Release --clean-first -- /v:diag",
+      "build_exit_code": 0,
+      "configuration": "Release",
+      "kind": "pe-executable",
+      "limitations": [
+        "Use only for static analysis of this classroom build.",
+        "Rebuilds can change PE metadata and the binary SHA-256."
+      ],
+      "pdb": {
+        "available": false,
+        "sha256": null,
+        "used_by_ghidra": false
+      },
+      "provenance": "self-compiled",
+      "relative_path": "build/part08/sample/Release/benign-sample.exe",
+      "sample_id": "classroom-worksheet",
+      "sha256": "b40f88253dacbc4dac1011b35e0a4a49b574df7c104e2b92dd96e316545e0ebb",
+      "size_bytes": 11776,
+      "source_files": [
+        {
+          "path": "education/re/benign_sample/CMakeLists.txt",
+          "sha256": "df5bc286eee73ecd328f15e2d88880cd4f5947d58c982fb7ef756b2d04260db3"
+        },
+        {
+          "path": "education/re/benign_sample/include/worksheet.hpp",
+          "sha256": "3bed1ebb4e53ccb17582611c942148ee93d7b47a9de2ca1a14aef7bb1d3f57d4"
+        },
+        {
+          "path": "education/re/benign_sample/src/worksheet.cpp",
+          "sha256": "82b10a1004de6bfbe39798164b491d64ef63fd3ae2eb1ef075c56cccda0c3091"
+        },
+        {
+          "path": "education/re/benign_sample/src/main.cpp",
+          "sha256": "6150f24ab9a0d810d0a44a77d877edb4f8d340d12273fb85eb46714483e06fb9"
+        },
+        {
+          "path": "education/re/benign_sample/tests/worksheet_test.cpp",
+          "sha256": "6e59240e683f7f45cd6e9d87cd57391fbb2eca42af8cc041c5279735994abab0"
+        },
+        {
+          "path": "education/re/benign_sample/tests/expectations.md",
+          "sha256": "082a118955b7c883b4f10cf5e30762f0a2cbc8accdfb5b6bf7913d37ea11baa8"
+        }
+      ],
+      "synthetic": true,
+      "tool_versions": {
+        "cmake": "4.3.1-msvc1",
+        "compiler": "MSVC 19.52.37029.0",
+        "ctest": "4.3.1-msvc1",
+        "dumpbin": "14.52.37029.0",
+        "ghidra": "12.2",
+        "jdk": "Temurin 25.0.5.1+2"
+      }
+    }
+  ],
+  "earlier_fixture_indexes": [
+    {
+      "kind": "synthetic-header",
+      "reference": "tests/expected/pe-synthetic-provenance.json"
+    },
+    {
+      "kind": "self-compiled",
+      "reference": "tests/expected/pe-compiled-dumpbin.json"
+    }
+  ],
+  "schema_version": "0.1.0"
+}

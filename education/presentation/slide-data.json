@@ -1,0 +1,189 @@
+[
+  [
+    "Defensive Rootkit &\nReverse Engineering Lab",
+    "Evidence-based security analysis with C++17 and Python",
+    [
+      "An offline academic laboratory"
+    ],
+    "Bu sunumun sorusu, zararsız bir girdiden izlenebilir bir adli sonuca nasıl ulaşılacağıdır.",
+    "Technical booklet, Part 11"
+  ],
+  [
+    "Why evidence needs a chain",
+    "A worksheet revision becomes a verifiable classroom case",
+    [
+      "Preserve original bytes and identifiers",
+      "Validate native and derived records",
+      "Link observations to findings and a report"
+    ],
+    "Özgün akademik çalışma motivasyondu. Yeni laboratuvarın girdileri ve kodu bağımsızdır.",
+    "README and threat model"
+  ],
+  [
+    "Rootkit and virus describe different properties",
+    "Concealment and replication require different evidence",
+    [
+      "Rootkit | Concealment can undermine visibility",
+      "Virus | Self-replication infects a host object",
+      "A normal parse or absent alert leaves host state unresolved"
+    ],
+    "Bir dosyanın üst verisinin normal görünmesi yürütme davranışına ilişkin güvence vermez.",
+    "MITRE ATT&CK T1014"
+  ],
+  [
+    "Trust depends on where you observe",
+    "Theoretical layers change which observations need corroboration",
+    [
+      "User mode | Application-level views",
+      "Kernel mode | Views that rely on privileged OS components",
+      "Bootkit | Trust before operating system startup"
+    ],
+    "Bu katmanları savunma bakış açısıyla açıklayın. Kurulum veya gizlenme yöntemlerine girmeyin.",
+    "MITRE ATT&CK T1014"
+  ],
+  [
+    "The lab restricts inputs and execution",
+    "Unprivileged runs process explicitly selected classroom fixtures",
+    [
+      "Read-only fixture handles",
+      "Separate report output with escaped HTML",
+      "30 s CLI deadline and bounded streams"
+    ],
+    "Windows Job Object doğrulandı. POSIX çalışma zamanı ve işletim sistemi düzeyinde ağ izolasyonu bekliyor.",
+    "Threat model and Part 10 matrix"
+  ],
+  [
+    "A native reader feeds Python analysis",
+    "The executable boundary validates both bytes and contracts",
+    [
+      "Benign fixture",
+      "C++17 reader",
+      "Python CLI",
+      "Evidence model"
+    ],
+    "Yardımcı yürütülebilir dosya sabit konumdan çağrılır. Boyut ve şema doğrulaması ayrı katmanlardır.",
+    "Architecture and native integration flow",
+    "flow"
+  ],
+  [
+    "PE structure and file identity",
+    "Structure comes from the parser and byte identity comes from the digest",
+    [
+      "Check DOS and PE header ranges",
+      "Validate bounded sections and offsets",
+      "Compare an explicit baseline and current manifest"
+    ],
+    "RVA ile dosya ofsetini ayırın. SHA-256 kaynağın gerçek dünyadaki geçmişini kurmaz.",
+    "Microsoft PE Format and Part 03 evidence"
+  ],
+  [
+    "File patterns and event rules use separate inputs",
+    "The lab uses real engines with classroom rules",
+    [
+      "YARA-X evaluates one explicitly named benign file",
+      "pySigma validates rules for the restricted local evaluator",
+      "Process inventory compares separately authored snapshots"
+    ],
+    "Eğitim kuralları sabit örnekleri işler. Canlı uç nokta verisi toplanmaz.",
+    "Rule support documentation"
+  ],
+  [
+    "Correlation adds scope to an observation",
+    "A matching rule can link multiple evidence types",
+    [
+      "Host and session limit the case scope",
+      "Time windows and process instance IDs constrain joins",
+      "T1014 gives educational context to a linked finding"
+    ],
+    "T1014 eşlemesini bir sınıflandırma örneği olarak anlatın. Gerçek ihlal çıkarımı yapılmaz.",
+    "MITRE ATT&CK T1014 and Part 11 report"
+  ],
+  [
+    "Ghidra shows two builds of the same worksheet",
+    "Four selected functions, Ghidra 12.2 and Temurin 25.0.5.1+2",
+    [],
+    "Boyut farkı derleyici, hata ayıklama ve bağlayıcı seçimlerinin birleşimidir. Decompiler çıktısı kaynak C++ değildir.",
+    "Part 08 canonical Debug/Release JSON",
+    "re"
+  ],
+  [
+    "A UTC timeline preserves untimed evidence",
+    "Case identity, acquisition context and observed time remain distinct",
+    [
+      "14 verified evidence files",
+      "12 UTC observations and 15 untimed observations",
+      "6 linked findings and 1 T1014 educational mapping"
+    ],
+    "Bu sayılar yeni Part 11 çalıştırmasına aittir. Part 09 örneği ayrı tutulur.",
+    "Part 11 report and timeline"
+  ],
+  [
+    "One model produces JSON and HTML",
+    "A repeat run preserves the canonical case model",
+    [
+      "Case, evidence and finding IDs match",
+      "Severity and confidence appear in the HTML table",
+      "Changing a report copy fails verification"
+    ],
+    "HTML görüşü güvenli kaçışlama ve aynı modelden yeniden oluşturma ile doğrulandı. Değişken işlem zamanları ayrı alanlardadır.",
+    "Part 11 demo-validation.json",
+    "report"
+  ],
+  [
+    "Validation records define what passed",
+    "Part 10 Windows evidence and Part 11 clean demo evidence",
+    [
+      "117 Python tests and 139 subtests",
+      "22 CTest passes per Windows configuration, with three skips",
+      "31 CLI calls in the clean Windows demo"
+    ],
+    "Sayıların farklı çalıştırmalar ve kapsamlar olduğunu belirtin. Linux CTest çalıştırılmadı.",
+    "Part 10 matrix and Part 11 demo validation"
+  ],
+  [
+    "Holdout outcomes match classroom labels",
+    "39 observations across three units, including nine expected ambiguous outcomes",
+    [],
+    "Precision, recall ve F1 ikili sonuçlarda 1,00. Veri küçük ve sentetiktir. Sonucu gerçek dünya performansına genellemeyin.",
+    "Frozen Part 10 holdout results",
+    "holdout"
+  ],
+  [
+    "Coverage applies to the measured process",
+    "Windows coverage by metric",
+    [],
+    "Kapsam, testin yürüttüğü kodu anlatır. Güvenliğin kanıtı değildir. Linux ve C++ dal kapsamı ölçülmedi.",
+    "Part 10 Python and C++ coverage",
+    "coverage"
+  ],
+  [
+    "Startup is included in every benchmark",
+    "Median wall time across three runs per operation",
+    [],
+    "Veriler 12 işlem için üçer ölçümden alınmıştır. Tepe bellek ve ölçek ölçülmedi.",
+    "Part 10 performance and CycloneDX evidence",
+    "performance"
+  ],
+  [
+    "The release gate remains closed",
+    "Windows evidence and outstanding checks are tracked separately",
+    [
+      "V01 | Linux runtime and UBSan remain open",
+      "V02 and S02 | Actual Windows symlink and OS isolation remain open",
+      "V03 | Frozen holdout PASS"
+    ],
+    "Hosted CI çalıştırılmadı. Ghidra GUI ekran görüntüsü engelli. Debugger ve fiilî Volatility çalıştırılmadı.",
+    "Part 10 acceptance matrix and release readiness"
+  ],
+  [
+    "The result is a reproducible classroom case",
+    "Read the source evidence alongside the claims",
+    [
+      "Microsoft PE/COFF and JSON Schema Draft 2020-12",
+      "MITRE ATT&CK T1014 and NIST SP 800-61r3 / 800-86",
+      "Part 08 RE, Part 10 validation and Part 11 demo records"
+    ],
+    "Kapanışta rapor paketini ve doğrulama komutunu gösterin. Projenin eğitim sınırını ve yayımlama durumunu koruyun.",
+    "Technical references and claim-evidence matrix"
+  ]
+]

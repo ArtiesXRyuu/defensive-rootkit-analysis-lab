@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <CodeCoverage>
+    <ModulePaths>
+      <Include>
+        <ModulePath>.*[\\/](defensive-lab-native|native-core-tests|native-pe-tests)\.exe$</ModulePath>
+      </Include>
+    </ModulePaths>
+    <Sources>
+      <Include>
+        <Source>.*[\\/]native[\\/]src[\\/].*</Source>
+        <Source>.*[\\/]native[\\/]include[\\/].*</Source>
+      </Include>
+      <Exclude>
+        <Source>.*[\\/]native[\\/]tests[\\/].*</Source>
+      </Exclude>
+    </Sources>
+    <CollectFromChildProcesses>True</CollectFromChildProcesses>
+    <EnableStaticNativeInstrumentation>True</EnableStaticNativeInstrumentation>
+    <EnableStaticNativeInstrumentationRestore>True</EnableStaticNativeInstrumentationRestore>
+    <EnableDynamicNativeInstrumentation>False</EnableDynamicNativeInstrumentation>
+  </CodeCoverage>
+</Configuration>

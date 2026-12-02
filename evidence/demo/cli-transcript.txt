@@ -1,0 +1,144 @@
+$ defensive-lab --version
+exit 0
+0.1.0
+
+$ defensive-lab --help
+exit 0
+usage: defensive-lab
+                     {yara-validate,yara-scan,sigma-validate,sigma-evaluate,correlate,attack-map,case-validate,evidence-verify,timeline-build,case-report,report-verify,memory-education,native-metadata,native-pe-metadata,hash,manifest-create,manifest-diff,ioc-validate,events-normalize,process-inventory,process-snapshot-compare,ioc-match}
+                     ...
+
+Offline defensive laboratory CLI.
+
+positional arguments:
+  {yara-validate,yara-scan,sigma-validate,sigma-evaluate,correlate,attack-map,case-validate,evidence-verify,timeline-build,case-report,report-verify,memory-education,native-metadata,native-pe-metadata,hash,manifest-create,manifest-diff,ioc-validate,e
+[output excerpted]
+
+$ defensive-lab manifest-create --fixture-root $FIXTURE\baseline --file classroom.txt --manifest-id baseline --scope-id part07-classroom --source lab-synthetic --fixture-label baseline
+exit 0
+{"artifacts":[{"artifact_id":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","provenance":{"fixture_label":"baseline","kind":"synthetic_fixture","source":"lab-synthetic"},"relative_path":"classroom.txt","sha256":"5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582","size_bytes":33,"synthetic":true}],"fixture_label":"baseline","limitations":["This manifest represents an explicit synthetic fixture inventory."],"manifest_id":"baseline","schema_version":"0.1.0","scope_id":"part07-classroom","source":"lab-synthetic","synthetic":true,"tool_version":"0.1.0"}
+
+$ defensive-lab manifest-create --fixture-root $FIXTURE\current --file classroom.txt --manifest-id current --scope-id part07-classroom --source lab-synthetic --fixture-label current
+exit 0
+{"artifacts":[{"artifact_id":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","provenance":{"fixture_label":"current","kind":"synthetic_fixture","source":"lab-synthetic"},"relative_path":"classroom.txt","sha256":"9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2","size_bytes":71,"synthetic":true}],"fixture_label":"current","limitations":["This manifest represents an explicit synthetic fixture inventory."],"manifest_id":"current","schema_version":"0.1.0","scope_id":"part07-classroom","source":"lab-synthetic","synthetic":true,"tool_version":"0.1.0"}
+
+$ defensive-lab manifest-diff --record-root $FIXTURE --baseline baseline.json --current current.json
+exit 0
+{"added":[],"baseline_manifest_id":"baseline","current_manifest_id":"current","limitations":["Changes compare hash and size; renames appear as removal and addition."],"modified":[{"artifact_id":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","current":{"sha256":"9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2","size_bytes":71},"previous":{"sha256":"5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582","size_bytes":33},"relative_path":"classroom.txt"}],"removed":[],"schema_version":"0.1.0","scope_id":"part07-classroom","summary":{"added":0,"modified":1,"removed":0,"unchanged":0},"tool_version":"0.1.0","unchanged":[]}
+
+$ defensive-lab ioc-match --record-root $FIXTURE --manifest current.json --catalog catalog.json --as-of 2026-01-02T00:06:00Z
+exit 0
+{"as_of":"2026-01-02T00:06:00Z","catalog_id":"classroom-indicators","limitations":["Synthetic SHA-256 equality is an observation, not a malware or breach diagnosis.","Confidence is a catalog label, not a probability or accuracy metric."],"manifest_id":"current","matches":[{"artifact_id":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","as_of":"2026-01-02T00:06:00Z","confidence":"low","explanation":"Exact equality with an active synthetic SHA-256 indicator.","indicator_id":"classroom-worksheet","indicator_type":"sha256","limitations":["Synthetic SHA-256 equality is an observation, not a malware or breach diagnosis.","Confidence is a catalog label, not a probability
+[output excerpted]
+
+$ defensive-lab events-normalize --fixture-root $FIXTURE --file events.jsonl --format jsonl --manifest current.json
+exit 0
+{"artifact_manifest_id":"current","artifact_references":[{"artifact_id":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","event_id":"class-file","status":"resolved"}],"events":[{"artifact_id":null,"event_id":"class-start","event_type":"process_start","host_id":"classroom-host","label":null,"limitations":[],"parent_id":null,"process_id":23,"provenance":{"fixture_id":"integration-event-source","kind":"synthetic_fixture"},"schema_version":"0.2.0","session_id":"classroom-session","source":"lab-synthetic","synthetic":true,"timestamp_utc":"2026-01-02T00:01:15.000000Z"},{"artifact_id":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","event_id":"
+[output excerpted]
+
+$ defensive-lab process-inventory --fixture-root $FIXTURE --events events.json
+exit 0
+{"limitations":["Lifecycles describe collected observations, not live state.","Simultaneous observations do not imply causal order."],"processes":[{"evidence_event_ids":["class-start","class-stop"],"host_id":"classroom-host","lifecycle_status":"stopped","limitations":[],"parent_id":null,"parent_process_instance_id":null,"process_id":23,"process_instance_id":"process-class-start","relationship_status":"no_parent_declared","session_id":"classroom-session","start_event_id":"class-start","start_timestamp_utc":"2026-01-02T00:01:15.000000Z","stop_event_id":"class-stop","stop_timestamp_utc":"2026-01-02T00:07:00.000000Z"}],"schema_version":"0.2.0","synthetic":true,"unpaired_stops":[]}
+
+$ defensive-lab process-snapshot-compare --fixture-root $FIXTURE --events events.json --snapshot snapshot.json
+exit 0
+{"both":[],"event_only":[{"event_instance_ids":["process-class-start"],"process_id":23,"reason":"no_snapshot_row","snapshot_process":null}],"host_id":"classroom-host","limitations":["Comparison uses event evidence available through the snapshot time.","Disagreement or absence is not a security diagnosis."],"schema_version":"0.2.0","session_id":"classroom-session","snapshot_id":"class-detached-snapshot","snapshot_only":[],"summary":{"both":0,"event_only":1,"snapshot_only":0,"uncertain":0},"synthetic":true,"timestamp_utc":"2026-01-02T00:03:00.000000Z","uncertain":[]}
+
+$ defensive-lab yara-scan --fixture-root $FIXTURE\current --file classroom.txt --rule-root $FIXTURE\yara --rule single.yar --rule-metadata metadata.json
+exit 0
+{"engine":"yara-x","engine_version":"1.25.0","evaluations":[{"artifact_id":"artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561","artifact_sha256":"9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2","confidence":80,"engine":"yara-x","engine_version":"1.25.0","explanation":"Matches the classroom amber marker.","limitations":["Classroom annotations apply only to designated synthetic evidence."],"match_status":"match","relative_path":"classroom.txt","rule_id":"lab_marker_single","rule_version":"1.0.0","schema_version":"0.1.0","severity":"info","source_sha256":"c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e","synthetic":true}],"findings":[{"
+[output excerpted]
+
+$ defensive-lab sigma-evaluate --fixture-root $FIXTURE --events events.json --rule-root $FIXTURE --rule part07.yml --rule-metadata sigma-metadata.json
+exit 0
+{"engine":"pysigma","engine_version":"2.2.0","evaluations":[{"confidence":50,"engine":"pysigma","engine_version":"2.2.0","event_id":"class-file","explanation":"Matches the authored worksheet revision.","host_id":"classroom-host","limitations":["Classroom exercise only."],"match_status":"match","rule_id":"018ed985-6f6a-4adc-9fbf-1c3cd48da007","rule_version":"1.0.0","schema_version":"0.1.0","session_id":"classroom-session","severity":"info","source_sha256":"55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c","synthetic":true,"timestamp_utc":"2026-01-02T00:02:00.000000Z"}],"findings":[{"confidence":50,"engine":"pysigma","engine_version":"2.2.0","evidence_ids":["class-file"],"expla
+[output excerpted]
+
+$ defensive-lab native-metadata --fixture-root $FIXTURE --file current/classroom.txt
+exit 0
+{"analysis_status":"completed","errors":[],"file_type":"regular","limitations":["Content was not inspected."],"relative_path":"current/classroom.txt","schema_version":"0.1.0","size_bytes":71,"tool_version":"0.1.0"}
+
+$ defensive-lab hash --fixture-root $FIXTURE --file current/classroom.txt
+exit 0
+{"relative_path":"current/classroom.txt","schema_version":"0.1.0","sha256":"9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2","size_bytes":71,"tool_version":"0.1.0"}
+
+$ defensive-lab native-pe-metadata --fixture-root $FIXTURE --file synthetic64.bin
+exit 0
+{"analysis_status":"completed","architecture":"x86_64","characteristics":34,"entry_point_rva":0,"errors":[],"file_alignment":512,"file_type":"regular","image_base":"0xfedcba9876543210","limitations":["Header metadata only.","COFF timestamp is unverified.","Loadability and safety were not evaluated."],"machine":34404,"number_of_sections":1,"optional_header_size":112,"pe_format":"PE32+","relative_path":"synthetic64.bin","schema_version":"0.1.0","section_alignment":4096,"sections":[{"characteristics":1073741888,"name":"A\\xff\\x01\\x5cZ","name_bytes_hex":"41ff015c5a0080fe","raw_offset":240,"raw_size":16,"virtual_address":4096,"virtual_size":16}],"size_bytes":256,"size_of_headers":240,"size_of_i
+[output excerpted]
+
+$ defensive-lab ioc-validate --record-root $FIXTURE --catalog catalog.json
+exit 0
+{"catalog_id":"classroom-indicators","indicators":[{"confidence":"low","created_at":"2026-01-02T00:00:00Z","expiry":"2026-01-03T00:00:00Z","indicator_id":"classroom-worksheet","provenance":{"kind":"synthetic_fixture","source":"lab-synthetic"},"source":"lab-synthetic","synthetic":true,"type":"sha256","value":"9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2"}],"schema_version":"0.1.0","synthetic":true}
+
+$ defensive-lab yara-validate --fixture-root $FIXTURE\current --file classroom.txt --rule-root $FIXTURE\yara --rule single.yar --rule-metadata metadata.json
+exit 0
+{"engine":"yara-x","engine_version":"1.25.0","evaluations":[],"findings":[],"limitations":["Educational observations from synthetic evidence only.","Severity and confidence are rule annotations."],"operation":"validate","rules":[{"rule_id":"lab_marker_single","rule_version":"1.0.0","source_sha256":"c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e"}],"schema_version":"0.1.0","synthetic":true}
+
+$ defensive-lab sigma-validate --rule-root $FIXTURE --rule part07.yml --rule-metadata sigma-metadata.json
+exit 0
+{"engine":"pysigma","engine_version":"2.2.0","evaluations":[],"findings":[],"limitations":["Educational observations from synthetic evidence only.","Severity and confidence are rule annotations."],"operation":"validate","rules":[{"rule_id":"018ed985-6f6a-4adc-9fbf-1c3cd48da007","rule_version":"1.0.0","source_sha256":"55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c"}],"schema_version":"0.1.0","synthetic":true}
+
+$ defensive-lab memory-education --fixture-root $FIXTURE --file memory.json
+exit 0
+{"limitations":["The rows are independent authored tables.","Differences alone do not establish hidden processes or a security finding."],"memory_status":{"actual_execution":"not_run","advanced_volatility":"blocked","prerequisites":["Approved benign memory image","Verified rights and provenance","Sensitive-data assurance","Approved isolated runtime","Matching operating-system metadata and offline symbols"],"synthetic":"available"},"results":[{"left_observation":"a-101","process_id":101,"right_observation":"b-101","status":"consistent"},{"left_observation":"a-102","process_id":102,"right_observation":null,"status":"left_only"},{"left_observation":"a-103","process_id":103,"right_observation":"
+[output excerpted]
+
+$ defensive-lab correlate --fixture-root $FIXTURE --case case.json
+exit 0
+{"case_id":"part11-worksheet","evaluations":[{"finding_ids":["finding-ebc2808fac55d932cb80a76c292cde62147490523d0b67a791ddfaf14e9532b2"],"limitations":["A content observation does not establish that a process used the file.","Detection and inventory evidence derived from the same event are not independent."],"match_status":"match","rule_id":"artifact-event","rule_version":"1.0.0"},{"finding_ids":["finding-08a69ece2b70ce9fb659de468de7f881c88f75705ee3494829f47aa18c96e431"],"limitations":["The shared process identifier describes a synthetic lifetime. It does not establish file use or causal order.","ATT&CK is an educational technique reference."],"match_status":"match","rule_id":"combined-obser
+[output excerpted]
+
+$ defensive-lab attack-map --fixture-root $FIXTURE --case case.json --result correlation.json --mapping mapping.json --technique T1014
+exit 0
+{"case_id":"part11-worksheet","mappings":[{"educational_context":"Synthetic taxonomy exercise.","evidence_ids":["artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909","event:class-file","event:class-start","process:process-class-start","snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"],"framework":"MITRE ATT&CK Enterprise","framework_version":"20.1","limitations":["An ATT&CK reference does not establish rootkit presence or causal behavior."],"mapping_rationale":"A synthetic observation gap, manifest deviation and related event provide a classroom ex
+[output excerpted]
+
+$ defensive-lab case-validate --fixture-root $FIXTURE --case forensic.json
+exit 0
+{"case_id":"part11-worksheet","metrics":{"ambiguous_observations":0,"analysis_sources":12,"failed_integrity":0,"findings":6,"findings_by_severity":{"info":5,"low":1},"indeterminate_evaluations":0,"missing_sources":0,"report_verification_status":"see_package_manifest","timeline_records":12,"total_evidence":14,"untimed_observations":15,"verified_evidence":14},"schema_version":"0.1.0","status":"complete"}
+
+$ defensive-lab evidence-verify --fixture-root $FIXTURE --case forensic.json
+exit 0
+{"case_id":"part11-worksheet","evidence":[{"acquisition_context":"Fresh classroom fixture or installed CLI result.","analyst":"ANALYST-LAB-011","availability":"available","case_id":"part11-worksheet","evidence_id":"artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","integrity_status":"verified","kind":"artifact","limitations":["Synthetic classroom scope."],"provenance":"authored_fixture","relative_path":"current/classroom.txt","schema_version":"0.2.0","sha256":"9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2","size_bytes":71,"source":"artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3","source_evidence_ids":[],"source_i
+[output excerpted]
+
+$ defensive-lab timeline-build --fixture-root $FIXTURE --case forensic.json
+exit 0
+{"case_id":"part11-worksheet","records":[{"case_id":"part11-worksheet","category":"baseline-manifest","description":"Manifest observation supplied for this classroom scope.","evidence_ids":["correlation-input:demo-context","manifest:baseline"],"limitations":["Equal timestamps do not establish causal order."],"source":"correlation-input:demo-context","synthetic":true,"time_type":"observation","timeline_id":"timeline-84541d95fc27d779e31c7ca2a894bc2a0b4c0b88d595fb79d7e418a473926191","timestamp_utc":"2026-01-02T00:00:00.000000Z"},{"case_id":"part11-worksheet","category":"process_start","description":"Normalized synthetic event class-start.","evidence_ids":["correlation-input:demo-context","event
+[output excerpted]
+
+$ defensive-lab case-report --fixture-root $FIXTURE --case forensic.json --output-root $OUTPUT --package $PACKAGE
+exit 0
+{"case_id":"part11-worksheet","case_status":"complete","files":[{"artifact_type":"case-manifest","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"case-manifest.json","schema_version":"0.2.0","sha256":"b0541fab83f35cd524a345fa22a3858a363ea3ff3aa16925862f36fd5e67629c","size_bytes":16711},{"artifact_type":"timeline","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"timeline.json","schema_version":"0.1.0","sha256":"cfee3db1389e4a2e8267c64a684d50515b3fa4c19578e04ca9d8ad1ea0786075","size_bytes":13329},{"artifact_type":"report","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"report.json","schema_version"
+[output excerpted]
+
+$ defensive-lab report-verify --output-root $OUTPUT --package $PACKAGE
+exit 0
+{"case_id":"part11-worksheet","files":[{"artifact_type":"case-manifest","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"case-manifest.json","schema_version":"0.2.0","sha256":"b0541fab83f35cd524a345fa22a3858a363ea3ff3aa16925862f36fd5e67629c","size_bytes":16711},{"artifact_type":"timeline","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"timeline.json","schema_version":"0.1.0","sha256":"cfee3db1389e4a2e8267c64a684d50515b3fa4c19578e04ca9d8ad1ea0786075","size_bytes":13329},{"artifact_type":"report","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"report.json","schema_version":"0.2.0","sha256":"39a37f
+[output excerpted]
+
+$ defensive-lab case-report --fixture-root $FIXTURE --case forensic.json --output-root $OUTPUT --package $PACKAGE
+exit 3
+error: REPORT_ALREADY_EXISTS: The report package or an output file already exists.
+
+$ defensive-lab hash --fixture-root $FIXTURE --file ../outside.txt
+exit 3
+error: UNSAFE_PATH: The fixture path or identity is unsafe.
+
+$ defensive-lab native-pe-metadata --fixture-root $FIXTURE --file current/classroom.txt
+exit 3
+error: PE_FORMAT_REJECTED: The native helper rejected the PE format.
+
+$ defensive-lab case-report --fixture-root $FIXTURE --case forensic.json --output-root $OUTPUT --package $PACKAGE-repeat
+exit 0
+{"case_id":"part11-worksheet","case_status":"complete","files":[{"artifact_type":"case-manifest","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"case-manifest.json","schema_version":"0.2.0","sha256":"b0541fab83f35cd524a345fa22a3858a363ea3ff3aa16925862f36fd5e67629c","size_bytes":16711},{"artifact_type":"timeline","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"timeline.json","schema_version":"0.1.0","sha256":"cfee3db1389e4a2e8267c64a684d50515b3fa4c19578e04ca9d8ad1ea0786075","size_bytes":13329},{"artifact_type":"report","case_id":"part11-worksheet","generation_status":"complete","relative_filename":"report.json","schema_version"
+[output excerpted]
+
+$ defensive-lab report-verify --output-root $OUTPUT --package $PACKAGE-repeat
+exit 3
+error: REPORT_HASH_MISMATCH: A report package file differs from its size or digest record.
+
+$ defensive-lab evidence-verify --fixture-root $FIXTURE --case integrity-negative.json
+exit 3
+error: EVIDENCE_HASH_MISMATCH: An evidence file differs from the declared or original digest and size.

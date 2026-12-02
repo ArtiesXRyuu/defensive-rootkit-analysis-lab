@@ -1,0 +1,419 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:detection-result:0.1.0",
+  "title": "Synthetic detection result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "engine",
+    "engine_version",
+    "schema_version",
+    "synthetic",
+    "operation",
+    "rules",
+    "evaluations",
+    "findings",
+    "limitations"
+  ],
+  "properties": {
+    "engine": {
+      "enum": [
+        "yara-x",
+        "pysigma"
+      ]
+    },
+    "engine_version": {
+      "type": "string",
+      "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "operation": {
+      "enum": [
+        "validate",
+        "evaluate"
+      ]
+    },
+    "rules": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/$defs/rule"
+      },
+      "minItems": 1
+    },
+    "evaluations": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "$ref": "#/$defs/evaluation"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      }
+    }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule_id",
+        "rule_version",
+        "source_sha256"
+      ],
+      "properties": {
+        "rule_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "rule_version": {
+          "type": "string",
+          "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "evaluation": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rule_id",
+            "rule_version",
+            "source_sha256",
+            "engine",
+            "engine_version",
+            "schema_version",
+            "synthetic",
+            "explanation",
+            "limitations",
+            "severity",
+            "confidence",
+            "match_status",
+            "artifact_id",
+            "artifact_sha256",
+            "relative_path"
+          ],
+          "properties": {
+            "rule_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            },
+            "rule_version": {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+            },
+            "source_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "engine": {
+              "const": "yara-x"
+            },
+            "engine_version": {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+            },
+            "schema_version": {
+              "const": "0.1.0"
+            },
+            "synthetic": {
+              "const": true
+            },
+            "explanation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "limitations": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              }
+            },
+            "severity": {
+              "enum": [
+                "info",
+                "low",
+                "medium",
+                "high",
+                "critical"
+              ]
+            },
+            "confidence": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "match_status": {
+              "enum": [
+                "match",
+                "no_match"
+              ]
+            },
+            "artifact_id": {
+              "type": "string",
+              "pattern": "^artifact-[a-f0-9]{64}$"
+            },
+            "artifact_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "relative_path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1024
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rule_id",
+            "rule_version",
+            "source_sha256",
+            "engine",
+            "engine_version",
+            "schema_version",
+            "synthetic",
+            "explanation",
+            "limitations",
+            "severity",
+            "confidence",
+            "match_status",
+            "event_id",
+            "host_id",
+            "session_id",
+            "timestamp_utc"
+          ],
+          "properties": {
+            "rule_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            },
+            "rule_version": {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+            },
+            "source_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "engine": {
+              "const": "pysigma"
+            },
+            "engine_version": {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+            },
+            "schema_version": {
+              "const": "0.1.0"
+            },
+            "synthetic": {
+              "const": true
+            },
+            "explanation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "limitations": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              }
+            },
+            "severity": {
+              "enum": [
+                "info",
+                "low",
+                "medium",
+                "high",
+                "critical"
+              ]
+            },
+            "confidence": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "match_status": {
+              "enum": [
+                "match",
+                "no_match",
+                "indeterminate"
+              ]
+            },
+            "event_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            },
+            "host_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            },
+            "session_id": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            },
+            "timestamp_utc": {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
+            }
+          }
+        }
+      ]
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule_id",
+        "rule_version",
+        "source_sha256",
+        "engine",
+        "engine_version",
+        "schema_version",
+        "synthetic",
+        "explanation",
+        "limitations",
+        "severity",
+        "confidence",
+        "match_status",
+        "finding_id",
+        "evidence_ids"
+      ],
+      "properties": {
+        "rule_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "rule_version": {
+          "type": "string",
+          "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "engine": {
+          "enum": [
+            "yara-x",
+            "pysigma"
+          ]
+        },
+        "engine_version": {
+          "type": "string",
+          "pattern": "^[0-9]+(?:\\.[0-9]+){2}$"
+        },
+        "schema_version": {
+          "const": "0.2.0"
+        },
+        "synthetic": {
+          "const": true
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "limitations": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          }
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "confidence": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "match_status": {
+          "const": "match"
+        },
+        "finding_id": {
+          "type": "string",
+          "pattern": "^finding-[a-f0-9]{64}$"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^(?:artifact-[a-f0-9]{64}|[A-Za-z0-9][A-Za-z0-9._-]{0,63})$"
+          }
+        }
+      },
+      "$id": "urn:defensive-lab:schema:finding:0.2.0",
+      "title": "Synthetic positive finding"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "validate"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluations": {
+            "maxItems": 0
+          },
+          "findings": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ]
+}

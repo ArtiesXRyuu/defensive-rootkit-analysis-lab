@@ -1,0 +1,5 @@
+LAB SYNTHETIC FIXTURE
+Gauge readings
+LAB_TRAINING_RIVER 24cm
+Observation point LAB_TRAINING_BRIDGE, 14:00.
+Check the arithmetic.

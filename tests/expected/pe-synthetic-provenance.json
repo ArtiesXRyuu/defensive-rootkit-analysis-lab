@@ -1,0 +1,193 @@
+{
+  "source": "tests/fixtures/pe/synthetic.py",
+  "generation": "Deterministic synthetic fixed headers and zero padding",
+  "scenario": "Case ID names the boundary or format check",
+  "fixtures": {
+    "synthetic32.bin": {
+      "sha256": "efa2c21e069eb5ddc3c7e463b0e70680e9c0ed7330708beb48b948c18e16b72f",
+      "size_bytes": 224,
+      "expected_exit": 0,
+      "expected_diagnostic": null
+    },
+    "synthetic64.bin": {
+      "sha256": "c4f7cc19bff09018def87f7908170d3e946c054b61a877f64486159ea844ce4e",
+      "size_bytes": 256,
+      "expected_exit": 0,
+      "expected_diagnostic": null
+    },
+    "max-sections.bin": {
+      "sha256": "8ca54827dd47536683db9f422cf3df547ff546cf18d577a568f2dba786ef2ceb",
+      "size_bytes": 4024,
+      "expected_exit": 0,
+      "expected_diagnostic": null
+    },
+    "empty.bin": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_DOS"
+    },
+    "dos-63.bin": {
+      "sha256": "c4323d56b75e26c0e1fc9245cd339f8be44917df494b6f6db48becae9050b06b",
+      "size_bytes": 63,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_DOS"
+    },
+    "mz-bad.bin": {
+      "sha256": "08f78647e77c891f2066721a25d7b613845884664c264909bbeb2422df2a4170",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_DOS_SIGNATURE"
+    },
+    "offset-in-dos.bin": {
+      "sha256": "f243700aa860ed67bdf125b770e710caf32dd9c6338068691327eab505f219d0",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INVALID_OFFSET"
+    },
+    "offset-unsigned.bin": {
+      "sha256": "bb112c8c6110ab0a230fa79f78d42ccffba102b8d9d23b821242776249e4f281",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INVALID_OFFSET"
+    },
+    "offset-beyond.bin": {
+      "sha256": "26a770cfa75f78b85f9286788ab47edaf2a2456f7e2f00c591df81f4ad4cd821",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INVALID_OFFSET"
+    },
+    "signature-missing.bin": {
+      "sha256": "7ce4f68e5fe57b02ef5b4db04087439c3ec77b492711e460aabbd47a25da618d",
+      "size_bytes": 64,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_MISSING_SIGNATURE"
+    },
+    "signature-partial.bin": {
+      "sha256": "648d47c14e5d3a220c922b3d2359a1609073c0aa1c99afe4e545eda14fccc71a",
+      "size_bytes": 67,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_MISSING_SIGNATURE"
+    },
+    "signature-bad.bin": {
+      "sha256": "5cda55d4284a6b5c2c1387d24e53e5a84196ab4330e62564904ce22727af4b57",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_SIGNATURE"
+    },
+    "coff-partial.bin": {
+      "sha256": "99a4a241dbb9a142e8f5561a79579a2722c021dacd9cdc0a7b71793e2549113f",
+      "size_bytes": 87,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_COFF"
+    },
+    "machine-arm64.bin": {
+      "sha256": "6d0dd04860838e8a0b2af67f67a0f92bf483e2c4c5fa4884c5ca52fc2f88a87f",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_UNSUPPORTED_MACHINE"
+    },
+    "magic-rom.bin": {
+      "sha256": "22ebfde9c648ac1b31d542e156d192f99057318c49ee340b145cb394d86902cc",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_UNSUPPORTED_FORMAT"
+    },
+    "optional-at-eof.bin": {
+      "sha256": "ad0fe3b0b8bf22d793630c86289f2d4049cfe46c6ebb97c6d5db261487251134",
+      "size_bytes": 183,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_OPTIONAL"
+    },
+    "optional-declared-at-max.bin": {
+      "sha256": "2ca6e058454e7cc48371c462a072c5629ebe034761c9a5f97f604c997b66e1c4",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_OPTIONAL"
+    },
+    "optional-short.bin": {
+      "sha256": "4826c1855780a9db78543c79ed676a115060d079e3b0001217db7f7cddf85333",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_OPTIONAL_HEADER"
+    },
+    "optional-magic-partial.bin": {
+      "sha256": "98a9d672e948d0a5f60212e81a1958ae93abd2abdcda422f1e1a9ce68aa848b8",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_OPTIONAL_HEADER"
+    },
+    "mismatch-x86.bin": {
+      "sha256": "ca234d5f703397e7adf865f952a4ae4b4e76285c8caeb181783fc4e2d6f7c1d1",
+      "size_bytes": 256,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INCONSISTENT_HEADERS"
+    },
+    "mismatch-amd64.bin": {
+      "sha256": "e9ab4e93c26af368031d446859ceaee12fa51917b969079484873818ad15133f",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INCONSISTENT_HEADERS"
+    },
+    "sections-zero.bin": {
+      "sha256": "375518b9b4527b1c9a6e00b50d40b0a3afec4d5244145250ace6c568c5408971",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_SECTION_COUNT"
+    },
+    "sections-97.bin": {
+      "sha256": "7bd7736177f3da61ea8259bee320d7d7d7b01b84ef315946b7dc73bdb1dfac1c",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_SECTION_COUNT"
+    },
+    "section-last-byte.bin": {
+      "sha256": "79adf6243f0966d01f841b96f6003b003b0045ee9e0f2a1696df037d436b7890",
+      "size_bytes": 223,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_SECTIONS"
+    },
+    "section-table-outside.bin": {
+      "sha256": "3ef691873a343f32c74603cef6cee2eb6dd663ac4d5d42995f094e1f7eefcce5",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_TRUNCATED_SECTIONS"
+    },
+    "headers-before-end.bin": {
+      "sha256": "39631011c38c49da1894e3e4bf41d7b49419b163deba013f8b4ab9c9c67d8535",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INCONSISTENT_HEADERS"
+    },
+    "headers-beyond-eof.bin": {
+      "sha256": "ccf76505f0d6a80bb2125c0498a623faf4b44534fb1dd1a258976c43e9baba13",
+      "size_bytes": 224,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_INCONSISTENT_HEADERS"
+    },
+    "raw-offset-beyond.bin": {
+      "sha256": "b5a0d74c324299117afb174d75161516be91a5868f98f84fbc5b77e42e39fa04",
+      "size_bytes": 240,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_RAW_RANGE"
+    },
+    "raw-last-byte.bin": {
+      "sha256": "7eae7a83facd20724b4cc27db7c8ad2eee9706f658b2cce71c2dad80e5c098f6",
+      "size_bytes": 239,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_RAW_RANGE"
+    },
+    "raw-max-fields.bin": {
+      "sha256": "0016cba7c92f69516eb4417adbd4e1f65d7f0dbd267937fb83636d55bbfb30e3",
+      "size_bytes": 240,
+      "expected_exit": 6,
+      "expected_diagnostic": "PE_RAW_RANGE"
+    },
+    "oversize.bin": {
+      "sha256": "1003b1b5dc078189799a1216ce0f9fbcebb94e8b6b83c58c4b03345f07f94ced",
+      "size_bytes": 16777217,
+      "expected_exit": 3,
+      "expected_diagnostic": "FILE_TOO_LARGE"
+    }
+  }
+}

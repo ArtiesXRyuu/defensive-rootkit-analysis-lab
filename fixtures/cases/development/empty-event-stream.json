@@ -1,0 +1,174 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "empty-event-stream",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-empty-event-stream"
+  },
+  "scope": [
+    {
+      "host_id": "host-empty-event-stream",
+      "session_id": "session-empty-event-stream"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [],
+      "artifact_manifest_id": "empty-event-stream-after",
+      "artifact_references": [],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "empty-event-stream-before",
+        "scope_id": "scope-empty-event-stream",
+        "source": "lab-synthetic",
+        "fixture_label": "empty-event-stream-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-602d495c4bad0c8bf7c150ba484b637a3b008f22922c21b5c08e8a1e8d8eb6f0",
+            "relative_path": "empty-event-stream.txt",
+            "size_bytes": 49,
+            "sha256": "a5bdbe4bfc2a9dfe68d0a21c2894059744a1150004fd50be52ed8eec2cad436c",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "empty-event-stream-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "empty-event-stream-after",
+        "scope_id": "scope-empty-event-stream",
+        "source": "lab-synthetic",
+        "fixture_label": "empty-event-stream-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-602d495c4bad0c8bf7c150ba484b637a3b008f22922c21b5c08e8a1e8d8eb6f0",
+            "relative_path": "empty-event-stream.txt",
+            "size_bytes": 49,
+            "sha256": "a5bdbe4bfc2a9dfe68d0a21c2894059744a1150004fd50be52ed8eec2cad436c",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "empty-event-stream-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "empty-event-stream-before",
+        "current_manifest_id": "empty-event-stream-after",
+        "scope_id": "scope-empty-event-stream",
+        "added": [],
+        "modified": [],
+        "removed": [],
+        "unchanged": [
+          {
+            "relative_path": "empty-event-stream.txt",
+            "artifact_id": "artifact-602d495c4bad0c8bf7c150ba484b637a3b008f22922c21b5c08e8a1e8d8eb6f0",
+            "previous": {
+              "size_bytes": 49,
+              "sha256": "a5bdbe4bfc2a9dfe68d0a21c2894059744a1150004fd50be52ed8eec2cad436c"
+            },
+            "current": {
+              "size_bytes": 49,
+              "sha256": "a5bdbe4bfc2a9dfe68d0a21c2894059744a1150004fd50be52ed8eec2cad436c"
+            }
+          }
+        ],
+        "summary": {
+          "added": 0,
+          "modified": 0,
+          "removed": 0,
+          "unchanged": 1
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-empty-event-stream",
+        "session_id": "session-empty-event-stream",
+        "baseline_utc": "2026-01-19T00:00:00Z",
+        "current_utc": "2026-01-19T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "empty-event-stream-snapshot",
+        "host_id": "host-empty-event-stream",
+        "session_id": "session-empty-event-stream",
+        "timestamp_utc": "2026-01-19T00:02:30Z",
+        "processes": [],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "empty-event-stream-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "empty-event-stream-snapshot",
+        "host_id": "host-empty-event-stream",
+        "session_id": "session-empty-event-stream",
+        "timestamp_utc": "2026-01-19T00:02:30.000000Z",
+        "both": [],
+        "event_only": [],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 0,
+          "event_only": 0,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "artifact_id": null,
+  "event_id": "class-start",
+  "event_type": "process_start",
+  "host_id": "classroom-host",
+  "label": null,
+  "limitations": [],
+  "parent_id": null,
+  "process_id": 23,
+  "provenance": {
+    "fixture_id": "integration-event-source",
+    "kind": "synthetic_fixture"
+  },
+  "schema_version": "0.2.0",
+  "session_id": "classroom-session",
+  "source": "lab-synthetic",
+  "synthetic": true,
+  "timestamp_utc": "2026-01-02T00:01:15.000000Z"
+}

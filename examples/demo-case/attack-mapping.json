@@ -1,0 +1,33 @@
+{
+  "case_id": "integration-classroom-case",
+  "mappings": [
+    {
+      "educational_context": "Synthetic taxonomy exercise.",
+      "evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94",
+        "event:class-file",
+        "event:class-start",
+        "process:process-class-start",
+        "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+      ],
+      "framework": "MITRE ATT&CK Enterprise",
+      "framework_version": "20.1",
+      "limitations": [
+        "An ATT&CK reference does not establish rootkit presence or causal behavior."
+      ],
+      "mapping_rationale": "A synthetic observation gap, manifest deviation and related event provide a classroom example for discussing the Rootkit technique taxonomy.",
+      "mapping_status": "educational_reference",
+      "provenance": "MITRE ATT&CK technique page and catalog version history",
+      "reference_url": "https://attack.mitre.org/techniques/T1014/",
+      "related_finding_id": "finding-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754",
+      "technique_id": "T1014",
+      "technique_name": "Rootkit",
+      "technique_version": "2.0",
+      "verified_on": "2026-12-01",
+      "version_reference_url": "https://attack.mitre.org/resources/versions/"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "synthetic": true
+}

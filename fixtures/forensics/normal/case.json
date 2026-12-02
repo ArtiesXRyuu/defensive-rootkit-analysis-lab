@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "classroom-normal-fixture",
+  "title": "Normal worksheet fixture",
+  "description": "A classroom note with no declared security finding.",
+  "analyst": "ANALYST-LAB-001",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "part09-normal-source"
+  },
+  "timestamp_utc": "2026-01-02T00:06:30Z",
+  "scope": [
+    {
+      "host_id": "classroom-host",
+      "session_id": "classroom-session"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "artifact:artifact-a04c69e0df69e65db13e7b3ae24440ab60013424bd885a7fbeab54154edb6435",
+      "kind": "artifact",
+      "source_id": "artifact-a04c69e0df69e65db13e7b3ae24440ab60013424bd885a7fbeab54154edb6435",
+      "relative_path": "note.txt",
+      "size_bytes": 24,
+      "sha256": "a04c69e0df69e65db13e7b3ae24440ab60013424bd885a7fbeab54154edb6435",
+      "availability": "available",
+      "source_evidence_ids": [],
+      "timestamp_utc": null,
+      "acquisition_context": "Included an original classroom note.",
+      "provenance": "authored_fixture",
+      "limitations": [
+        "Synthetic classroom scope."
+      ]
+    }
+  ],
+  "operation_history": [],
+  "limitations": [
+    "The note has no verified observation time."
+  ]
+}

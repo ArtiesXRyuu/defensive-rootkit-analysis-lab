@@ -1,0 +1,2606 @@
+{
+  "canonical": {
+    "attack": [
+      {
+        "educational_context": "Synthetic taxonomy exercise.",
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file",
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "framework": "MITRE ATT&CK Enterprise",
+        "framework_version": "20.1",
+        "limitations": [
+          "An ATT&CK reference does not establish rootkit presence or causal behavior."
+        ],
+        "mapping_rationale": "A synthetic observation gap, manifest deviation and related event provide a classroom example for discussing the Rootkit technique taxonomy.",
+        "mapping_status": "educational_reference",
+        "provenance": "MITRE ATT&CK technique page and catalog version history",
+        "reference_url": "https://attack.mitre.org/techniques/T1014/",
+        "related_finding_id": "finding-08a69ece2b70ce9fb659de468de7f881c88f75705ee3494829f47aa18c96e431",
+        "technique_id": "T1014",
+        "technique_name": "Rootkit",
+        "technique_version": "2.0",
+        "verified_on": "2026-12-01",
+        "version_reference_url": "https://attack.mitre.org/resources/versions/"
+      }
+    ],
+    "case": {
+      "analyst": "ANALYST-LAB-011",
+      "case_id": "part11-worksheet",
+      "case_source_sha256": "cdafb1983e6992554643dfe4b638af3141ab67f5dbe1a73ec5189912030dea81",
+      "description": "Offline defensive classroom exercise.",
+      "evidence": [
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "integrity_status": "verified",
+          "kind": "artifact",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "authored_fixture",
+          "relative_path": "current/classroom.txt",
+          "schema_version": "0.2.0",
+          "sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+          "size_bytes": 71,
+          "source": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "source_evidence_ids": [],
+          "source_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+          "integrity_status": "verified",
+          "kind": "artifact",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "authored_fixture",
+          "relative_path": "baseline/classroom.txt",
+          "schema_version": "0.2.0",
+          "sha256": "5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+          "size_bytes": 33,
+          "source": "artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+          "source_evidence_ids": [],
+          "source_id": "artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "attack:demo-mapping",
+          "integrity_status": "verified",
+          "kind": "attack",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "attack.json",
+          "schema_version": "0.2.0",
+          "sha256": "9f0e5235a189abdf4529274b50275fd2beb028a0f5aa168d6c50af9cffacdc28",
+          "size_bytes": 1502,
+          "source": "demo-mapping",
+          "source_evidence_ids": [
+            "correlation:demo-result"
+          ],
+          "source_id": "demo-mapping",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "correlation-input:demo-context",
+          "integrity_status": "verified",
+          "kind": "correlation-input",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "case.json",
+          "schema_version": "0.2.0",
+          "sha256": "23f5be7f2375a0e25d8ce8c499cef22a719fbd67cc293710de7cfef3816d9c71",
+          "size_bytes": 11104,
+          "source": "demo-context",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "source_id": "demo-context",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "correlation:demo-result",
+          "integrity_status": "verified",
+          "kind": "correlation",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "correlation.json",
+          "schema_version": "0.2.0",
+          "sha256": "f88b19b27f555d89577457bebcf69270d80df285c918699e971fee66222f1a84",
+          "size_bytes": 12657,
+          "source": "demo-result",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "demo-result",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "detection:sigma",
+          "integrity_status": "verified",
+          "kind": "detection",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "sigma.json",
+          "schema_version": "0.2.0",
+          "sha256": "0d530b8ecb08ce5e419b314939200090d51073441891118a4bc1d92a66b73a3d",
+          "size_bytes": 1558,
+          "source": "sigma",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "sigma",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "detection:yara",
+          "integrity_status": "verified",
+          "kind": "detection",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "yara.json",
+          "schema_version": "0.2.0",
+          "sha256": "7e510a79ee9ef7a7f2ab81faa11a618b35c706c80a27066ec6015c2c70e8971a",
+          "size_bytes": 1713,
+          "source": "yara",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "yara",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "events:events",
+          "integrity_status": "verified",
+          "kind": "events",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "events.json",
+          "schema_version": "0.2.0",
+          "sha256": "bca616e82da36e8a749ae40b5544ada793f52c8f3bfa6c1c4749350ce49fd2fc",
+          "size_bytes": 1699,
+          "source": "events",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "events",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "inventory:inventory",
+          "integrity_status": "verified",
+          "kind": "inventory",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "inventory.json",
+          "schema_version": "0.2.0",
+          "sha256": "fd61d04fa057b03d0a945e7359e753360821e277e2bd23a228505d49ab594064",
+          "size_bytes": 725,
+          "source": "inventory",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "inventory",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "ioc:ioc",
+          "integrity_status": "verified",
+          "kind": "ioc",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "ioc.json",
+          "schema_version": "0.2.0",
+          "sha256": "f832ee4c553f01d021802eeb26ddf54ac75addc78fc280b8ffd7c2c328535c22",
+          "size_bytes": 984,
+          "source": "ioc",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "ioc",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "manifest-diff:diff",
+          "integrity_status": "verified",
+          "kind": "manifest-diff",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "diff.json",
+          "schema_version": "0.2.0",
+          "sha256": "3765b08b5578a360f7a3fe1e9a319dd1cbb47a4771291fcf3f14f616f09112ca",
+          "size_bytes": 723,
+          "source": "diff",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "diff",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "manifest:baseline-report",
+          "integrity_status": "verified",
+          "kind": "manifest",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "baseline.json",
+          "schema_version": "0.2.0",
+          "sha256": "678d29c1f15ab8d0a31c1a8db4e589917c8525d03a3bc80f3c03ccbeaae25f17",
+          "size_bytes": 633,
+          "source": "baseline-report",
+          "source_evidence_ids": [
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "source_id": "baseline-report",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "manifest:current-report",
+          "integrity_status": "verified",
+          "kind": "manifest",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "current.json",
+          "schema_version": "0.2.0",
+          "sha256": "922943c14d3bd99c3ffe73b759792d3cdb3efdee728201a64d6072ee53885639",
+          "size_bytes": 630,
+          "source": "current-report",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+          ],
+          "source_id": "current-report",
+          "synthetic": true,
+          "timestamp_utc": null
+        },
+        {
+          "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+          "analyst": "ANALYST-LAB-011",
+          "availability": "available",
+          "case_id": "part11-worksheet",
+          "evidence_id": "snapshot:comparison",
+          "integrity_status": "verified",
+          "kind": "snapshot",
+          "limitations": [
+            "Synthetic classroom scope."
+          ],
+          "provenance": "imported_analysis",
+          "relative_path": "comparison.json",
+          "schema_version": "0.2.0",
+          "sha256": "c160ccb2a57a471df7e847b3bb875cf824df0d62577003e8c4314a3eb9d4a8c1",
+          "size_bytes": 611,
+          "source": "comparison",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "source_id": "comparison",
+          "synthetic": true,
+          "timestamp_utc": null
+        }
+      ],
+      "evidence_registry": [
+        {
+          "evidence_id": "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961"
+          ],
+          "type": "artifact-alias"
+        },
+        {
+          "evidence_id": "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "manifest:current"
+          ],
+          "type": "artifact-version"
+        },
+        {
+          "evidence_id": "artifact-version:4c4b4769be289e8d4965e9a8c138f8103a17b831c30ef741a02056765f35915b",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "manifest:baseline"
+          ],
+          "type": "artifact-version"
+        },
+        {
+          "evidence_id": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "integrity_status": "verified",
+          "source_evidence_ids": [],
+          "type": "artifact"
+        },
+        {
+          "evidence_id": "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+          "integrity_status": "verified",
+          "source_evidence_ids": [],
+          "type": "artifact"
+        },
+        {
+          "evidence_id": "attack:demo-mapping",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation:demo-result"
+          ],
+          "type": "attack"
+        },
+        {
+          "evidence_id": "case:part11-worksheet",
+          "integrity_status": "verified",
+          "source_evidence_ids": [],
+          "type": "case"
+        },
+        {
+          "evidence_id": "correlation-input:demo-context",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "type": "correlation-input"
+        },
+        {
+          "evidence_id": "correlation:demo-result",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "correlation"
+        },
+        {
+          "evidence_id": "detection:7e34af8d3b32e36581c2f4a163ebd5b391556ec5cf2fb9e4df92889bb4b05fbe",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+            "rule-source:c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e"
+          ],
+          "type": "detection"
+        },
+        {
+          "evidence_id": "detection:a53da2068eb673ad4006df1e2eaeaf884812df1d24a45f1e698c78489ab07cc1",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "event:class-file",
+            "rule-source:55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c"
+          ],
+          "type": "detection"
+        },
+        {
+          "evidence_id": "detection:sigma",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "detection"
+        },
+        {
+          "evidence_id": "detection:yara",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "detection"
+        },
+        {
+          "evidence_id": "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961",
+            "artifact-version:4c4b4769be289e8d4965e9a8c138f8103a17b831c30ef741a02056765f35915b"
+          ],
+          "type": "deviation"
+        },
+        {
+          "evidence_id": "event:class-file",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+          ],
+          "type": "event"
+        },
+        {
+          "evidence_id": "event:class-start",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "event"
+        },
+        {
+          "evidence_id": "event:class-stop",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "event"
+        },
+        {
+          "evidence_id": "events:events",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "events"
+        },
+        {
+          "evidence_id": "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "detection:7e34af8d3b32e36581c2f4a163ebd5b391556ec5cf2fb9e4df92889bb4b05fbe"
+          ],
+          "type": "finding"
+        },
+        {
+          "evidence_id": "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "detection:a53da2068eb673ad4006df1e2eaeaf884812df1d24a45f1e698c78489ab07cc1"
+          ],
+          "type": "finding"
+        },
+        {
+          "evidence_id": "indicator:classroom-worksheet",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "ioc-catalog:classroom-indicators"
+          ],
+          "type": "indicator"
+        },
+        {
+          "evidence_id": "inventory:inventory",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "inventory"
+        },
+        {
+          "evidence_id": "ioc-catalog:classroom-indicators",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "ioc-catalog"
+        },
+        {
+          "evidence_id": "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961",
+            "indicator:classroom-worksheet"
+          ],
+          "type": "ioc"
+        },
+        {
+          "evidence_id": "ioc:ioc",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "ioc"
+        },
+        {
+          "evidence_id": "manifest-diff:diff",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "manifest-diff"
+        },
+        {
+          "evidence_id": "manifest:baseline",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "manifest"
+        },
+        {
+          "evidence_id": "manifest:baseline-report",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "type": "manifest"
+        },
+        {
+          "evidence_id": "manifest:current",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "manifest"
+        },
+        {
+          "evidence_id": "manifest:current-report",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+          ],
+          "type": "manifest"
+        },
+        {
+          "evidence_id": "process:process-class-start",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "event:class-start",
+            "event:class-stop"
+          ],
+          "type": "process"
+        },
+        {
+          "evidence_id": "rule-source:55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "rule-source"
+        },
+        {
+          "evidence_id": "rule-source:c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "rule-source"
+        },
+        {
+          "evidence_id": "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "process:process-class-start",
+            "snapshot:class-detached-snapshot"
+          ],
+          "type": "snapshot-observation"
+        },
+        {
+          "evidence_id": "snapshot:class-detached-snapshot",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "snapshot"
+        },
+        {
+          "evidence_id": "snapshot:comparison",
+          "integrity_status": "verified",
+          "source_evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "type": "snapshot"
+        }
+      ],
+      "limitations": [
+        "Synthetic events and explicitly staged files only."
+      ],
+      "operation_history": [],
+      "provenance": {
+        "fixture_id": "part11-worksheet",
+        "kind": "synthetic_fixture"
+      },
+      "schema_version": "0.2.0",
+      "scope": [
+        {
+          "host_id": "classroom-host",
+          "session_id": "classroom-session"
+        }
+      ],
+      "status": "complete",
+      "synthetic": true,
+      "timestamp_utc": "2026-01-02T00:06:30.000000Z",
+      "title": "Classroom worksheet <review>"
+    },
+    "findings": [
+      {
+        "case_id": "part11-worksheet",
+        "finding": {
+          "attack_technique": "T1014",
+          "case_id": "part11-worksheet",
+          "confidence": 50,
+          "end_utc": "2026-01-02T00:06:00.000000Z",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+            "event:class-file",
+            "event:class-start",
+            "process:process-class-start",
+            "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+          ],
+          "explanation": "A manifest deviation and an independent snapshot discrepancy link to the same verified process lifetime and a scoped file event.",
+          "finding_id": "finding-08a69ece2b70ce9fb659de468de7f881c88f75705ee3494829f47aa18c96e431",
+          "host_id": "classroom-host",
+          "limitations": [
+            "These case-scoped observations are synthetic educational evidence.",
+            "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+            "The shared process identifier describes a synthetic lifetime. It does not establish file use or causal order.",
+            "ATT&CK is an educational technique reference."
+          ],
+          "match_status": "match",
+          "process_instance_id": "process-class-start",
+          "rule_id": "combined-observation",
+          "rule_version": "1.0.0",
+          "schema_version": "0.3.0",
+          "session_id": "classroom-session",
+          "severity": "low",
+          "start_utc": "2026-01-02T00:01:15.000000Z",
+          "synthetic": true
+        },
+        "provenance": "imported_analysis",
+        "resolved_evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file",
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "source_evidence_id": "correlation:demo-result",
+        "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+      },
+      {
+        "case_id": "part11-worksheet",
+        "finding": {
+          "attack_technique": null,
+          "case_id": "part11-worksheet",
+          "confidence": 35,
+          "end_utc": "2026-01-02T00:06:00.000000Z",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+            "event:class-file"
+          ],
+          "explanation": "A verified manifest deviation and a scoped file event share the artifact.",
+          "finding_id": "finding-592562acf97ec782e44f3c5443ddca19539671cf48b0a327e164e996fec928ff",
+          "host_id": "classroom-host",
+          "limitations": [
+            "These case-scoped observations are synthetic educational evidence.",
+            "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+            "The manifest bounds the change interval. It cannot establish who changed the artifact."
+          ],
+          "match_status": "match",
+          "process_instance_id": null,
+          "rule_id": "manifest-event",
+          "rule_version": "1.0.0",
+          "schema_version": "0.3.0",
+          "session_id": "classroom-session",
+          "severity": "info",
+          "start_utc": "2026-01-02T00:02:00.000000Z",
+          "synthetic": true
+        },
+        "provenance": "imported_analysis",
+        "resolved_evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file"
+        ],
+        "source_evidence_id": "correlation:demo-result",
+        "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+      },
+      {
+        "case_id": "part11-worksheet",
+        "finding": {
+          "confidence": 80,
+          "engine": "yara-x",
+          "engine_version": "1.25.0",
+          "evidence_ids": [
+            "artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561"
+          ],
+          "explanation": "Matches the classroom amber marker.",
+          "finding_id": "finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+          "limitations": [
+            "Classroom annotations apply only to designated synthetic evidence."
+          ],
+          "match_status": "match",
+          "rule_id": "lab_marker_single",
+          "rule_version": "1.0.0",
+          "schema_version": "0.2.0",
+          "severity": "info",
+          "source_sha256": "c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+          "synthetic": true
+        },
+        "provenance": "imported_analysis",
+        "resolved_evidence_ids": [
+          "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+          "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713"
+        ],
+        "source_evidence_id": "correlation-input:demo-context",
+        "timestamp_utc": null
+      },
+      {
+        "case_id": "part11-worksheet",
+        "finding": {
+          "confidence": 50,
+          "engine": "pysigma",
+          "engine_version": "2.2.0",
+          "evidence_ids": [
+            "class-file"
+          ],
+          "explanation": "Matches the authored worksheet revision.",
+          "finding_id": "finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+          "limitations": [
+            "Classroom exercise only."
+          ],
+          "match_status": "match",
+          "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da007",
+          "rule_version": "1.0.0",
+          "schema_version": "0.2.0",
+          "severity": "info",
+          "source_sha256": "55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c",
+          "synthetic": true
+        },
+        "provenance": "imported_analysis",
+        "resolved_evidence_ids": [
+          "event:class-file",
+          "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc"
+        ],
+        "source_evidence_id": "correlation-input:demo-context",
+        "timestamp_utc": "2026-01-02T00:02:00.000000Z"
+      },
+      {
+        "case_id": "part11-worksheet",
+        "finding": {
+          "attack_technique": null,
+          "case_id": "part11-worksheet",
+          "confidence": 35,
+          "end_utc": "2026-01-02T00:03:00.000000Z",
+          "evidence_ids": [
+            "event:class-start",
+            "process:process-class-start",
+            "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+          ],
+          "explanation": "An independent snapshot omits an event-supported process instance.",
+          "finding_id": "finding-c4ab4c95dd5b315984cf10620934dde97dfc4f3abbf9842024bf26c9db3dc889",
+          "host_id": "classroom-host",
+          "limitations": [
+            "These case-scoped observations are synthetic educational evidence.",
+            "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+            "The independent snapshot and event stream can differ because of collection coverage."
+          ],
+          "match_status": "match",
+          "process_instance_id": "process-class-start",
+          "rule_id": "snapshot-event",
+          "rule_version": "1.0.0",
+          "schema_version": "0.3.0",
+          "session_id": "classroom-session",
+          "severity": "info",
+          "start_utc": "2026-01-02T00:01:15.000000Z",
+          "synthetic": true
+        },
+        "provenance": "imported_analysis",
+        "resolved_evidence_ids": [
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "source_evidence_id": "correlation:demo-result",
+        "timestamp_utc": "2026-01-02T00:03:00.000000Z"
+      },
+      {
+        "case_id": "part11-worksheet",
+        "finding": {
+          "attack_technique": null,
+          "case_id": "part11-worksheet",
+          "confidence": 35,
+          "end_utc": "2026-01-02T00:06:00.000000Z",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "event:class-file",
+            "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+            "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+            "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c"
+          ],
+          "explanation": "A synthetic IOC or YARA-X observation and a scoped file event share verified content evidence.",
+          "finding_id": "finding-ebc2808fac55d932cb80a76c292cde62147490523d0b67a791ddfaf14e9532b2",
+          "host_id": "classroom-host",
+          "limitations": [
+            "These case-scoped observations are synthetic educational evidence.",
+            "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+            "A content observation does not establish that a process used the file.",
+            "Detection and inventory evidence derived from the same event are not independent."
+          ],
+          "match_status": "match",
+          "process_instance_id": null,
+          "rule_id": "artifact-event",
+          "rule_version": "1.0.0",
+          "schema_version": "0.3.0",
+          "session_id": "classroom-session",
+          "severity": "info",
+          "start_utc": "2026-01-02T00:02:00.000000Z",
+          "synthetic": true
+        },
+        "provenance": "imported_analysis",
+        "resolved_evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "event:class-file",
+          "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+          "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+          "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c"
+        ],
+        "source_evidence_id": "correlation:demo-result",
+        "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+      }
+    ],
+    "inferences": [
+      {
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file",
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "limitations": [
+          "These case-scoped observations are synthetic educational evidence.",
+          "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+          "The shared process identifier describes a synthetic lifetime. It does not establish file use or causal order.",
+          "ATT&CK is an educational technique reference."
+        ],
+        "observation_ids": [
+          "observation-08a69ece2b70ce9fb659de468de7f881c88f75705ee3494829f47aa18c96e431"
+        ],
+        "rationale": "A manifest deviation and an independent snapshot discrepancy link to the same verified process lifetime and a scoped file event."
+      },
+      {
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file"
+        ],
+        "limitations": [
+          "These case-scoped observations are synthetic educational evidence.",
+          "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+          "The manifest bounds the change interval. It cannot establish who changed the artifact."
+        ],
+        "observation_ids": [
+          "observation-592562acf97ec782e44f3c5443ddca19539671cf48b0a327e164e996fec928ff"
+        ],
+        "rationale": "A verified manifest deviation and a scoped file event share the artifact."
+      },
+      {
+        "evidence_ids": [
+          "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+          "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713"
+        ],
+        "limitations": [
+          "Classroom annotations apply only to designated synthetic evidence."
+        ],
+        "observation_ids": [
+          "observation-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713"
+        ],
+        "rationale": "Matches the classroom amber marker."
+      },
+      {
+        "evidence_ids": [
+          "event:class-file",
+          "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc"
+        ],
+        "limitations": [
+          "Classroom exercise only."
+        ],
+        "observation_ids": [
+          "observation-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc"
+        ],
+        "rationale": "Matches the authored worksheet revision."
+      },
+      {
+        "evidence_ids": [
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "limitations": [
+          "These case-scoped observations are synthetic educational evidence.",
+          "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+          "The independent snapshot and event stream can differ because of collection coverage."
+        ],
+        "observation_ids": [
+          "observation-c4ab4c95dd5b315984cf10620934dde97dfc4f3abbf9842024bf26c9db3dc889"
+        ],
+        "rationale": "An independent snapshot omits an event-supported process instance."
+      },
+      {
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "event:class-file",
+          "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+          "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+          "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c"
+        ],
+        "limitations": [
+          "These case-scoped observations are synthetic educational evidence.",
+          "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+          "A content observation does not establish that a process used the file.",
+          "Detection and inventory evidence derived from the same event are not independent."
+        ],
+        "observation_ids": [
+          "observation-ebc2808fac55d932cb80a76c292cde62147490523d0b67a791ddfaf14e9532b2"
+        ],
+        "rationale": "A synthetic IOC or YARA-X observation and a scoped file event share verified content evidence."
+      }
+    ],
+    "limitations": [
+      "Digest consistency does not establish historical authenticity.",
+      "Synthetic events and explicitly staged files only.",
+      "The report covers authored classroom observations."
+    ],
+    "memory_education": {
+      "actual_execution": "not_run",
+      "advanced_volatility": "blocked",
+      "prerequisites": [
+        "Approved benign memory image",
+        "Verified rights and provenance",
+        "Sensitive-data assurance",
+        "Approved isolated runtime",
+        "Matching operating-system metadata and offline symbols"
+      ],
+      "synthetic": "available"
+    },
+    "methodology": [
+      {
+        "id": "NIST SP 800-61 Rev. 3",
+        "role": "Incident response considerations and risk management context.",
+        "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      },
+      {
+        "id": "NIST SP 800-86",
+        "role": "Collection, examination, analysis and reporting concepts.",
+        "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+      }
+    ],
+    "metrics": {
+      "ambiguous_observations": 0,
+      "analysis_sources": 12,
+      "failed_integrity": 0,
+      "findings": 6,
+      "findings_by_severity": {
+        "info": 5,
+        "low": 1
+      },
+      "indeterminate_evaluations": 0,
+      "missing_sources": 0,
+      "report_verification_status": "see_package_manifest",
+      "timeline_records": 12,
+      "total_evidence": 14,
+      "untimed_observations": 15,
+      "verified_evidence": 14
+    },
+    "observations": [
+      {
+        "description": "Imported rule combined-observation produced a positive classroom result.",
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file",
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "observation_id": "observation-08a69ece2b70ce9fb659de468de7f881c88f75705ee3494829f47aa18c96e431"
+      },
+      {
+        "description": "Imported rule manifest-event produced a positive classroom result.",
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+          "event:class-file"
+        ],
+        "observation_id": "observation-592562acf97ec782e44f3c5443ddca19539671cf48b0a327e164e996fec928ff"
+      },
+      {
+        "description": "Imported rule lab_marker_single produced a positive classroom result.",
+        "evidence_ids": [
+          "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+          "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713"
+        ],
+        "observation_id": "observation-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713"
+      },
+      {
+        "description": "Imported rule 018ed985-6f6a-4adc-9fbf-1c3cd48da007 produced a positive classroom result.",
+        "evidence_ids": [
+          "event:class-file",
+          "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc"
+        ],
+        "observation_id": "observation-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc"
+      },
+      {
+        "description": "Imported rule snapshot-event produced a positive classroom result.",
+        "evidence_ids": [
+          "event:class-start",
+          "process:process-class-start",
+          "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+        ],
+        "observation_id": "observation-c4ab4c95dd5b315984cf10620934dde97dfc4f3abbf9842024bf26c9db3dc889"
+      },
+      {
+        "description": "Imported rule artifact-event produced a positive classroom result.",
+        "evidence_ids": [
+          "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "event:class-file",
+          "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+          "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+          "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c"
+        ],
+        "observation_id": "observation-ebc2808fac55d932cb80a76c292cde62147490523d0b67a791ddfaf14e9532b2"
+      }
+    ],
+    "recommendations": [
+      "Preserve the verified package alongside the synthetic input manifest.",
+      "Review unresolved observations using approved classroom sources."
+    ],
+    "timeline": {
+      "case_id": "part11-worksheet",
+      "records": [
+        {
+          "case_id": "part11-worksheet",
+          "category": "baseline-manifest",
+          "description": "Manifest observation supplied for this classroom scope.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "manifest:baseline"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-84541d95fc27d779e31c7ca2a894bc2a0b4c0b88d595fb79d7e418a473926191",
+          "timestamp_utc": "2026-01-02T00:00:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "process_start",
+          "description": "Normalized synthetic event class-start.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "event:class-start"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "event",
+          "timeline_id": "timeline-42727b33b12def1dacd02bc2b206948c682bf0919e709d9d3696dc06cdf36c95",
+          "timestamp_utc": "2026-01-02T00:01:15.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "file_modified",
+          "description": "Normalized synthetic event class-file.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "event:class-file"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "event",
+          "timeline_id": "timeline-57db9a672dda2720d607dbef795e216501ac0c8ecaee6f88b64eccac68d8ee0a",
+          "timestamp_utc": "2026-01-02T00:02:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "finding",
+          "description": "Imported educational rule finding 018ed985-6f6a-4adc-9fbf-1c3cd48da007.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "event:class-file",
+            "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-09fe6c0b7a1d633503c6d628e3b512b68c1976a750b1af76daa5433166ce2c3a",
+          "timestamp_utc": "2026-01-02T00:02:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "finding",
+          "description": "Imported educational rule finding snapshot-event.",
+          "evidence_ids": [
+            "correlation:demo-result",
+            "event:class-start",
+            "process:process-class-start",
+            "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation:demo-result",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-452928b92d07ec2c66759473a6a5d65f52c6bff17cb91cb9516aa55e2e8373c9",
+          "timestamp_utc": "2026-01-02T00:03:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "process-snapshot",
+          "description": "Independent synthetic process snapshot.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "snapshot:class-detached-snapshot"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-c0a890408e62e9732f12a16aed8d61715a8492c6ee2e4c04bbad0ba7b35a70f9",
+          "timestamp_utc": "2026-01-02T00:03:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "current-manifest",
+          "description": "Manifest observation supplied for this classroom scope.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "manifest:current"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-f833c8c4891a41a0ece6ced626737fd25daf0b1efb666d436c952a34f8137e3b",
+          "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "finding",
+          "description": "Imported educational rule finding combined-observation.",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "correlation:demo-result",
+            "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+            "event:class-file",
+            "event:class-start",
+            "process:process-class-start",
+            "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation:demo-result",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-5326751e0c4120336a90bf8cafc397b49fefc8200092a07cf74a486a59ee1c3c",
+          "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "finding",
+          "description": "Imported educational rule finding manifest-event.",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "correlation:demo-result",
+            "deviation:04e77bd7d7b86768a64d991e08cdd173666ed98c90ac6a45d930c9e3a5f2d909",
+            "event:class-file"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation:demo-result",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-74b501da7d8bf716e35cf19727afe062de7ec5b36cabe4b07ece9a12a1d14279",
+          "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "finding",
+          "description": "Imported educational rule finding artifact-event.",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "correlation:demo-result",
+            "event:class-file",
+            "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+            "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+            "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation:demo-result",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-b2679919393c5e3a22707f3f0fdd4794dfd49a298a9b5c0e75939cef4199c6d2",
+          "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "ioc-evaluation",
+          "description": "As-of time of the imported synthetic catalog comparison.",
+          "evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-e0d568a60a7f8d26e6f51643df2aebf1a30cfe1399aa27ae67c475bb9efa6811",
+          "timestamp_utc": "2026-01-02T00:06:00.000000Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "process_stop",
+          "description": "Normalized synthetic event class-stop.",
+          "evidence_ids": [
+            "correlation-input:demo-context",
+            "event:class-stop"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "event",
+          "timeline_id": "timeline-53390e5341c56bca1ecc144ad3dbffc06d64d03b78e9c4b888682138b15dc2bf",
+          "timestamp_utc": "2026-01-02T00:07:00.000000Z"
+        }
+      ],
+      "schema_version": "0.1.0",
+      "synthetic": true,
+      "untimed": [
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "detection:sigma"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "detection:sigma",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-0560e24dedec7eda1c409ff63ac4f29603771699ad1b897b33e487179b1637dc",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "finding",
+          "description": "Imported educational rule finding lab_marker_single.",
+          "evidence_ids": [
+            "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+            "correlation-input:demo-context",
+            "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "observation",
+          "timeline_id": "timeline-0d6a45eb03c4cd7e80d0064a61c3c89e7324f63a110dafb06cb59529ee32c490",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "detection:yara"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "detection:yara",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-0fe4aac1e967fd01e4bd017c735b19e84c0e202790a3caa2cd050c1b1de671a0",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "attack:demo-mapping"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "attack:demo-mapping",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-12f55a14428dbb734b408dbdc2fb42377f6b493c089a07b6ae7f3cf7ec88cc29",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "events:events"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "events:events",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-207fa27d468c10b963fc740ecbf1b6bc3f2a3618f4ac97ee0d1e2e780d962009",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-657dbaa25377ac2ec4ce77173e42993028220727844202659aa9c874e0a2fb22",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "manifest:baseline-report"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "manifest:baseline-report",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-72a1904b0237013bbbd410c1c403ec9e62a93993d709e6e1959847402ba29c08",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "manifest-diff:diff"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "manifest-diff:diff",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-7daea09d1914c51ec06a9a199ba3e4ce6d0b4ea8e14c2d71d2dd37ab54b870f7",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-a0a40e1bdcee6d303334be68396a9690c82f2db9a219a436c0a323727b8ef43f",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "correlation-input:demo-context",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-a77d2b99473e101bcaa38788aca1fab44d7f6a056668efcc8a5873e46979fce6",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "ioc:ioc"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "ioc:ioc",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-ad6dd5cc61eda808c82ea0c520507ca9293249804922a632b8642ab470ba94ad",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "correlation:demo-result"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "correlation:demo-result",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-b26115543b542eadf3c366a11d18f809e2a96b5eca09a0fc2a9506d44329dec9",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "inventory:inventory"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "inventory:inventory",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-b2f13249663021dcaca7607d06dc77f9287080068ad2497f725f9a942557f8e8",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "snapshot:comparison"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "snapshot:comparison",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-ed47b00824c0bd3da44168c7624cb611bad71419a64a55d35bae514c0b7a4642",
+          "timestamp_utc": null
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence-registration",
+          "description": "Included in the classroom evidence manifest.",
+          "evidence_ids": [
+            "manifest:current-report"
+          ],
+          "limitations": [
+            "Observation time is unavailable."
+          ],
+          "source": "manifest:current-report",
+          "synthetic": true,
+          "time_type": "acquisition_context",
+          "timeline_id": "timeline-f29dfa1a91259e6760dee0d58966d6aeb122b4d358a738b66b961a9d93048fbd",
+          "timestamp_utc": null
+        }
+      ]
+    },
+    "tool_versions": {
+      "forensic_cli": "0.1.0",
+      "jsonschema": "4.26.0",
+      "native_reader": "0.1.0",
+      "pysigma": "2.2.0",
+      "yara-x": "1.25.0"
+    }
+  },
+  "case_id": "part11-worksheet",
+  "execution": {
+    "generated_at": "2026-12-02T02:29:50.582337Z",
+    "operation_history": [
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "operation_id": "operation-0001",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 1,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+        "operation_id": "operation-0002",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 2,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "attack:demo-mapping",
+        "operation_id": "operation-0003",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 3,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "correlation-input:demo-context",
+        "operation_id": "operation-0004",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 4,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "correlation:demo-result",
+        "operation_id": "operation-0005",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 5,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "detection:sigma",
+        "operation_id": "operation-0006",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 6,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "detection:yara",
+        "operation_id": "operation-0007",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 7,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "events:events",
+        "operation_id": "operation-0008",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 8,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "inventory:inventory",
+        "operation_id": "operation-0009",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 9,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "ioc:ioc",
+        "operation_id": "operation-0010",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 10,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "manifest-diff:diff",
+        "operation_id": "operation-0011",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 11,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "manifest:baseline-report",
+        "operation_id": "operation-0012",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 12,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "manifest:current-report",
+        "operation_id": "operation-0013",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 13,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Registered the declared classroom evidence record.",
+        "input_sha256": null,
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "snapshot:comparison",
+        "operation_id": "operation-0014",
+        "operation_type": "evidence_registered",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 14,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "operation_id": "operation-0015",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 15,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+        "operation_id": "operation-0016",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 16,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "9f0e5235a189abdf4529274b50275fd2beb028a0f5aa168d6c50af9cffacdc28",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "attack:demo-mapping",
+        "operation_id": "operation-0017",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 17,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "23f5be7f2375a0e25d8ce8c499cef22a719fbd67cc293710de7cfef3816d9c71",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "correlation-input:demo-context",
+        "operation_id": "operation-0018",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 18,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "f88b19b27f555d89577457bebcf69270d80df285c918699e971fee66222f1a84",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "correlation:demo-result",
+        "operation_id": "operation-0019",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 19,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "0d530b8ecb08ce5e419b314939200090d51073441891118a4bc1d92a66b73a3d",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "detection:sigma",
+        "operation_id": "operation-0020",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 20,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "7e510a79ee9ef7a7f2ab81faa11a618b35c706c80a27066ec6015c2c70e8971a",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "detection:yara",
+        "operation_id": "operation-0021",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 21,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "bca616e82da36e8a749ae40b5544ada793f52c8f3bfa6c1c4749350ce49fd2fc",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "events:events",
+        "operation_id": "operation-0022",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 22,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "fd61d04fa057b03d0a945e7359e753360821e277e2bd23a228505d49ab594064",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "inventory:inventory",
+        "operation_id": "operation-0023",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 23,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "f832ee4c553f01d021802eeb26ddf54ac75addc78fc280b8ffd7c2c328535c22",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "ioc:ioc",
+        "operation_id": "operation-0024",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 24,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "3765b08b5578a360f7a3fe1e9a319dd1cbb47a4771291fcf3f14f616f09112ca",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "manifest-diff:diff",
+        "operation_id": "operation-0025",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 25,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "678d29c1f15ab8d0a31c1a8db4e589917c8525d03a3bc80f3c03ccbeaae25f17",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "manifest:baseline-report",
+        "operation_id": "operation-0026",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 26,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "922943c14d3bd99c3ffe73b759792d3cdb3efdee728201a64d6072ee53885639",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "manifest:current-report",
+        "operation_id": "operation-0027",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 27,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Verified the declared SHA-256 and size.",
+        "input_sha256": "c160ccb2a57a471df7e847b3bb875cf824df0d62577003e8c4314a3eb9d4a8c1",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "snapshot:comparison",
+        "operation_id": "operation-0028",
+        "operation_type": "integrity_verified",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 28,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Started local verification of imported case sources.",
+        "input_sha256": "cdafb1983e6992554643dfe4b638af3141ab67f5dbe1a73ec5189912030dea81",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "part11-worksheet",
+        "operation_id": "operation-0029",
+        "operation_type": "analysis_started",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 29,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+      },
+      {
+        "actor": "ANALYST-LAB-011",
+        "case_id": "part11-worksheet",
+        "description": "Validated the case and rechecked the evidence input digests.",
+        "input_sha256": "cdafb1983e6992554643dfe4b638af3141ab67f5dbe1a73ec5189912030dea81",
+        "limitations": [
+          "Educational traceability record."
+        ],
+        "object_id": "part11-worksheet",
+        "operation_id": "operation-0030",
+        "operation_type": "analysis_completed",
+        "output_sha256": null,
+        "provenance": "actual_execution",
+        "sequence": 30,
+        "status": "completed",
+        "timestamp_utc": "2026-12-02T02:29:50.582337Z"
+      }
+    ],
+    "timeline": {
+      "case_id": "part11-worksheet",
+      "records": [
+        {
+          "case_id": "part11-worksheet",
+          "category": "analysis_started",
+          "description": "Started local verification of imported case sources.",
+          "evidence_ids": [
+            "case:part11-worksheet"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0029",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-1bbe88e108659efb633178ff8db6589e1d8d3d7b3feda2e7d3b25409d7efbcf3",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0004",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-0b38469b09d833b4e0d2f5e5be6b85cf1ca66149b82f61e2367cac48415dac7e",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "ioc:ioc"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0010",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-21fa46361ea269bfef1a2f6c7feda6820f60aa43a88cdc77f544e17e2c374a80",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "manifest:current-report"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0013",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-33acf7712be4324f040d3d20757129cbcc0cc209e75772c6a90ec98c72efa783",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "correlation:demo-result"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0005",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-48619375caa6c718cb2417857c2ec25896ccceea80e868440c743c5f91d0c3ca",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0001",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-4b04b473561a82266383ad2395f88ba85698a7e0a986b4b4e5d87487e51e452c",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0002",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-5978d0d815e5571bc9125e49040b368c9fbeaa0eb533406d2054a059df1c2a56",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "manifest-diff:diff"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0011",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-5f9855682d3a6e23d96336ecaf72b08a5057876e578fc2179e24070c6cca22e1",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "snapshot:comparison"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0014",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-6054639f5adff5ab3d76eb7498c330b3808e88e5a57d9907bb866fc2b439d53f",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "detection:sigma"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0006",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-80da1aa614084f184d1f90d795320e876a3a01396f02420577aee9d9e81e640e",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "events:events"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0008",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-a362e4fe0eb1eb762682452f73dd86c16205e9c66a77de0bfde68966dd4017f9",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "detection:yara"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0007",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-ad7bd642439b32eee9a97c77bce0650aa2de7b2bb024418989015259b6a3e721",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "inventory:inventory"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0009",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-b6771cbdbd1b79bc8cbad98a0542577bd0c2f29b0447d9688bc464024c0c510a",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "manifest:baseline-report"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0012",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-c6e340431d7b5cecfdb8098a6d40b4cfb722b021c8710b559cb8db1adc13a7ed",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "evidence_registered",
+          "description": "Registered the declared classroom evidence record.",
+          "evidence_ids": [
+            "attack:demo-mapping"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0003",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-f1058392034db6be0c95f4c8e9994a79a3b35c0275f2b6181458e813a150607d",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "manifest:current-report"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0027",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-0dee2ee39d51c478e6eadbc8a0c313716c30be95ccacf882b38c702f7e78aba3",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "manifest-diff:diff"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0025",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-2e7fe0fff8eda318f31e3c3399e372f91f3577058dd5627cce2399104bacccb5",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "inventory:inventory"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0023",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-342603b1e32f596bb33190609bfdfa63d9f46b79d1cbf2114a082b518eb68f61",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "ioc:ioc"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0024",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-41583d97230414f075e74ad1796eb2049854e4d67df02c45c45557e6da7a2802",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "detection:yara"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0021",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-48a147e9f91358cb214f3af7a93fd9243387e35f2673f17698f096df6961e392",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "events:events"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0022",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-6373fe2b238167e12a91134924d0c4d85078437f4c9561aa0e1b3150c6ce503a",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "detection:sigma"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0020",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-6b52c02d7337f2e3928c412919aa8a9b998d58aed35eee390f4b9cad94561b8a",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0015",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-97a4a92325dbd9e97b19919ea62704af0d2b30246fabdc984e71aa3f36add7ad",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "snapshot:comparison"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0028",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-97b068e3eedbfbce4cd2b269dfcce8c975a38e8219bee5bed8dd3e7d1d6c2885",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "correlation:demo-result"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0019",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-9f19043c491b6cd0d4c47682cd61ec5aa3731dbb46aadf48f4d9d5b62cd4b82c",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "attack:demo-mapping"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0017",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-a7146b515513634a9a57c742a2158bd700d182f5e156faffc4a66bb831549196",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "correlation-input:demo-context"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0018",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-a937faee288357feb41448e59b29a6004c721eb42bb14f30a47034978ea5b997",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "manifest:baseline-report"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0026",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-b98b09d42be7790cef2d55755761f3a5b4b99dcee6a6d6b2c2056d9be7e44328",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "integrity_verified",
+          "description": "Verified the declared SHA-256 and size.",
+          "evidence_ids": [
+            "artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0016",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-fe7da6779d0563a5da43e5b033982a19b23b14b4af0c26f73890d86bb19bba68",
+          "timestamp_utc": "2026-12-02T02:29:49.875525Z"
+        },
+        {
+          "case_id": "part11-worksheet",
+          "category": "analysis_completed",
+          "description": "Validated the case and rechecked the evidence input digests.",
+          "evidence_ids": [
+            "case:part11-worksheet"
+          ],
+          "limitations": [
+            "Equal timestamps do not establish causal order."
+          ],
+          "source": "operation-0030",
+          "synthetic": true,
+          "time_type": "processing",
+          "timeline_id": "timeline-386457ed3602cac4808ae5440f35d9c89b56cf8e808887a6ab5a59e275b8f729",
+          "timestamp_utc": "2026-12-02T02:29:50.582337Z"
+        }
+      ],
+      "schema_version": "0.1.0",
+      "synthetic": true,
+      "untimed": []
+    }
+  },
+  "integrity_verification": "input_digests_rechecked",
+  "schema_version": "0.2.0",
+  "status": "complete",
+  "synthetic": true
+}

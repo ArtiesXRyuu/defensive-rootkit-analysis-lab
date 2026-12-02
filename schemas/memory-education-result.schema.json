@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:memory-education-result:0.1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "synthetic",
+    "snapshot_ids",
+    "scope",
+    "results",
+    "memory_status",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "snapshot_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "host_id",
+        "session_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "host_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "session_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "process_id",
+          "status",
+          "left_observation",
+          "right_observation"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "process_id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4294967295
+          },
+          "status": {
+            "enum": [
+              "left_only",
+              "right_only",
+              "pid_reuse",
+              "ambiguous",
+              "different_observation",
+              "consistent"
+            ]
+          },
+          "left_observation": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "right_observation": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "maxItems": 1024,
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "memory_status": {
+      "type": "object",
+      "required": [
+        "synthetic",
+        "advanced_volatility",
+        "actual_execution",
+        "prerequisites"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "synthetic": {
+          "const": "available"
+        },
+        "advanced_volatility": {
+          "const": "blocked"
+        },
+        "actual_execution": {
+          "const": "not_run"
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "maxItems": 8,
+          "minItems": 1,
+          "uniqueItems": false
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 320
+      },
+      "maxItems": 16,
+      "minItems": 0,
+      "uniqueItems": false
+    }
+  }
+}

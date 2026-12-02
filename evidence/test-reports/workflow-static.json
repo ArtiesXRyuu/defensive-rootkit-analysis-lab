@@ -1,0 +1,59 @@
+{
+  "static_status": "PASS",
+  "hosted_status": "NOT RUN",
+  "matrix": [
+    {
+      "runner": "windows-2025-vs2026",
+      "compiler": "msvc",
+      "configuration": "Debug"
+    },
+    {
+      "runner": "windows-2025-vs2026",
+      "compiler": "msvc",
+      "configuration": "Release"
+    },
+    {
+      "runner": "ubuntu-24.04",
+      "compiler": "g++",
+      "configuration": "Debug"
+    },
+    {
+      "runner": "ubuntu-24.04",
+      "compiler": "g++",
+      "configuration": "Release"
+    },
+    {
+      "runner": "ubuntu-24.04",
+      "compiler": "clang++",
+      "configuration": "Debug"
+    },
+    {
+      "runner": "ubuntu-24.04",
+      "compiler": "clang++",
+      "configuration": "Release"
+    },
+    {
+      "runner": "ubuntu-24.04",
+      "compiler": "clang++",
+      "configuration": "Sanitized"
+    }
+  ],
+  "pins": [
+    {
+      "action": "actions/checkout",
+      "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1"
+    },
+    {
+      "action": "actions/setup-python",
+      "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+    },
+    {
+      "action": "actions/upload-artifact",
+      "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+    }
+  ],
+  "permissions": {
+    "contents": "read"
+  },
+  "upload": "sanitized JSON only"
+}

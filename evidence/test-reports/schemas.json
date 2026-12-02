@@ -1,0 +1,290 @@
+[
+  {
+    "contract": "analysis-result",
+    "identity": "urn:defensive-lab:schema:analysis-result:0.1.0",
+    "draft": "2020-12",
+    "consumer": null,
+    "active": false,
+    "example": "archived Part 01 draft",
+    "result": "archived_meta_pass"
+  },
+  {
+    "contract": "attack-mapping",
+    "identity": "urn:defensive-lab:schema:attack-mapping:0.1.0",
+    "draft": "2020-12",
+    "consumer": "educational mapping and reports",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "case",
+    "identity": "urn:defensive-lab:schema:forensic-case:0.1.0",
+    "draft": "2020-12",
+    "consumer": "forensic input",
+    "active": true,
+    "example": "authored normal case",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "correlation-case",
+    "identity": "urn:defensive-lab:schema:correlation-case:0.1.0",
+    "draft": "2020-12",
+    "consumer": "correlation and forensic adapters",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "correlation-result",
+    "identity": "urn:defensive-lab:schema:correlation-result:0.1.0",
+    "draft": "2020-12",
+    "consumer": "correlation command",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "detection-result",
+    "identity": "urn:defensive-lab:schema:detection-result:0.1.0",
+    "draft": "2020-12",
+    "consumer": "detection worker and forensic adapters",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "event-0.1.0-draft",
+    "identity": "urn:defensive-lab:schema:event:0.1.0",
+    "draft": "2020-12",
+    "consumer": null,
+    "active": false,
+    "example": "archived Part 01 draft",
+    "result": "archived_meta_pass"
+  },
+  {
+    "contract": "event-collection",
+    "identity": "urn:defensive-lab:schema:event-collection:0.2.0",
+    "draft": "2020-12",
+    "consumer": "event normalizer and detection worker",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "event",
+    "identity": "urn:defensive-lab:schema:event:0.2.0",
+    "draft": "2020-12",
+    "consumer": "event normalizer",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "evidence-record-0.1.0-draft",
+    "identity": "urn:defensive-lab:schema:evidence-record:0.1.0",
+    "draft": "2020-12",
+    "consumer": null,
+    "active": false,
+    "example": "archived Part 01 draft",
+    "result": "archived_meta_pass"
+  },
+  {
+    "contract": "evidence-record",
+    "identity": "urn:defensive-lab:schema:evidence-record:0.2.0",
+    "draft": "2020-12",
+    "consumer": "forensic evidence registry",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "file-metadata",
+    "identity": "urn:defensive-lab:schema:file-metadata:0.1.0",
+    "draft": "2020-12",
+    "consumer": "native metadata bridge",
+    "active": true,
+    "example": "native-metadata stdout",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "finding-0.1.0-draft",
+    "identity": "urn:defensive-lab:schema:finding:0.1.0",
+    "draft": "2020-12",
+    "consumer": null,
+    "active": false,
+    "example": "archived Part 01 draft",
+    "result": "archived_meta_pass"
+  },
+  {
+    "contract": "finding",
+    "identity": "urn:defensive-lab:schema:finding:0.3.0",
+    "draft": "2020-12",
+    "consumer": "forensic finding adapter",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "forensic-case-manifest",
+    "identity": "urn:defensive-lab:schema:forensic-case-manifest:0.2.0",
+    "draft": "2020-12",
+    "consumer": "forensic manifest",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "ioc-match",
+    "identity": "urn:defensive-lab:schema:ioc-match:0.1.0",
+    "draft": "2020-12",
+    "consumer": "IOC and forensic adapters",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "ioc",
+    "identity": "urn:defensive-lab:schema:ioc:0.1.0",
+    "draft": "2020-12",
+    "consumer": "IOC catalog loader",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "manifest-diff",
+    "identity": "urn:defensive-lab:schema:manifest-diff:0.1.0",
+    "draft": "2020-12",
+    "consumer": "integrity and forensic adapters",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "manifest",
+    "identity": "urn:defensive-lab:schema:manifest:0.1.0",
+    "draft": "2020-12",
+    "consumer": "integrity and forensic adapters",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "memory-education-result",
+    "identity": "urn:defensive-lab:schema:memory-education-result:0.1.0",
+    "draft": "2020-12",
+    "consumer": "synthetic memory comparison",
+    "active": true,
+    "example": "memory-education stdout",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "memory-observation",
+    "identity": "urn:defensive-lab:schema:memory-observation:0.1.0",
+    "draft": "2020-12",
+    "consumer": "synthetic memory reader",
+    "active": true,
+    "example": "authored observation tables",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "operation-history",
+    "identity": "urn:defensive-lab:schema:operation-history:0.1.0",
+    "draft": "2020-12",
+    "consumer": "forensic operation history",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "pe-metadata",
+    "identity": "urn:defensive-lab:schema:pe-metadata:0.1.0",
+    "draft": "2020-12",
+    "consumer": "native PE metadata bridge",
+    "active": true,
+    "example": "native-pe-metadata stdout",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "process-inventory",
+    "identity": "urn:defensive-lab:schema:process-inventory:0.2.0",
+    "draft": "2020-12",
+    "consumer": "process inventory",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "process-snapshot",
+    "identity": "urn:defensive-lab:schema:process-snapshot:0.2.0",
+    "draft": "2020-12",
+    "consumer": "independent snapshot reader",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "re-analysis",
+    "identity": "urn:defensive-lab:schema:re-analysis:0.1.0",
+    "draft": "2020-12",
+    "consumer": "RE publication and forensic adapters",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "report-0.1.0-draft",
+    "identity": "urn:defensive-lab:schema:report:0.1.0",
+    "draft": "2020-12",
+    "consumer": null,
+    "active": false,
+    "example": "archived Part 01 draft",
+    "result": "archived_meta_pass"
+  },
+  {
+    "contract": "report-manifest",
+    "identity": "urn:defensive-lab:schema:report-manifest:0.1.0",
+    "draft": "2020-12",
+    "consumer": "forensic package verifier",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "report",
+    "identity": "urn:defensive-lab:schema:report:0.2.0",
+    "draft": "2020-12",
+    "consumer": "forensic report model",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "snapshot-comparison",
+    "identity": "urn:defensive-lab:schema:snapshot-comparison:0.2.0",
+    "draft": "2020-12",
+    "consumer": "snapshot comparator",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "timeline",
+    "identity": "urn:defensive-lab:schema:timeline:0.1.0",
+    "draft": "2020-12",
+    "consumer": "UTC timeline",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  },
+  {
+    "contract": "finding-0.2",
+    "identity": "urn:defensive-lab:schema:finding:0.2.0",
+    "draft": "2020-12",
+    "consumer": "versioned detection Finding",
+    "active": true,
+    "example": "verified Part 07, 08 or 09 source output",
+    "result": "positive_negative_pass"
+  }
+]

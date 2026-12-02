@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.2.0",
+  "snapshot_id": "snapshot-agreement",
+  "timestamp_utc": "2026-01-01T00:00:05Z",
+  "host_id": "host-a",
+  "session_id": "session-a",
+  "processes": [
+    {
+      "process_id": 10,
+      "parent_id": null,
+      "process_instance_id": null,
+      "start_event_id": "parent",
+      "start_timestamp_utc": null
+    },
+    {
+      "process_id": 11,
+      "parent_id": 10,
+      "process_instance_id": null,
+      "start_event_id": "reuse",
+      "start_timestamp_utc": null
+    },
+    {
+      "process_id": 12,
+      "parent_id": 10,
+      "process_instance_id": null,
+      "start_event_id": "child2",
+      "start_timestamp_utc": null
+    }
+  ],
+  "source": "lab-synthetic",
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "snapshot-agreement"
+  },
+  "synthetic": true
+}

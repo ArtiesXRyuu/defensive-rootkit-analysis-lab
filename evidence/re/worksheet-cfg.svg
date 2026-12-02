@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="650" viewBox="0 0 690 650" role="img">
+<title>Ghidra basic-block graphs from classroom sample builds</title>
+<desc>Debug grade conditional and Release sum loop from the actual exported basic-block model.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L9,5 L0,10 Z" fill="#44575b"/></marker></defs>
+<rect width="690" height="650" fill="#fff"/>
+<g font-family="Consolas, monospace" fill="#243338">
+<text x="32" y="35" font-size="20" font-weight="bold">Ghidra control flow</text>
+<text x="32" y="61" font-size="13">Debug conditional and Release loop</text>
+<text x="105" y="112" font-size="16" font-weight="bold">lab_grade</text>
+<path d="M261,159 H277 V252 H261" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,159 H285 V203 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,208 H293 V497 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,257 H301 V350 H261" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,257 H309 V301 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,306 H317 V497 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,355 H277 V448 H261" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,355 H285 V399 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,404 H293 V497 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M261,453 H301 V497 H261" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="123" y="144" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="163" text-anchor="middle" font-size="13">1400017b0</text>
+<rect x="123" y="193" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="212" text-anchor="middle" font-size="13">1400017bf</text>
+<rect x="123" y="242" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="261" text-anchor="middle" font-size="13">1400017c8</text>
+<rect x="123" y="291" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="310" text-anchor="middle" font-size="13">1400017cf</text>
+<rect x="123" y="340" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="359" text-anchor="middle" font-size="13">1400017d8</text>
+<rect x="123" y="389" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="408" text-anchor="middle" font-size="13">1400017df</text>
+<rect x="123" y="438" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="192" y="457" text-anchor="middle" font-size="13">1400017e8</text>
+<rect x="123" y="487" width="138" height="30" rx="4" fill="#ddf2e8" stroke="#526a71"/>
+<text x="192" y="506" text-anchor="middle" font-size="13">1400017ef</text>
+<text x="424" y="112" font-size="16" font-weight="bold">lab_sum</text>
+<path d="M580,159 H596 V497 H580" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,159 H604 V203 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,208 H612 V497 H580" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,208 H620 V252 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,257 H628 V546 H580" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,257 H636 V301 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,306 H596 V350 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,355 H604 V497 H580" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,355 H612 V399 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M442,404 H402 V350 H442" fill="none" stroke="#186b7f" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,404 H628 V448 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<path d="M580,502 H636 V546 H580" fill="none" stroke="#66757a" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="442" y="144" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="163" text-anchor="middle" font-size="13">140001180</text>
+<rect x="442" y="193" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="212" text-anchor="middle" font-size="13">14000118b</text>
+<rect x="442" y="242" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="261" text-anchor="middle" font-size="13">140001193</text>
+<rect x="442" y="291" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="310" text-anchor="middle" font-size="13">14000119d</text>
+<rect x="442" y="340" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="359" text-anchor="middle" font-size="13">1400011a0</text>
+<rect x="442" y="389" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="408" text-anchor="middle" font-size="13">1400011af</text>
+<rect x="442" y="438" width="138" height="30" rx="4" fill="#ddf2e8" stroke="#526a71"/>
+<text x="511" y="457" text-anchor="middle" font-size="13">1400011b9</text>
+<rect x="442" y="487" width="138" height="30" rx="4" fill="#eef3f5" stroke="#526a71"/>
+<text x="511" y="506" text-anchor="middle" font-size="13">1400011ba</text>
+<rect x="442" y="536" width="138" height="30" rx="4" fill="#ddf2e8" stroke="#526a71"/>
+<text x="511" y="555" text-anchor="middle" font-size="13">1400011bf</text>
+<text x="32" y="605" font-size="13">Blue edges are conditional. Green blocks are terminal.</text>
+<text x="32" y="625" font-size="13">Labels are static block start addresses.</text>
+</g></svg>

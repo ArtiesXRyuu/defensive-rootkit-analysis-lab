@@ -1,0 +1,380 @@
+{
+  "schema_version": "0.2.0",
+  "synthetic": true,
+  "scenarios": [
+    {
+      "case_id": "single-lifecycle",
+      "category": "normal",
+      "description": "Start followed by a unique stop",
+      "expected": "stopped",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "parent-and-child",
+      "category": "normal",
+      "description": "Child starts after the parent",
+      "expected": "resolved_parent",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "multiple-children",
+      "category": "normal",
+      "description": "Two children share a parent",
+      "expected": "two resolved relations",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "different-host",
+      "category": "normal",
+      "description": "Reuse a PID across hosts",
+      "expected": "isolated",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "different-session",
+      "category": "normal",
+      "description": "Reuse a PID across sessions",
+      "expected": "isolated",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "pid-reuse",
+      "category": "normal",
+      "description": "Reuse a PID after a valid stop",
+      "expected": "two instances",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "files",
+      "category": "normal",
+      "description": "Created, modified and deleted records",
+      "expected": "three file types",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "snapshot-agreement",
+      "category": "normal",
+      "description": "Independent snapshot with start hints",
+      "expected": "three both",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "utf8-csv-jsonl",
+      "category": "normal",
+      "description": "Unicode label in both formats",
+      "expected": "identical collection",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "utc-offset",
+      "category": "normal",
+      "description": "Offset and UTC timestamps describe the same instant",
+      "expected": "canonical UTC",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "invalid-json",
+      "category": "malformed",
+      "description": "Damaged JSON row",
+      "expected": "INVALID_JSON",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "missing-field",
+      "category": "malformed",
+      "description": "Required field omitted",
+      "expected": "INVALID_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "duplicate-id",
+      "category": "malformed",
+      "description": "Same normalized record repeated",
+      "expected": "DUPLICATE_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "conflicting-id",
+      "category": "malformed",
+      "description": "Same ID with another host",
+      "expected": "CONFLICTING_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "invalid-pid",
+      "category": "malformed",
+      "description": "Negative, boolean or out-of-range PID",
+      "expected": "INVALID_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "invalid-time",
+      "category": "malformed",
+      "description": "Invalid date or timezone",
+      "expected": "INVALID_TIME",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "unknown-event",
+      "category": "malformed",
+      "description": "Unsupported event type",
+      "expected": "INVALID_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "non-synthetic",
+      "category": "malformed",
+      "description": "Synthetic flag false",
+      "expected": "INVALID_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "csv-columns",
+      "category": "malformed",
+      "description": "Duplicate or invalid CSV header or count",
+      "expected": "INVALID_CSV",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "input-limit",
+      "category": "malformed",
+      "description": "Oversized raw input",
+      "expected": "RESOURCE_LIMIT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "line-limit",
+      "category": "malformed",
+      "description": "Oversized physical row",
+      "expected": "RESOURCE_LIMIT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "event-count",
+      "category": "malformed",
+      "description": "Over 2000 rows",
+      "expected": "RESOURCE_LIMIT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "json-nesting",
+      "category": "malformed",
+      "description": "Nesting exceeds 16",
+      "expected": "RESOURCE_LIMIT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "wrong-version",
+      "category": "malformed",
+      "description": "Draft or unsupported schema version",
+      "expected": "INVALID_EVENT",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "missing-parent",
+      "category": "ambiguous",
+      "description": "No interval meets the declared parent PID",
+      "expected": "missing_parent",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "missing-start",
+      "category": "ambiguous",
+      "description": "Stop without observed start",
+      "expected": "unpaired missing_start",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "missing-stop",
+      "category": "ambiguous",
+      "description": "No unique stop observed",
+      "expected": "missing_stop",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "overlap",
+      "category": "ambiguous",
+      "description": "Reused PID with missing prior stop",
+      "expected": "ambiguous_lifecycle",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "parent-candidates",
+      "category": "ambiguous",
+      "description": "Multiple possible parent instances",
+      "expected": "ambiguous_parent",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "snapshot-difference",
+      "category": "ambiguous",
+      "description": "Independent snapshot differs",
+      "expected": "event_only snapshot_only uncertain",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "equal-time",
+      "category": "ambiguous",
+      "description": "Simultaneous reciprocal parent declarations",
+      "expected": "no resolved edge",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "missing-artifact",
+      "category": "ambiguous",
+      "description": "File event lacks artifact ID",
+      "expected": "missing_reference",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "self-parent",
+      "category": "ambiguous",
+      "description": "PID identifies itself as parent",
+      "expected": "inconsistent_relationship",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    },
+    {
+      "case_id": "ambiguous-stop",
+      "category": "ambiguous",
+      "description": "Two incompatible stop observations",
+      "expected": "unpaired ambiguous_stop",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "fixture_id": "part05-tests"
+      },
+      "synthetic": true
+    }
+  ]
+}

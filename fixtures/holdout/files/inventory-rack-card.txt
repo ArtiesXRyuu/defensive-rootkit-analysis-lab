@@ -1,0 +1,4 @@
+LAB SYNTHETIC FIXTURE
+Rack C inventory
+Tray AMBER: LAB_TRAINING_AMBER
+Count 12; checked by classroom group C.

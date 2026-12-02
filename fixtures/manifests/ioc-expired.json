@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1.0",
+  "catalog_id": "fixture-expired",
+  "synthetic": true,
+  "indicators": [
+    {
+      "indicator_id": "known-abc",
+      "type": "sha256",
+      "value": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "confidence": "medium",
+      "source": "lab-test-vector",
+      "created_at": "2026-01-01T00:00:00Z",
+      "expiry": "2026-01-02T00:00:00Z",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "source": "lab-test-vector"
+      },
+      "synthetic": true
+    }
+  ]
+}

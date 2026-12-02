@@ -1,0 +1,28 @@
+{
+  "attack_technique": null,
+  "case_id": "integration-classroom-case",
+  "confidence": 35,
+  "end_utc": "2026-01-02T00:06:00.000000Z",
+  "evidence_ids": [
+    "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+    "deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94",
+    "event:class-file"
+  ],
+  "explanation": "A verified manifest deviation and a scoped file event share the artifact.",
+  "finding_id": "finding-2b8d40295085fc997616292bce1fb3ce530157e83cfc3e0bb8156f2bb75eec0a",
+  "host_id": "classroom-host",
+  "limitations": [
+    "These case-scoped observations are synthetic educational evidence.",
+    "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+    "The manifest bounds the change interval. It cannot establish who changed the artifact."
+  ],
+  "match_status": "match",
+  "process_instance_id": null,
+  "rule_id": "manifest-event",
+  "rule_version": "1.0.0",
+  "schema_version": "0.3.0",
+  "session_id": "classroom-session",
+  "severity": "info",
+  "start_utc": "2026-01-02T00:02:00.000000Z",
+  "synthetic": true
+}

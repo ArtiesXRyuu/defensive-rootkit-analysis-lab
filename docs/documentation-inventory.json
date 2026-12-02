@@ -1,0 +1,903 @@
+[
+  {
+    "path": "AGENTS.md",
+    "purpose": "Laboratory instructions",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/adr/ADR-001-hybrid-architecture.md",
+    "purpose": "ADR-001 — Hybrid C++ and Python architecture",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/adr/ADR-002-json-offline-execution.md",
+    "purpose": "ADR-002 — Versioned JSON contracts and offline execution",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/adr/ADR-003-yara-x-candidate.md",
+    "purpose": "ADR-003 — YARA-X as primary file detection engine",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "1.25.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/adr/ADR-004-restricted-sigma.md",
+    "purpose": "ADR-004 — Restricted Sigma rule support",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "2.2.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/adr/ADR-005-synthetic-fixtures.md",
+    "purpose": "ADR-005 — Synthetic fixtures and evidence integrity",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/adr/ADR-006-optional-volatility.md",
+    "purpose": "ADR-006 — Optional Volatility memory forensics education",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "2.28.2"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/architecture.md",
+    "purpose": "Architecture",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/claim-evidence-matrix.md",
+    "purpose": "Claim-to-evidence matrix",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/demo-validation.json",
+      "evidence/test-reports/README.md",
+      "evidence/test-reports/holdout-results.json",
+      "evidence/test-reports/native-coverage.json",
+      "evidence/test-reports/sbom.cdx.json",
+      "evidence/test-reports/validation-matrix.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/content-policy.md",
+    "purpose": "Content allowlist and exclusions",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/cv-project-summary.md",
+    "purpose": "CV and portfolio wording",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/decisions/f01-archive-and-workspace.md",
+    "purpose": "F01 archive preservation and workspace decision",
+    "relevance": "historical or mixed",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "Use Part 11 guides for current behavior",
+    "required_update": "Retain prior decisions"
+  },
+  {
+    "path": "docs/decisions/part02-conditional-progression.md",
+    "purpose": "Part 02 conditional progression",
+    "relevance": "historical or mixed",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "Use Part 11 guides for current behavior",
+    "required_update": "Retain prior decisions"
+  },
+  {
+    "path": "docs/dependencies.md",
+    "purpose": "Part 06 verified dependencies",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "1.25.0",
+      "2.2.0",
+      "26.2.2",
+      "3.12.14",
+      "4.26.0",
+      "6.0.4"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/test-reports/dependency-inventory.json",
+      "evidence/test-reports/external-tools.json",
+      "evidence/test-reports/sbom.cdx.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/detection-methodology.md",
+    "purpose": "Part 07 correlation and measurement",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ],
+    "schema_references": [
+      "schemas/attack-mapping.schema.json",
+      "schemas/correlation-case.schema.json",
+      "schemas/correlation-result.schema.json",
+      "schemas/finding.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/diagrams/flows.md",
+    "purpose": "Architecture and data flows",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/documentation-inventory.md",
+    "purpose": "Part 11 documentation audit",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/acceptance.md",
+      "evidence/demo/documentation-validation.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/evaluation.md",
+    "purpose": "Part 10 evaluation",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "10.0.26100",
+      "3.12.10",
+      "3.12.16",
+      "3.20.5",
+      "4.3.1",
+      "9.2.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/test-reports/holdout-results.json",
+      "evidence/test-reports/performance.json",
+      "evidence/test-reports/pip-audit.json",
+      "evidence/test-reports/python-coverage.json",
+      "evidence/test-reports/sbom.cdx.json",
+      "evidence/test-reports/validation-matrix.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/event-model.md",
+    "purpose": "Part 05 Synthetic endpoint telemetry",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "0.1.0",
+      "3.12.14"
+    ],
+    "schema_references": [
+      "schemas/event-0.1.0-draft.schema.json",
+      "schemas/event-collection.schema.json",
+      "schemas/event.schema.json",
+      "schemas/process-inventory.schema.json",
+      "schemas/process-snapshot.schema.json",
+      "schemas/snapshot-comparison.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/file-integrity.md",
+    "purpose": "Part 04 File integrity",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [
+      "schemas/manifest-diff.schema.json",
+      "schemas/manifest.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/forensics-guide.md",
+    "purpose": "Part 09 synthetic forensic cases",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/demo-summary.md"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/installation.md",
+    "purpose": "Installation",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "3.12.10",
+      "3.12.16",
+      "3.20.5",
+      "4.3.1"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/interview.md",
+    "purpose": "Technical interview preparation",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/ioc-management.md",
+    "purpose": "Part 04 Synthetic IOC management",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [
+      "schemas/ioc-match.schema.json",
+      "schemas/ioc.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/laboratory-safety.md",
+    "purpose": "Laboratory safety",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/memory-education.md",
+    "purpose": "Part 09 synthetic memory education",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "2.28.2"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/pe-analysis.md",
+    "purpose": "Part 03 PE metadata analysis",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [
+      "schemas/pe-metadata.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/references.md",
+    "purpose": "Technical references and licensing",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "1.25.0",
+      "2.2.0",
+      "3.12.16",
+      "7.18.0",
+      "9.2.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/test-reports/dependency-inventory.json",
+      "evidence/test-reports/external-tools.json",
+      "evidence/test-reports/sbom.cdx.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/release-readiness.md",
+    "purpose": "Release readiness",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "3.20.5"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/test-reports/validation-matrix.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/report-schema.md",
+    "purpose": "Report and data contracts",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ],
+    "schema_references": [
+      "schemas/attack-mapping.schema.json",
+      "schemas/case.schema.json",
+      "schemas/correlation-case.schema.json",
+      "schemas/correlation-result.schema.json",
+      "schemas/detection-result.schema.json",
+      "schemas/event.schema.json",
+      "schemas/evidence-record.schema.json",
+      "schemas/finding.schema.json",
+      "schemas/forensic-case-manifest.schema.json",
+      "schemas/manifest.schema.json",
+      "schemas/memory-observation.schema.json",
+      "schemas/re-analysis.schema.json",
+      "schemas/report-manifest.schema.json",
+      "schemas/report.schema.json",
+      "schemas/timeline.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/requirements.md",
+    "purpose": "Requirements and roadmap",
+    "relevance": "historical or mixed",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "Use Part 11 guides for current behavior",
+    "required_update": "Retain prior decisions"
+  },
+  {
+    "path": "docs/reverse-engineering-report.md",
+    "purpose": "Part 08 reverse engineering report",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "3.12.16",
+      "4.3.1"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/re/README.md"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/rootkit-theory.md",
+    "purpose": "Rootkit concepts for defensive analysis",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/rule-support.md",
+    "purpose": "Part 06 rule support",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "1.25.0",
+      "2.2.0"
+    ],
+    "schema_references": [
+      "schemas/detection-result.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/source-provenance.md",
+    "purpose": "Source provenance",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "19.52.37029"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/static-analysis.md",
+    "purpose": "Part 02 static analysis core",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [
+      "schemas/file-metadata.schema.json"
+    ],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/test-plan.md",
+    "purpose": "Test plan",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "3.12.14"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/test-report.md",
+    "purpose": "Part 01 validation report",
+    "relevance": "historical or mixed",
+    "cli_references": [],
+    "version_references": [
+      "0.1.0",
+      "1.25.0",
+      "19.52.37029",
+      "2.2.0",
+      "3.12.10",
+      "3.12.14",
+      "3.12.16",
+      "3.20.5",
+      "4.3.1",
+      "6.0.4"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/test-reports/README.md"
+    ],
+    "outdated_or_missing": "Use Part 11 guides for current behavior",
+    "required_update": "Retain prior decisions"
+  },
+  {
+    "path": "docs/threat-model.md",
+    "purpose": "Threat model",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/toolchain-compatibility.md",
+    "purpose": "Toolchain compatibility",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "1.25.0",
+      "19.52.37029",
+      "26.2.2",
+      "3.12.10",
+      "3.12.14",
+      "3.12.16",
+      "3.20.5",
+      "4.3.1",
+      "4.6.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/troubleshooting.md",
+    "purpose": "Troubleshooting",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "3.20.5"
+    ],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "docs/usage.md",
+    "purpose": "Installed CLI reference",
+    "relevance": "current reference",
+    "cli_references": [
+      "--help",
+      "--version",
+      "attack-map",
+      "case-report",
+      "case-validate",
+      "correlate",
+      "events-normalize",
+      "evidence-verify",
+      "hash",
+      "ioc-match",
+      "ioc-validate",
+      "manifest-create",
+      "manifest-diff",
+      "memory-education",
+      "native-metadata",
+      "native-pe-metadata",
+      "process-inventory",
+      "process-snapshot-compare",
+      "report-verify",
+      "sigma-evaluate",
+      "sigma-validate",
+      "timeline-build",
+      "yara-scan",
+      "yara-validate"
+    ],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/cli-transcript.txt",
+      "evidence/demo/demo-validation.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/forensics/memory/exercise.md",
+    "purpose": "Independent classroom observation tables",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/presentation/README.md",
+    "purpose": "Academic presentation",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/presentation/references.md",
+    "purpose": "Presentation references",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/demo-summary.md",
+      "evidence/re/README.md",
+      "evidence/test-reports/README.md"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/presentation/slides.md",
+    "purpose": "Academic slides",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/presentation/speaker-notes-tr.md",
+    "purpose": "Türkçe konuşmacı notları",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/re/benign_sample/README.md",
+    "purpose": "Classroom worksheet",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/re/benign_sample/tests/expectations.md",
+    "purpose": "Source expectations recorded before compilation",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "education/re/guide.md",
+    "purpose": "Static reverse engineering of the classroom worksheet",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/re/README.md",
+      "evidence/re/pe-comparison.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "evidence/demo/acceptance.md",
+    "purpose": "Part 11 acceptance",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "3.12.16"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/cli-transcript.txt",
+      "evidence/demo/demo-validation.json",
+      "evidence/demo/documentation-validation.json",
+      "evidence/demo/publication-audit.json",
+      "evidence/demo/screenshots/report-overview.png",
+      "evidence/test-reports/validation-matrix.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "evidence/demo/demo-summary.md",
+    "purpose": "Part 11 classroom worksheet case",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/demo-validation.json",
+      "evidence/demo/report-manifest.json",
+      "evidence/demo/report.html",
+      "evidence/demo/report.json",
+      "evidence/demo/screenshots/report-overview.png",
+      "evidence/demo/timeline.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "evidence/forensics/README.md",
+    "purpose": "Verified classroom report example",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/forensics/report.html",
+      "evidence/forensics/report.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "evidence/re/README.md",
+    "purpose": "Part 08 publication-safe evidence",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/re/pe-comparison.json",
+      "evidence/re/worksheet-cfg.svg",
+      "evidence/re/worksheet-debug.json",
+      "evidence/re/worksheet-release.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "evidence/test-reports/README.md",
+    "purpose": "Part 10 validation evidence",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [
+      "1.25.0",
+      "1.6.1",
+      "2.10.1",
+      "2.2.0",
+      "3.12.10",
+      "3.12.16",
+      "3.20.5",
+      "4.26.0",
+      "4.3.1",
+      "7.18.0",
+      "84.2.1",
+      "9.2.0"
+    ],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/test-reports/ci-summary.json",
+      "evidence/test-reports/content-audit.json",
+      "evidence/test-reports/holdout-results.json",
+      "evidence/test-reports/independent-python.json",
+      "evidence/test-reports/local-artifacts.json",
+      "evidence/test-reports/native-coverage.json",
+      "evidence/test-reports/performance.json",
+      "evidence/test-reports/pip-audit.json",
+      "evidence/test-reports/python-coverage.json",
+      "evidence/test-reports/sbom.cdx.json",
+      "evidence/test-reports/schemas.json",
+      "evidence/test-reports/validation-matrix.json",
+      "evidence/test-reports/workflow-static.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "examples/case-summary.md",
+    "purpose": "Verified case walkthrough",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/demo-summary.md"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "examples/README.md",
+    "purpose": "Classroom worksheet demo",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/cli-transcript.txt",
+      "evidence/demo/demo-summary.md",
+      "evidence/demo/demo-validation.json"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "README.md",
+    "purpose": "Defensive Rootkit & Reverse Engineering Lab",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [
+      "evidence/demo/acceptance.md",
+      "evidence/demo/demo-summary.md",
+      "evidence/demo/report.html"
+    ],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  },
+  {
+    "path": "SECURITY.md",
+    "purpose": "Security policy",
+    "relevance": "current reference",
+    "cli_references": [],
+    "version_references": [],
+    "schema_references": [],
+    "test_evidence": [],
+    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
+    "required_update": "Update when contract or observed status changes"
+  }
+]

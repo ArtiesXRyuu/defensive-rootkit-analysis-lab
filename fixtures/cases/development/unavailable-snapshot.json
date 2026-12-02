@@ -1,0 +1,221 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "unavailable-snapshot",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-unavailable-snapshot"
+  },
+  "scope": [
+    {
+      "host_id": "host-unavailable-snapshot",
+      "session_id": "session-unavailable-snapshot"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "unavailable-snapshot-start",
+          "timestamp_utc": "2026-01-13T00:01:10.000000Z",
+          "host_id": "host-unavailable-snapshot",
+          "session_id": "session-unavailable-snapshot",
+          "event_type": "process_start",
+          "process_id": 21,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "unavailable-snapshot-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "unavailable-snapshot-file",
+          "timestamp_utc": "2026-01-13T00:02:00.000000Z",
+          "host_id": "host-unavailable-snapshot",
+          "session_id": "session-unavailable-snapshot",
+          "event_type": "file_modified",
+          "process_id": 21,
+          "parent_id": null,
+          "artifact_id": "artifact-fba30afba556cb4a548da9066f4f45058217ab61ca6e0dacc15c59a40083e6e3",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "unavailable-snapshot-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "unavailable-snapshot-stop",
+          "timestamp_utc": "2026-01-13T00:06:40.000000Z",
+          "host_id": "host-unavailable-snapshot",
+          "session_id": "session-unavailable-snapshot",
+          "event_type": "process_stop",
+          "process_id": 21,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "unavailable-snapshot-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "unavailable-snapshot-after",
+      "artifact_references": [
+        {
+          "event_id": "unavailable-snapshot-file",
+          "artifact_id": "artifact-fba30afba556cb4a548da9066f4f45058217ab61ca6e0dacc15c59a40083e6e3",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "unavailable-snapshot-before",
+        "scope_id": "scope-unavailable-snapshot",
+        "source": "lab-synthetic",
+        "fixture_label": "unavailable-snapshot-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-fba30afba556cb4a548da9066f4f45058217ab61ca6e0dacc15c59a40083e6e3",
+            "relative_path": "unavailable-snapshot.txt",
+            "size_bytes": 51,
+            "sha256": "a6d94f1e1aedb7e916eeb320536fd46efa43509ecfa81fb2182308058f265cd5",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "unavailable-snapshot-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "unavailable-snapshot-after",
+        "scope_id": "scope-unavailable-snapshot",
+        "source": "lab-synthetic",
+        "fixture_label": "unavailable-snapshot-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-fba30afba556cb4a548da9066f4f45058217ab61ca6e0dacc15c59a40083e6e3",
+            "relative_path": "unavailable-snapshot.txt",
+            "size_bytes": 50,
+            "sha256": "998f8845f6fd1cb3db3c55c371c8eef17b19948c415d8caf956d295d85706759",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "unavailable-snapshot-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "unavailable-snapshot-before",
+        "current_manifest_id": "unavailable-snapshot-after",
+        "scope_id": "scope-unavailable-snapshot",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "unavailable-snapshot.txt",
+            "artifact_id": "artifact-fba30afba556cb4a548da9066f4f45058217ab61ca6e0dacc15c59a40083e6e3",
+            "previous": {
+              "size_bytes": 51,
+              "sha256": "a6d94f1e1aedb7e916eeb320536fd46efa43509ecfa81fb2182308058f265cd5"
+            },
+            "current": {
+              "size_bytes": 50,
+              "sha256": "998f8845f6fd1cb3db3c55c371c8eef17b19948c415d8caf956d295d85706759"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-unavailable-snapshot",
+        "session_id": "session-unavailable-snapshot",
+        "baseline_utc": "2026-01-13T00:00:00Z",
+        "current_utc": "2026-01-13T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-unavailable-snapshot-start",
+          "host_id": "host-unavailable-snapshot",
+          "session_id": "session-unavailable-snapshot",
+          "process_id": 21,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "unavailable-snapshot-start",
+          "stop_event_id": "unavailable-snapshot-stop",
+          "start_timestamp_utc": "2026-01-13T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-13T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "unavailable-snapshot-start",
+            "unavailable-snapshot-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": null
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

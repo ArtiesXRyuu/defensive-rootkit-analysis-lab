@@ -1,0 +1,109 @@
+name: Defensive laboratory validation
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  native-python:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: windows-2025-vs2026
+            compiler: msvc
+            configuration: Debug
+          - runner: windows-2025-vs2026
+            compiler: msvc
+            configuration: Release
+          - runner: ubuntu-24.04
+            compiler: g++
+            configuration: Debug
+          - runner: ubuntu-24.04
+            compiler: g++
+            configuration: Release
+          - runner: ubuntu-24.04
+            compiler: clang++
+            configuration: Debug
+          - runner: ubuntu-24.04
+            compiler: clang++
+            configuration: Release
+          - runner: ubuntu-24.04
+            compiler: clang++
+            configuration: Sanitized
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 25
+    env:
+      LAB_CONFIGURATION: ${{ matrix.configuration }}
+      LAB_COMPILER: ${{ matrix.compiler }}
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Acquire verified Windows wheels
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          python -m venv build/part10/ci-venv
+          $env:PART06_BASE_PYTHON=(Get-Command python).Source
+          "PART06_BASE_PYTHON=$env:PART06_BASE_PYTHON" >> $env:GITHUB_ENV
+          $py='build/part10/ci-venv/Scripts/python.exe'
+          & $py -m pip --disable-pip-version-check download --only-binary=:all: --require-hashes --dest build/part10/ci-wheels -r requirements/part06-windows-py312.lock -r requirements/part10-validation-windows-py312.lock
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & $py -m pip --disable-pip-version-check install --no-index --find-links build/part10/ci-wheels --require-hashes -r requirements/part06-windows-py312.lock -r requirements/part10-validation-windows-py312.lock
+          exit $LASTEXITCODE
+      - name: Acquire verified Linux wheels
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          echo "PART06_BASE_PYTHON=$(command -v python)" >> "$GITHUB_ENV"
+          python -m venv build/part10/ci-venv
+          py=build/part10/ci-venv/bin/python
+          "$py" -m pip --disable-pip-version-check download --only-binary=:all: --require-hashes --dest build/part10/ci-wheels -r requirements/part10-runtime-linux-py312.lock -r requirements/part10-validation-linux-py312.lock
+          "$py" -m pip --disable-pip-version-check install --no-index --find-links build/part10/ci-wheels --require-hashes -r requirements/part10-runtime-linux-py312.lock -r requirements/part10-validation-linux-py312.lock
+      - name: Windows local tests
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./scripts/validate.ps1 -Mode CI
+      - name: Linux local tests
+        if: runner.os == 'Linux'
+        shell: bash
+        run: bash scripts/validate.sh
+      - name: Windows clean installed demo
+        if: runner.os == 'Windows' && matrix.configuration == 'Release'
+        shell: pwsh
+        run: ./scripts/demo.ps1 -BasePython $env:PART06_BASE_PYTHON -WheelCache build/part10/ci-wheels -Name hosted-release
+      - name: Linux clean installed demo
+        if: runner.os == 'Linux' && matrix.compiler == 'g++' && matrix.configuration == 'Release'
+        shell: bash
+        run: bash scripts/demo.sh build/part10/ci-wheels
+      - name: Windows SBOM and advisory audit
+        if: runner.os == 'Windows' && matrix.configuration == 'Release'
+        shell: pwsh
+        run: |
+          $py='build/part10/ci-venv/Scripts/python.exe'
+          & $py -B scripts/release_dependencies.py --output build/part10/ci-sbom-validation.json
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & $py -m pip_audit --disable-pip --require-hashes --vulnerability-service pypi -r requirements/part06-windows-py312.lock -r requirements/part10-validation-windows-py312.lock --format json --output build/part10/ci-advisories.json
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: validation-${{ matrix.runner }}-${{ matrix.compiler }}-${{ matrix.configuration }}
+          path: |
+            build/part10/ci-summary.json
+            build/part10/ci-coverage.json
+            build/part10/schemas-core.json
+            build/part10/content-audit-ci.json
+            build/part10/ci-sbom-validation.json
+            build/part10/ci-advisories.json
+          if-no-files-found: ignore

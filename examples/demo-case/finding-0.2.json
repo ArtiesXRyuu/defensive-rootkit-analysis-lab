@@ -1,0 +1,20 @@
+{
+  "confidence": 80,
+  "engine": "yara-x",
+  "engine_version": "1.25.0",
+  "evidence_ids": [
+    "artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561"
+  ],
+  "explanation": "Matches the classroom amber marker.",
+  "finding_id": "finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+  "limitations": [
+    "Classroom annotations apply only to designated synthetic evidence."
+  ],
+  "match_status": "match",
+  "rule_id": "lab_marker_single",
+  "rule_version": "1.0.0",
+  "schema_version": "0.2.0",
+  "severity": "info",
+  "source_sha256": "c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+  "synthetic": true
+}

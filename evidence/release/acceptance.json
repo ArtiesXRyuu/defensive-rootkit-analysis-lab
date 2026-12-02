@@ -1,0 +1,26 @@
+{
+  "L03": {
+    "status": "PENDING",
+    "reason": "Private delivery and remote verification under authorized workflow. Final publication requires separate eligibility."
+  },
+  "target_release": "v1.0.0",
+  "release_gate": "CLOSED",
+  "L01": {
+    "status": "PENDING",
+    "reason": "Index, working tree and candidate history scans required"
+  },
+  "application_version": "0.1.0",
+  "L02": {
+    "status": "BLOCKED",
+    "reason": "Full platform, egress proof and required link scope outstanding"
+  },
+  "preserved": {
+    "S02": "BLOCKED",
+    "G01": "PASS Windows",
+    "V02": "BLOCKED",
+    "G03": "PASS",
+    "V03": "PASS",
+    "G02": "PASS",
+    "V01": "BLOCKED"
+  }
+}

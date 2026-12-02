@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "case_id": "integration-classroom-case",
+  "exit_code": 0,
+  "original_report_sha256": "df374cb6885ec035732a3b081c449e2c129b71e46165c419af779e697d04750f",
+  "comparison": "Installed Part 11 CLI verified the original Part 09 payload in a separate package"
+}

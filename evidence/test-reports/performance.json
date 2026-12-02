@@ -1,0 +1,142 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "python": "3.12.16",
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "memory_bytes": null,
+  "scope": "End-to-end wall time including startup and engine initialization",
+  "samples": [
+    {
+      "operation": "metadata-small",
+      "fixture": "current/classroom.txt",
+      "fixture_bytes": 71,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.4941904000006616,
+      "median_s": 0.5125346999848261,
+      "maximum_s": 0.5758705000043847,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "metadata-medium",
+      "fixture": "medium.txt",
+      "fixture_bytes": 259000,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.4718288000440225,
+      "median_s": 0.48695250001037493,
+      "maximum_s": 0.5136948000290431,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "pe-metadata",
+      "fixture": "benign-sample.exe",
+      "fixture_bytes": 11776,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.4793544000131078,
+      "median_s": 0.4874058999703266,
+      "maximum_s": 0.5051131999935023,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "sha256-small",
+      "fixture": "current/classroom.txt",
+      "fixture_bytes": 71,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.30999689997406676,
+      "median_s": 0.3109911000356078,
+      "maximum_s": 0.31249250000109896,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "sha256-medium",
+      "fixture": "medium.txt",
+      "fixture_bytes": 259000,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.30381469998974353,
+      "median_s": 0.3056095000356436,
+      "maximum_s": 0.32096939999610186,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "manifest-diff",
+      "fixture": "current-manifest.json",
+      "fixture_bytes": 739,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.3111732000252232,
+      "median_s": 0.31411799998022616,
+      "maximum_s": 0.3154579000547528,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "events-normalize",
+      "fixture": "events.jsonl",
+      "fixture_bytes": 1283,
+      "record_count": 3,
+      "iterations": 3,
+      "minimum_s": 0.2935183999943547,
+      "median_s": 0.3014023000141606,
+      "maximum_s": 0.3075935000088066,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "yara-scan",
+      "fixture": "marker.txt",
+      "fixture_bytes": 67,
+      "record_count": 1,
+      "iterations": 3,
+      "minimum_s": 0.5945179000264034,
+      "median_s": 0.5976325999945402,
+      "maximum_s": 0.5993583000381477,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "sigma-evaluate",
+      "fixture": "events.json",
+      "fixture_bytes": 2114,
+      "record_count": 3,
+      "iterations": 3,
+      "minimum_s": 0.7457519000163302,
+      "median_s": 0.7738563999882899,
+      "maximum_s": 0.8065830999985337,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "correlate",
+      "fixture": "correlation-input.json",
+      "fixture_bytes": 11144,
+      "record_count": 3,
+      "iterations": 3,
+      "minimum_s": 0.31414190004579723,
+      "median_s": 0.31574680004268885,
+      "maximum_s": 0.32332349999342114,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "timeline-build",
+      "fixture": "case.json",
+      "fixture_bytes": 12610,
+      "record_count": 18,
+      "iterations": 3,
+      "minimum_s": 1.2312542999861762,
+      "median_s": 1.3230752000235952,
+      "maximum_s": 1.432011800003238,
+      "peak_memory_bytes": null
+    },
+    {
+      "operation": "case-report-json-html",
+      "fixture": "case.json",
+      "fixture_bytes": 12610,
+      "record_count": 18,
+      "iterations": 3,
+      "minimum_s": 1.3893294000299647,
+      "median_s": 1.4410434999736026,
+      "maximum_s": 1.4497568999649957,
+      "peak_memory_bytes": null
+    }
+  ]
+}

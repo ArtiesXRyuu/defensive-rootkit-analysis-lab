@@ -1,0 +1,516 @@
+{
+  "attack": 1,
+  "canonical_repeat_equal": true,
+  "case_id": "part11-worksheet",
+  "cli_commands": [
+    "yara-validate",
+    "yara-scan",
+    "sigma-validate",
+    "sigma-evaluate",
+    "correlate",
+    "attack-map",
+    "case-validate",
+    "evidence-verify",
+    "timeline-build",
+    "case-report",
+    "report-verify",
+    "memory-education",
+    "native-metadata",
+    "native-pe-metadata",
+    "hash",
+    "manifest-create",
+    "manifest-diff",
+    "ioc-validate",
+    "events-normalize",
+    "process-inventory",
+    "ioc-match"
+  ],
+  "commands": [
+    {
+      "arguments": [
+        "--version"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "3d097c315a1c543040f548da4c7051265e94c77211a2411ced1d4621344270de"
+    },
+    {
+      "arguments": [
+        "--help"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "9d2102ed30008b5f139c624ff8dc1e0e7c623173c8b34741385f7ce0d44f1461"
+    },
+    {
+      "arguments": [
+        "manifest-create",
+        "--fixture-root",
+        "$FIXTURE\\baseline",
+        "--file",
+        "classroom.txt",
+        "--manifest-id",
+        "baseline",
+        "--scope-id",
+        "part07-classroom",
+        "--source",
+        "lab-synthetic",
+        "--fixture-label",
+        "baseline"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "e6a5b7aea0dd55e81b861235f06014a16371bede6cead121044cb09096b30c3d"
+    },
+    {
+      "arguments": [
+        "manifest-create",
+        "--fixture-root",
+        "$FIXTURE\\current",
+        "--file",
+        "classroom.txt",
+        "--manifest-id",
+        "current",
+        "--scope-id",
+        "part07-classroom",
+        "--source",
+        "lab-synthetic",
+        "--fixture-label",
+        "current"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "e12246c445b6011c7ac0ab8441cddae8e6abbeab504622827ee1e5e2a7011cf8"
+    },
+    {
+      "arguments": [
+        "manifest-diff",
+        "--record-root",
+        "$FIXTURE",
+        "--baseline",
+        "baseline.json",
+        "--current",
+        "current.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "481da55e5dee1e8c15bdb8a025199d01bf82e981ca160b9c3e63a91bfdad3d4c"
+    },
+    {
+      "arguments": [
+        "ioc-match",
+        "--record-root",
+        "$FIXTURE",
+        "--manifest",
+        "current.json",
+        "--catalog",
+        "catalog.json",
+        "--as-of",
+        "2026-01-02T00:06:00Z"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "209428cc4c019fab78a3336b5be41da7f3092066bdadf905038173cd1e0cde2c"
+    },
+    {
+      "arguments": [
+        "events-normalize",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "events.jsonl",
+        "--format",
+        "jsonl",
+        "--manifest",
+        "current.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "7bb23dd350c9417cfa17ce1368f8ae8cd7d4c93bcd8ed4ae7f8bd2b6dd738d53"
+    },
+    {
+      "arguments": [
+        "process-inventory",
+        "--fixture-root",
+        "$FIXTURE",
+        "--events",
+        "events.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "d00e72ed7f2c26041b8449a92f88a7fac1382287fa50c9961313df72a7a82c61"
+    },
+    {
+      "arguments": [
+        "process-snapshot-compare",
+        "--fixture-root",
+        "$FIXTURE",
+        "--events",
+        "events.json",
+        "--snapshot",
+        "snapshot.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "ed3b68f8cfe221d199b13a3235d559b260038c65d45e696bad47a282fc7bac93"
+    },
+    {
+      "arguments": [
+        "yara-scan",
+        "--fixture-root",
+        "$FIXTURE\\current",
+        "--file",
+        "classroom.txt",
+        "--rule-root",
+        "$FIXTURE\\yara",
+        "--rule",
+        "single.yar",
+        "--rule-metadata",
+        "metadata.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "d606add65bbebafb51ca1c3a35e3d908687f916c24cfd76a1e78d83e621b2b23"
+    },
+    {
+      "arguments": [
+        "sigma-evaluate",
+        "--fixture-root",
+        "$FIXTURE",
+        "--events",
+        "events.json",
+        "--rule-root",
+        "$FIXTURE",
+        "--rule",
+        "part07.yml",
+        "--rule-metadata",
+        "sigma-metadata.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "8eb32b68c391b672fd5a957c478085393f352b8023c87da594f47583f445e0a7"
+    },
+    {
+      "arguments": [
+        "native-metadata",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "current/classroom.txt"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "817b3fadc06d70d2fcd6e3be1ab84f5641cc0c7ffe9c88a6c55e8968a3a1d8fb"
+    },
+    {
+      "arguments": [
+        "hash",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "current/classroom.txt"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "818762b71c809fd1f4a774d989c930999de8dbc93ec584aab75d6c559a47945b"
+    },
+    {
+      "arguments": [
+        "native-pe-metadata",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "synthetic64.bin"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "93addad43aed71b4fc3bf34f6ace4097a371b4ba940b5b7e10f0be816923bfe2"
+    },
+    {
+      "arguments": [
+        "ioc-validate",
+        "--record-root",
+        "$FIXTURE",
+        "--catalog",
+        "catalog.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "4d9635d2fb02ea3c1e870fd48ba9d58f7649485ff72daaf239122c96318407f6"
+    },
+    {
+      "arguments": [
+        "yara-validate",
+        "--fixture-root",
+        "$FIXTURE\\current",
+        "--file",
+        "classroom.txt",
+        "--rule-root",
+        "$FIXTURE\\yara",
+        "--rule",
+        "single.yar",
+        "--rule-metadata",
+        "metadata.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "8d9ef77b56d04ad8f9f7ab2df7854f97754b5f4d5760bb62ea04bc93a0e131a6"
+    },
+    {
+      "arguments": [
+        "sigma-validate",
+        "--rule-root",
+        "$FIXTURE",
+        "--rule",
+        "part07.yml",
+        "--rule-metadata",
+        "sigma-metadata.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "6d889cdc5fe8b3f8cb7d658017e59d85255ebc0c735062b5b56f39c56a6607e9"
+    },
+    {
+      "arguments": [
+        "memory-education",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "memory.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "e496f55ed83f224e0d4998e21bffe9aa29edbb57c02a8dd9432ed9b517ed3fdb"
+    },
+    {
+      "arguments": [
+        "correlate",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "case.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "02a22a10d991ceb48133a57a8da6d15df1ef0063045b0620acde478972cf1f85"
+    },
+    {
+      "arguments": [
+        "attack-map",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "case.json",
+        "--result",
+        "correlation.json",
+        "--mapping",
+        "mapping.json",
+        "--technique",
+        "T1014"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "2161c2f179900a440a6986931d3abd6413c1b3559d3f62228b29caade86e9861"
+    },
+    {
+      "arguments": [
+        "case-validate",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "forensic.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "fdea3fba16917407e755f64a4d31bf8f72d6ef4328f469d110cf030399447eac"
+    },
+    {
+      "arguments": [
+        "evidence-verify",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "forensic.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "0e100fc21092386ff00499c3e9b6a2033c4f97b5fd0037021b4dc2fbdcaff285"
+    },
+    {
+      "arguments": [
+        "timeline-build",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "forensic.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "cfee3db1389e4a2e8267c64a684d50515b3fa4c19578e04ca9d8ad1ea0786075"
+    },
+    {
+      "arguments": [
+        "case-report",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "forensic.json",
+        "--output-root",
+        "$OUTPUT",
+        "--package",
+        "$PACKAGE"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "5a3b9be4dd0f8891c85f0a695c6da6af5ccd707012b41128564cd58c07341702"
+    },
+    {
+      "arguments": [
+        "report-verify",
+        "--output-root",
+        "$OUTPUT",
+        "--package",
+        "$PACKAGE"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "9d4302fef7be55af1746b3880343f9d77af0065b622276abe7c098032528099c"
+    },
+    {
+      "arguments": [
+        "case-report",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "forensic.json",
+        "--output-root",
+        "$OUTPUT",
+        "--package",
+        "$PACKAGE"
+      ],
+      "exit_code": 3,
+      "stderr": "error: REPORT_ALREADY_EXISTS: The report package or an output file already exists.",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arguments": [
+        "hash",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "../outside.txt"
+      ],
+      "exit_code": 3,
+      "stderr": "error: UNSAFE_PATH: The fixture path or identity is unsafe.",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arguments": [
+        "native-pe-metadata",
+        "--fixture-root",
+        "$FIXTURE",
+        "--file",
+        "current/classroom.txt"
+      ],
+      "exit_code": 3,
+      "stderr": "error: PE_FORMAT_REJECTED: The native helper rejected the PE format.",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arguments": [
+        "case-report",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "forensic.json",
+        "--output-root",
+        "$OUTPUT",
+        "--package",
+        "$PACKAGE-repeat"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "1e65fe1c255bf90386a0c3161ff5bee763963c704ec1cae1ae47c2ee360fe3b4"
+    },
+    {
+      "arguments": [
+        "report-verify",
+        "--output-root",
+        "$OUTPUT",
+        "--package",
+        "$PACKAGE-repeat"
+      ],
+      "exit_code": 3,
+      "stderr": "error: REPORT_HASH_MISMATCH: A report package file differs from its size or digest record.",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arguments": [
+        "evidence-verify",
+        "--fixture-root",
+        "$FIXTURE",
+        "--case",
+        "integrity-negative.json"
+      ],
+      "exit_code": 3,
+      "stderr": "error: EVIDENCE_HASH_MISMATCH: An evidence file differs from the declared or original digest and size.",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "external_resources": false,
+  "findings": 6,
+  "html_escaped": true,
+  "html_regenerated_identically": true,
+  "input_signatures": {
+    "attack.json": "9f0e5235a189abdf4529274b50275fd2beb028a0f5aa168d6c50af9cffacdc28",
+    "baseline.json": "678d29c1f15ab8d0a31c1a8db4e589917c8525d03a3bc80f3c03ccbeaae25f17",
+    "baseline/classroom.txt": "5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+    "case.json": "23f5be7f2375a0e25d8ce8c499cef22a719fbd67cc293710de7cfef3816d9c71",
+    "catalog.json": "6a43dc86670b93f5c4667d4b0e0f0e18bf4fc5f9872278b773800249c9e13422",
+    "comparison.json": "c160ccb2a57a471df7e847b3bb875cf824df0d62577003e8c4314a3eb9d4a8c1",
+    "correlation.json": "f88b19b27f555d89577457bebcf69270d80df285c918699e971fee66222f1a84",
+    "current.json": "922943c14d3bd99c3ffe73b759792d3cdb3efdee728201a64d6072ee53885639",
+    "current/classroom.txt": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+    "diff.json": "3765b08b5578a360f7a3fe1e9a319dd1cbb47a4771291fcf3f14f616f09112ca",
+    "events.json": "bca616e82da36e8a749ae40b5544ada793f52c8f3bfa6c1c4749350ce49fd2fc",
+    "events.jsonl": "8456eddc5585110f83580b315879538dd6efd6df5ba2e58259fe8cfdc049e50c",
+    "forensic.json": "cdafb1983e6992554643dfe4b638af3141ab67f5dbe1a73ec5189912030dea81",
+    "integrity-negative.json": "8ca9c6e9029590e6a8b819a3e5c61a0cd5844a16545ca3a550c6710587a9b302",
+    "inventory.json": "fd61d04fa057b03d0a945e7359e753360821e277e2bd23a228505d49ab594064",
+    "ioc.json": "f832ee4c553f01d021802eeb26ddf54ac75addc78fc280b8ffd7c2c328535c22",
+    "mapping.json": "d9795f8c0cbae3b16dea72bd5e3e84f7d3e528b2c177cb15f523ba4a3217cbe5",
+    "memory.json": "9410cd72710e67b7710e8c275246425d31b2484d2f9ff3c4406d12a67b925d4b",
+    "part07.yml": "55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c",
+    "sigma-metadata.json": "8b7fd77495897f4b4678663248efaddabc72262a7287a26577e6af1c7f104da2",
+    "sigma.json": "0d530b8ecb08ce5e419b314939200090d51073441891118a4bc1d92a66b73a3d",
+    "snapshot.json": "9a9200261ae2daf41d8191b83131fc1c0fc686c59efb3561fcb203104af384f5",
+    "synthetic64.bin": "c4f7cc19bff09018def87f7908170d3e946c054b61a877f64486159ea844ce4e",
+    "yara.json": "7e510a79ee9ef7a7f2ab81faa11a618b35c706c80a27066ec6015c2c70e8971a",
+    "yara/metadata.json": "752d499bc30c47ad51b16d0fd822bb4994974934f460eab12d8ceb3948b916b7",
+    "yara/pair.yar": "c56bf5a81c73db6488fc767094720a3095c0fb956e9e993c3a7b148f33f9ded3",
+    "yara/single.yar": "c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+    "yara/small.yar": "0fda34c9b3fd385b990b492db631e0b9d25179f93e59d9971174be11b3304a9d"
+  },
+  "metrics": {
+    "ambiguous_observations": 0,
+    "analysis_sources": 12,
+    "failed_integrity": 0,
+    "findings": 6,
+    "findings_by_severity": {
+      "info": 5,
+      "low": 1
+    },
+    "indeterminate_evaluations": 0,
+    "missing_sources": 0,
+    "report_verification_status": "see_package_manifest",
+    "timeline_records": 12,
+    "total_evidence": 14,
+    "untimed_observations": 15,
+    "verified_evidence": 14
+  },
+  "platform": "win32",
+  "python": "3.12.16",
+  "runtime_metadata_varies": true,
+  "status": "PASS",
+  "verified_report": "verified"
+}

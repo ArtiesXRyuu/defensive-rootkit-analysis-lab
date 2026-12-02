@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defensive-rootkit-analysis-lab"
+description = "Offline defensive security education laboratory scaffold"
+requires-python = ">=3.12,<3.14"
+dynamic = ["version"]
+
+[project.optional-dependencies]
+analysis = ["yara-x==1.25.0", "pysigma==2.2.0", "PyYAML==6.0.4", "jsonschema==4.26.0"]
+
+[project.scripts]
+defensive-lab = "defensive_lab.supervisor:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "defensive_lab.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/defensive-lab/schemas" = ["schemas/*.schema.json"]
+"share/defensive-lab/rules/sigma" = ["rules/sigma/*.yml", "rules/sigma/metadata.json"]
+"share/defensive-lab/rules/yara-x" = ["rules/yara-x/*.yar", "rules/yara-x/metadata.json"]
+

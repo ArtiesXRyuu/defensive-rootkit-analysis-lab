@@ -1,0 +1,267 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "late-batch-replay",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-late-batch-replay"
+  },
+  "scope": [
+    {
+      "host_id": "host-late-batch-replay",
+      "session_id": "session-late-batch-replay"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "late-batch-replay-stop",
+          "timestamp_utc": "2026-01-15T00:06:40.000000Z",
+          "host_id": "host-late-batch-replay",
+          "session_id": "session-late-batch-replay",
+          "event_type": "process_stop",
+          "process_id": 23,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "late-batch-replay-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "late-batch-replay-file",
+          "timestamp_utc": "2026-01-15T00:02:00.000000Z",
+          "host_id": "host-late-batch-replay",
+          "session_id": "session-late-batch-replay",
+          "event_type": "file_modified",
+          "process_id": 23,
+          "parent_id": null,
+          "artifact_id": "artifact-e770b0eb984b5a1bc3ded648a01ade4aac37eec5e8822311b58c4f334f0b6796",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "late-batch-replay-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "late-batch-replay-start",
+          "timestamp_utc": "2026-01-15T00:01:10.000000Z",
+          "host_id": "host-late-batch-replay",
+          "session_id": "session-late-batch-replay",
+          "event_type": "process_start",
+          "process_id": 23,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "late-batch-replay-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "late-batch-replay-after",
+      "artifact_references": [
+        {
+          "event_id": "late-batch-replay-file",
+          "artifact_id": "artifact-e770b0eb984b5a1bc3ded648a01ade4aac37eec5e8822311b58c4f334f0b6796",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "late-batch-replay-before",
+        "scope_id": "scope-late-batch-replay",
+        "source": "lab-synthetic",
+        "fixture_label": "late-batch-replay-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-e770b0eb984b5a1bc3ded648a01ade4aac37eec5e8822311b58c4f334f0b6796",
+            "relative_path": "late-batch-replay.txt",
+            "size_bytes": 48,
+            "sha256": "3f784cde11b1a88a67810e049fa272783adc2823843efbd382445e212bcbfb69",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "late-batch-replay-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "late-batch-replay-after",
+        "scope_id": "scope-late-batch-replay",
+        "source": "lab-synthetic",
+        "fixture_label": "late-batch-replay-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-e770b0eb984b5a1bc3ded648a01ade4aac37eec5e8822311b58c4f334f0b6796",
+            "relative_path": "late-batch-replay.txt",
+            "size_bytes": 47,
+            "sha256": "1b29262e2b854950f74a66b8bc3baf1b9403ad672937f799f7aa46ac215278c8",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "late-batch-replay-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "late-batch-replay-before",
+        "current_manifest_id": "late-batch-replay-after",
+        "scope_id": "scope-late-batch-replay",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "late-batch-replay.txt",
+            "artifact_id": "artifact-e770b0eb984b5a1bc3ded648a01ade4aac37eec5e8822311b58c4f334f0b6796",
+            "previous": {
+              "size_bytes": 48,
+              "sha256": "3f784cde11b1a88a67810e049fa272783adc2823843efbd382445e212bcbfb69"
+            },
+            "current": {
+              "size_bytes": 47,
+              "sha256": "1b29262e2b854950f74a66b8bc3baf1b9403ad672937f799f7aa46ac215278c8"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-late-batch-replay",
+        "session_id": "session-late-batch-replay",
+        "baseline_utc": "2026-01-15T00:00:00Z",
+        "current_utc": "2026-01-15T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-late-batch-replay-start",
+          "host_id": "host-late-batch-replay",
+          "session_id": "session-late-batch-replay",
+          "process_id": 23,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "late-batch-replay-start",
+          "stop_event_id": "late-batch-replay-stop",
+          "start_timestamp_utc": "2026-01-15T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-15T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "late-batch-replay-start",
+            "late-batch-replay-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "late-batch-replay-snapshot",
+        "host_id": "host-late-batch-replay",
+        "session_id": "session-late-batch-replay",
+        "timestamp_utc": "2026-01-15T00:02:30Z",
+        "processes": [],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "late-batch-replay-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "late-batch-replay-snapshot",
+        "host_id": "host-late-batch-replay",
+        "session_id": "session-late-batch-replay",
+        "timestamp_utc": "2026-01-15T00:02:30.000000Z",
+        "both": [],
+        "event_only": [
+          {
+            "process_id": 23,
+            "event_instance_ids": [
+              "process-late-batch-replay-start"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          }
+        ],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 0,
+          "event_only": 1,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

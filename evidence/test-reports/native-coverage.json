@@ -1,0 +1,50 @@
+{
+  "branch_coverage": null,
+  "line_hits": 476,
+  "line_total": 547,
+  "modules": {
+    "native/include/defensive_lab/error.hpp": {
+      "covered_lines": 1,
+      "measured_lines": 2
+    },
+    "native/include/defensive_lab/little_endian.hpp": {
+      "covered_lines": 14,
+      "measured_lines": 14
+    },
+    "native/include/defensive_lab/reader.hpp": {
+      "covered_lines": 27,
+      "measured_lines": 28
+    },
+    "native/src/error.cpp": {
+      "covered_lines": 25,
+      "measured_lines": 34
+    },
+    "native/src/main.cpp": {
+      "covered_lines": 48,
+      "measured_lines": 82
+    },
+    "native/src/metadata.cpp": {
+      "covered_lines": 27,
+      "measured_lines": 27
+    },
+    "native/src/path_policy.cpp": {
+      "covered_lines": 79,
+      "measured_lines": 81
+    },
+    "native/src/pe_metadata.cpp": {
+      "covered_lines": 132,
+      "measured_lines": 132
+    },
+    "native/src/reader.cpp": {
+      "covered_lines": 13,
+      "measured_lines": 14
+    },
+    "native/src/reader_windows.cpp": {
+      "covered_lines": 110,
+      "measured_lines": 133
+    }
+  },
+  "scope": "Windows C++ sources and headers; line IDs merged across instrumented binaries",
+  "status": "PASS",
+  "tool": "Microsoft.CodeCoverage.Console 18.12.0.0"
+}

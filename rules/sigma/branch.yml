@@ -1,0 +1,17 @@
+title: Classroom branch condition
+id: 018ed985-6f6a-4adc-9fbf-1c3cd48da003
+status: test
+description: Observes selected session and host data with a parent condition.
+author: Defensive Lab Educational Project
+logsource:
+  product: defensive_lab
+  category: process_creation
+detection:
+  sel_session:
+    session_id: session-training
+  sel_host:
+    host_id: host-training-c
+  sel_blocked:
+    parent_id: 99
+  condition: (sel_session or sel_host) and not sel_blocked
+level: informational

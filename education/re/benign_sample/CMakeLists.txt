@@ -1,0 +1,28 @@
+cmake_minimum_required(VERSION 3.20)
+project(ClassroomWorksheet VERSION 1.0.0 LANGUAGES CXX)
+
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_BINARY_DIR)
+    message(FATAL_ERROR "Use an out-of-source build directory.")
+endif()
+
+add_library(worksheet OBJECT src/worksheet.cpp)
+target_compile_features(worksheet PUBLIC cxx_std_17)
+target_include_directories(worksheet PUBLIC include)
+set_target_properties(worksheet PROPERTIES CXX_EXTENSIONS OFF)
+add_executable(benign-sample src/main.cpp)
+target_link_libraries(benign-sample PRIVATE worksheet)
+
+include(CTest)
+if(BUILD_TESTING)
+    add_executable(worksheet-test tests/worksheet_test.cpp)
+    target_link_libraries(worksheet-test PRIVATE worksheet)
+    foreach(suite arithmetic tag classification composition)
+        add_test(NAME worksheet-${suite} COMMAND worksheet-test ${suite})
+    endforeach()
+endif()
+
+if(MSVC)
+    target_compile_options(worksheet PRIVATE /W4)
+    target_compile_definitions(worksheet PRIVATE WORKSHEET_PE_EXPORTS)
+    target_link_options(benign-sample PRIVATE "$<$<CONFIG:Debug>:/PDBALTPATH:%_PDB%>")
+endif()

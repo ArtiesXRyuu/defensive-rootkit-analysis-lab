@@ -1,0 +1,22 @@
+{
+  "acquisition_context": "Fresh classroom fixture or installed CLI result.",
+  "analyst": "ANALYST-LAB-011",
+  "availability": "available",
+  "case_id": "part11-worksheet",
+  "evidence_id": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+  "integrity_status": "verified",
+  "kind": "artifact",
+  "limitations": [
+    "Synthetic classroom scope."
+  ],
+  "provenance": "authored_fixture",
+  "relative_path": "current/classroom.txt",
+  "schema_version": "0.2.0",
+  "sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+  "size_bytes": 71,
+  "source": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+  "source_evidence_ids": [],
+  "source_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+  "synthetic": true,
+  "timestamp_utc": null
+}

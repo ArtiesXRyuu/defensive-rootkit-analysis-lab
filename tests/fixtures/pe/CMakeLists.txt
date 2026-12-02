@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(BenignPeFixture LANGUAGES CXX)
+add_executable(pe-education example.cpp)
+target_compile_features(pe-education PRIVATE cxx_std_17)
+if(MSVC)
+    target_compile_options(pe-education PRIVATE /W4)
+    target_link_options(pe-education PRIVATE /Brepro)
+endif()

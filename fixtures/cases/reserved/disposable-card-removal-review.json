@@ -1,0 +1,251 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "disposable-card-removal-review",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-disposable-card-removal-review"
+  },
+  "scope": [
+    {
+      "host_id": "host-disposable-card-removal-review",
+      "session_id": "session-disposable-card-removal-review"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "disposable-card-removal-review-start",
+          "timestamp_utc": "2026-01-23T00:01:10.000000Z",
+          "host_id": "host-disposable-card-removal-review",
+          "session_id": "session-disposable-card-removal-review",
+          "event_type": "process_start",
+          "process_id": 31,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "disposable-card-removal-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "disposable-card-removal-review-file",
+          "timestamp_utc": "2026-01-23T00:02:00.000000Z",
+          "host_id": "host-disposable-card-removal-review",
+          "session_id": "session-disposable-card-removal-review",
+          "event_type": "file_deleted",
+          "process_id": 31,
+          "parent_id": null,
+          "artifact_id": "artifact-0ee0bd11e01996319dd1e0be6543677b4e2d1da1bae034cc7c941e655175135a",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "disposable-card-removal-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "disposable-card-removal-review-stop",
+          "timestamp_utc": "2026-01-23T00:06:40.000000Z",
+          "host_id": "host-disposable-card-removal-review",
+          "session_id": "session-disposable-card-removal-review",
+          "event_type": "process_stop",
+          "process_id": 31,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "disposable-card-removal-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "disposable-card-removal-review-after",
+      "artifact_references": [
+        {
+          "event_id": "disposable-card-removal-review-file",
+          "artifact_id": "artifact-0ee0bd11e01996319dd1e0be6543677b4e2d1da1bae034cc7c941e655175135a",
+          "status": "unresolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "disposable-card-removal-review-before",
+        "scope_id": "scope-disposable-card-removal-review",
+        "source": "lab-synthetic",
+        "fixture_label": "disposable-card-removal-review-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-0ee0bd11e01996319dd1e0be6543677b4e2d1da1bae034cc7c941e655175135a",
+            "relative_path": "disposable-card-removal-review.txt",
+            "size_bytes": 61,
+            "sha256": "652b8cb9020934d1583e7592b29f73f0c563c77a401a04bb8612e796a4251137",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "disposable-card-removal-review-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "disposable-card-removal-review-after",
+        "scope_id": "scope-disposable-card-removal-review",
+        "source": "lab-synthetic",
+        "fixture_label": "disposable-card-removal-review-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "disposable-card-removal-review-before",
+        "current_manifest_id": "disposable-card-removal-review-after",
+        "scope_id": "scope-disposable-card-removal-review",
+        "added": [],
+        "modified": [],
+        "removed": [
+          {
+            "relative_path": "disposable-card-removal-review.txt",
+            "artifact_id": "artifact-0ee0bd11e01996319dd1e0be6543677b4e2d1da1bae034cc7c941e655175135a",
+            "previous": {
+              "size_bytes": 61,
+              "sha256": "652b8cb9020934d1583e7592b29f73f0c563c77a401a04bb8612e796a4251137"
+            },
+            "current": null
+          }
+        ],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 0,
+          "removed": 1,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-disposable-card-removal-review",
+        "session_id": "session-disposable-card-removal-review",
+        "baseline_utc": "2026-01-23T00:00:00Z",
+        "current_utc": "2026-01-23T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-disposable-card-removal-review-start",
+          "host_id": "host-disposable-card-removal-review",
+          "session_id": "session-disposable-card-removal-review",
+          "process_id": 31,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "disposable-card-removal-review-start",
+          "stop_event_id": "disposable-card-removal-review-stop",
+          "start_timestamp_utc": "2026-01-23T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-23T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "disposable-card-removal-review-start",
+            "disposable-card-removal-review-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "disposable-card-removal-review-snapshot",
+        "host_id": "host-disposable-card-removal-review",
+        "session_id": "session-disposable-card-removal-review",
+        "timestamp_utc": "2026-01-23T00:02:30Z",
+        "processes": [],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "disposable-card-removal-review-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "disposable-card-removal-review-snapshot",
+        "host_id": "host-disposable-card-removal-review",
+        "session_id": "session-disposable-card-removal-review",
+        "timestamp_utc": "2026-01-23T00:02:30.000000Z",
+        "both": [],
+        "event_only": [
+          {
+            "process_id": 31,
+            "event_instance_ids": [
+              "process-disposable-card-removal-review-start"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          }
+        ],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 0,
+          "event_only": 1,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

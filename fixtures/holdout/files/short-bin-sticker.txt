@@ -1,0 +1,3 @@
+LAB SYNTHETIC FIXTURE
+Bin 3: LAB_TRAINING_SIZE
+Return to desk.

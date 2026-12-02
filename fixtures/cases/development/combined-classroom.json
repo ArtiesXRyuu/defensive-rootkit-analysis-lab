@@ -1,0 +1,267 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "combined-classroom",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-combined-classroom"
+  },
+  "scope": [
+    {
+      "host_id": "host-combined-classroom",
+      "session_id": "session-combined-classroom"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "combined-classroom-start",
+          "timestamp_utc": "2026-01-01T00:01:10.000000Z",
+          "host_id": "host-combined-classroom",
+          "session_id": "session-combined-classroom",
+          "event_type": "process_start",
+          "process_id": 9,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "combined-classroom-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "combined-classroom-file",
+          "timestamp_utc": "2026-01-01T00:02:00.000000Z",
+          "host_id": "host-combined-classroom",
+          "session_id": "session-combined-classroom",
+          "event_type": "file_modified",
+          "process_id": 9,
+          "parent_id": null,
+          "artifact_id": "artifact-a42d15071d34dfacf9d30a2a180465906745f27abd8f7f490af5c1bd72509eba",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "combined-classroom-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "combined-classroom-stop",
+          "timestamp_utc": "2026-01-01T00:06:40.000000Z",
+          "host_id": "host-combined-classroom",
+          "session_id": "session-combined-classroom",
+          "event_type": "process_stop",
+          "process_id": 9,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "combined-classroom-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "combined-classroom-after",
+      "artifact_references": [
+        {
+          "event_id": "combined-classroom-file",
+          "artifact_id": "artifact-a42d15071d34dfacf9d30a2a180465906745f27abd8f7f490af5c1bd72509eba",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "combined-classroom-before",
+        "scope_id": "scope-combined-classroom",
+        "source": "lab-synthetic",
+        "fixture_label": "combined-classroom-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-a42d15071d34dfacf9d30a2a180465906745f27abd8f7f490af5c1bd72509eba",
+            "relative_path": "combined-classroom.txt",
+            "size_bytes": 49,
+            "sha256": "ab49b58ce89d8e2278ecf11be286d87cf846b76231b537a46336fac462063e4f",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "combined-classroom-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "combined-classroom-after",
+        "scope_id": "scope-combined-classroom",
+        "source": "lab-synthetic",
+        "fixture_label": "combined-classroom-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-a42d15071d34dfacf9d30a2a180465906745f27abd8f7f490af5c1bd72509eba",
+            "relative_path": "combined-classroom.txt",
+            "size_bytes": 48,
+            "sha256": "e4ce2cf2c02b87550d78018e2884a7cb2492402b7abd2a1f4b8208f3079dfd63",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "combined-classroom-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "combined-classroom-before",
+        "current_manifest_id": "combined-classroom-after",
+        "scope_id": "scope-combined-classroom",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "combined-classroom.txt",
+            "artifact_id": "artifact-a42d15071d34dfacf9d30a2a180465906745f27abd8f7f490af5c1bd72509eba",
+            "previous": {
+              "size_bytes": 49,
+              "sha256": "ab49b58ce89d8e2278ecf11be286d87cf846b76231b537a46336fac462063e4f"
+            },
+            "current": {
+              "size_bytes": 48,
+              "sha256": "e4ce2cf2c02b87550d78018e2884a7cb2492402b7abd2a1f4b8208f3079dfd63"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-combined-classroom",
+        "session_id": "session-combined-classroom",
+        "baseline_utc": "2026-01-01T00:00:00Z",
+        "current_utc": "2026-01-01T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-combined-classroom-start",
+          "host_id": "host-combined-classroom",
+          "session_id": "session-combined-classroom",
+          "process_id": 9,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "combined-classroom-start",
+          "stop_event_id": "combined-classroom-stop",
+          "start_timestamp_utc": "2026-01-01T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-01T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "combined-classroom-start",
+            "combined-classroom-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "combined-classroom-snapshot",
+        "host_id": "host-combined-classroom",
+        "session_id": "session-combined-classroom",
+        "timestamp_utc": "2026-01-01T00:02:30Z",
+        "processes": [],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "combined-classroom-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "combined-classroom-snapshot",
+        "host_id": "host-combined-classroom",
+        "session_id": "session-combined-classroom",
+        "timestamp_utc": "2026-01-01T00:02:30.000000Z",
+        "both": [],
+        "event_only": [
+          {
+            "process_id": 9,
+            "event_instance_ids": [
+              "process-combined-classroom-start"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          }
+        ],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 0,
+          "event_only": 1,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

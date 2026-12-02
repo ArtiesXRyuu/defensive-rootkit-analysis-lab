@@ -1,0 +1,281 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "reference-to-unlisted-artifact",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-reference-to-unlisted-artifact"
+  },
+  "scope": [
+    {
+      "host_id": "host-reference-to-unlisted-artifact",
+      "session_id": "session-reference-to-unlisted-artifact"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "reference-to-unlisted-artifact-start",
+          "timestamp_utc": "2026-01-30T00:01:10.000000Z",
+          "host_id": "host-reference-to-unlisted-artifact",
+          "session_id": "session-reference-to-unlisted-artifact",
+          "event_type": "process_start",
+          "process_id": 38,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "reference-to-unlisted-artifact-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "reference-to-unlisted-artifact-file",
+          "timestamp_utc": "2026-01-30T00:02:00.000000Z",
+          "host_id": "host-reference-to-unlisted-artifact",
+          "session_id": "session-reference-to-unlisted-artifact",
+          "event_type": "file_modified",
+          "process_id": 38,
+          "parent_id": null,
+          "artifact_id": "artifact-c5fb70f8190885a555f0080bfa25917cfe5b4e14d8226e5e20c73be9da443f86",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "reference-to-unlisted-artifact-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "reference-to-unlisted-artifact-stop",
+          "timestamp_utc": "2026-01-30T00:06:40.000000Z",
+          "host_id": "host-reference-to-unlisted-artifact",
+          "session_id": "session-reference-to-unlisted-artifact",
+          "event_type": "process_stop",
+          "process_id": 38,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "reference-to-unlisted-artifact-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "reference-to-unlisted-artifact-after",
+      "artifact_references": [
+        {
+          "event_id": "reference-to-unlisted-artifact-file",
+          "artifact_id": "artifact-c5fb70f8190885a555f0080bfa25917cfe5b4e14d8226e5e20c73be9da443f86",
+          "status": "unresolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "reference-to-unlisted-artifact-before",
+        "scope_id": "scope-reference-to-unlisted-artifact",
+        "source": "lab-synthetic",
+        "fixture_label": "reference-to-unlisted-artifact-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-102201e790d55923f50f466e8a0b9da72017a13925fedcde12a48d23d67ee03c",
+            "relative_path": "reference-to-unlisted-artifact.txt",
+            "size_bytes": 61,
+            "sha256": "e7aae49131116fb7089464d98b47caaf7f47f2388ed299439853c194cd01c521",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "reference-to-unlisted-artifact-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "reference-to-unlisted-artifact-after",
+        "scope_id": "scope-reference-to-unlisted-artifact",
+        "source": "lab-synthetic",
+        "fixture_label": "reference-to-unlisted-artifact-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-102201e790d55923f50f466e8a0b9da72017a13925fedcde12a48d23d67ee03c",
+            "relative_path": "reference-to-unlisted-artifact.txt",
+            "size_bytes": 60,
+            "sha256": "c96aa47693c2c07603656a4d28553627e01251b151fa9e0728bb3f88ec1112f4",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "reference-to-unlisted-artifact-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "reference-to-unlisted-artifact-before",
+        "current_manifest_id": "reference-to-unlisted-artifact-after",
+        "scope_id": "scope-reference-to-unlisted-artifact",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "reference-to-unlisted-artifact.txt",
+            "artifact_id": "artifact-102201e790d55923f50f466e8a0b9da72017a13925fedcde12a48d23d67ee03c",
+            "previous": {
+              "size_bytes": 61,
+              "sha256": "e7aae49131116fb7089464d98b47caaf7f47f2388ed299439853c194cd01c521"
+            },
+            "current": {
+              "size_bytes": 60,
+              "sha256": "c96aa47693c2c07603656a4d28553627e01251b151fa9e0728bb3f88ec1112f4"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-reference-to-unlisted-artifact",
+        "session_id": "session-reference-to-unlisted-artifact",
+        "baseline_utc": "2026-01-30T00:00:00Z",
+        "current_utc": "2026-01-30T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-reference-to-unlisted-artifact-start",
+          "host_id": "host-reference-to-unlisted-artifact",
+          "session_id": "session-reference-to-unlisted-artifact",
+          "process_id": 38,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "reference-to-unlisted-artifact-start",
+          "stop_event_id": "reference-to-unlisted-artifact-stop",
+          "start_timestamp_utc": "2026-01-30T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-30T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "reference-to-unlisted-artifact-start",
+            "reference-to-unlisted-artifact-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "reference-to-unlisted-artifact-snapshot",
+        "host_id": "host-reference-to-unlisted-artifact",
+        "session_id": "session-reference-to-unlisted-artifact",
+        "timestamp_utc": "2026-01-30T00:02:30Z",
+        "processes": [
+          {
+            "process_id": 38,
+            "parent_id": null,
+            "process_instance_id": null,
+            "start_event_id": "reference-to-unlisted-artifact-start",
+            "start_timestamp_utc": null
+          }
+        ],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "reference-to-unlisted-artifact-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "reference-to-unlisted-artifact-snapshot",
+        "host_id": "host-reference-to-unlisted-artifact",
+        "session_id": "session-reference-to-unlisted-artifact",
+        "timestamp_utc": "2026-01-30T00:02:30.000000Z",
+        "both": [
+          {
+            "process_id": 38,
+            "event_instance_ids": [
+              "process-reference-to-unlisted-artifact-start"
+            ],
+            "snapshot_process": {
+              "process_id": 38,
+              "parent_id": null,
+              "process_instance_id": null,
+              "start_event_id": "reference-to-unlisted-artifact-start",
+              "start_timestamp_utc": null
+            },
+            "reason": "matching_instance_observations"
+          }
+        ],
+        "event_only": [],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 1,
+          "event_only": 0,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

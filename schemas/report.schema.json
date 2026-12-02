@@ -1,0 +1,464 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:report:0.2.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "synthetic",
+    "status",
+    "integrity_verification",
+    "canonical",
+    "execution"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "incomplete"
+      ]
+    },
+    "integrity_verification": {
+      "const": "input_digests_rechecked"
+    },
+    "canonical": {
+      "type": "object",
+      "required": [
+        "case",
+        "timeline",
+        "findings",
+        "attack",
+        "observations",
+        "inferences",
+        "limitations",
+        "recommendations",
+        "metrics",
+        "tool_versions",
+        "memory_education",
+        "methodology"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "case": {
+          "$ref": "urn:defensive-lab:schema:forensic-case-manifest:0.2.0"
+        },
+        "timeline": {
+          "$ref": "urn:defensive-lab:schema:timeline:0.1.0"
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "finding",
+              "case_id",
+              "timestamp_utc",
+              "provenance",
+              "source_evidence_id",
+              "resolved_evidence_ids"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "finding": {
+                "anyOf": [
+                  {
+                    "$ref": "urn:defensive-lab:schema:finding:0.3.0"
+                  },
+                  {
+                    "$ref": "urn:defensive-lab:schema:finding:0.2.0"
+                  }
+                ]
+              },
+              "case_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+              },
+              "timestamp_utc": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 27,
+                    "pattern": "Z$",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "const": "imported_analysis"
+              },
+              "source_evidence_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 105,
+                "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+              },
+              "resolved_evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 105,
+                  "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+                },
+                "maxItems": 4096,
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "maxItems": 1000,
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "attack": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:defensive-lab:schema:attack-mapping:0.1.0#/properties/mappings/items"
+          },
+          "maxItems": 1000,
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "observation_id",
+              "description",
+              "evidence_ids"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 76,
+                "pattern": "^observation-[A-Za-z0-9-]+$"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 105,
+                  "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+                },
+                "maxItems": 4096,
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "maxItems": 1000,
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "inferences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "observation_ids",
+              "evidence_ids",
+              "rationale",
+              "limitations"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "observation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 76,
+                  "pattern": "^observation-[A-Za-z0-9-]+$"
+                },
+                "maxItems": 32,
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 105,
+                  "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+                },
+                "maxItems": 4096,
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "limitations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 320
+                },
+                "maxItems": 16,
+                "minItems": 0,
+                "uniqueItems": false
+              }
+            }
+          },
+          "maxItems": 1000,
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 320
+          },
+          "maxItems": 16,
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "recommendations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 320
+          },
+          "maxItems": 16,
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "metrics": {
+          "type": "object",
+          "required": [
+            "total_evidence",
+            "verified_evidence",
+            "failed_integrity",
+            "findings",
+            "findings_by_severity",
+            "timeline_records",
+            "untimed_observations",
+            "missing_sources",
+            "analysis_sources",
+            "report_verification_status",
+            "ambiguous_observations",
+            "indeterminate_evaluations"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "total_evidence": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4096
+            },
+            "verified_evidence": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4096
+            },
+            "failed_integrity": {
+              "const": 0
+            },
+            "findings": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "findings_by_severity": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "info": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "low": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "medium": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "high": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "critical": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                }
+              }
+            },
+            "timeline_records": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4096
+            },
+            "untimed_observations": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4096
+            },
+            "missing_sources": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4096
+            },
+            "analysis_sources": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4096
+            },
+            "report_verification_status": {
+              "const": "see_package_manifest"
+            },
+            "ambiguous_observations": {
+              "minimum": 0,
+              "type": "integer",
+              "maximum": 4096
+            },
+            "indeterminate_evaluations": {
+              "minimum": 0,
+              "type": "integer",
+              "maximum": 4096
+            }
+          }
+        },
+        "tool_versions": {
+          "type": "object",
+          "maxProperties": 32,
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 48
+          }
+        },
+        "memory_education": {
+          "type": "object",
+          "required": [
+            "synthetic",
+            "advanced_volatility",
+            "actual_execution",
+            "prerequisites"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "synthetic": {
+              "const": "available"
+            },
+            "advanced_volatility": {
+              "const": "blocked"
+            },
+            "actual_execution": {
+              "const": "not_run"
+            },
+            "prerequisites": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 8,
+              "minItems": 1,
+              "uniqueItems": false
+            }
+          }
+        },
+        "methodology": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "url",
+              "role"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48
+              },
+              "url": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "format": "uri"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              }
+            }
+          },
+          "maxItems": 4,
+          "minItems": 2,
+          "uniqueItems": false
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "required": [
+        "generated_at",
+        "operation_history",
+        "timeline"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "generated_at": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 27,
+          "pattern": "Z$",
+          "format": "date-time"
+        },
+        "operation_history": {
+          "$ref": "urn:defensive-lab:schema:operation-history:0.1.0"
+        },
+        "timeline": {
+          "$ref": "urn:defensive-lab:schema:timeline:0.1.0"
+        }
+      }
+    }
+  }
+}

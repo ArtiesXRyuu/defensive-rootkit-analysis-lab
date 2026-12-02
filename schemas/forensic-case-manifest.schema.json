@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:forensic-case-manifest:0.2.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "title",
+    "description",
+    "analyst",
+    "scope",
+    "timestamp_utc",
+    "synthetic",
+    "provenance",
+    "operation_history",
+    "limitations",
+    "status",
+    "case_source_sha256",
+    "evidence",
+    "evidence_registry"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "analyst": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "host_id",
+          "session_id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "host_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+          },
+          "session_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+          }
+        }
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 27,
+      "pattern": "Z$",
+      "format": "date-time"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "kind",
+        "fixture_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "synthetic_fixture"
+        },
+        "fixture_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        }
+      }
+    },
+    "operation_history": {
+      "$ref": "urn:defensive-lab:schema:operation-history:0.1.0"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "maxItems": 8,
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "incomplete"
+      ]
+    },
+    "case_source_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:defensive-lab:schema:evidence-record:0.2.0"
+      },
+      "maxItems": 128,
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "evidence_registry": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "source_evidence_ids",
+          "type",
+          "integrity_status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 105,
+            "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+          },
+          "source_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 105,
+              "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+            },
+            "maxItems": 32,
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "type": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 24
+          },
+          "integrity_status": {
+            "enum": [
+              "verified",
+              "unavailable",
+              "unverified"
+            ]
+          }
+        }
+      },
+      "maxItems": 4096,
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:snapshot-comparison:0.2.0",
+  "title": "Part 05 snapshot-comparison",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "synthetic",
+    "snapshot_id",
+    "host_id",
+    "session_id",
+    "timestamp_utc",
+    "both",
+    "event_only",
+    "snapshot_only",
+    "uncertain",
+    "summary",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "host_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "session_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{6}Z$",
+      "format": "date-time"
+    },
+    "both": {
+      "type": "array",
+      "maxItems": 4000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "process_id",
+          "event_instance_ids",
+          "snapshot_process",
+          "reason"
+        ],
+        "properties": {
+          "process_id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4294967295
+          },
+          "event_instance_ids": {
+            "type": "array",
+            "maxItems": 2000,
+            "items": {
+              "type": "string",
+              "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            }
+          },
+          "snapshot_process": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "process_id",
+                  "parent_id",
+                  "process_instance_id",
+                  "start_event_id",
+                  "start_timestamp_utc"
+                ],
+                "properties": {
+                  "process_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 4294967295
+                  },
+                  "parent_id": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 4294967295
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "process_instance_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_event_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_timestamp_utc": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,6})?(?:Z|[+-](?:[01][0-9]|2[0-3]):[0-5][0-9])$",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "enum": [
+              "no_snapshot_row",
+              "event_lifecycle_or_time_is_ambiguous",
+              "snapshot_identity_conflicts",
+              "no_event_candidate_at_snapshot_time",
+              "snapshot_lacks_instance_evidence",
+              "parent_observations_conflict",
+              "matching_instance_observations"
+            ]
+          }
+        }
+      }
+    },
+    "event_only": {
+      "type": "array",
+      "maxItems": 4000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "process_id",
+          "event_instance_ids",
+          "snapshot_process",
+          "reason"
+        ],
+        "properties": {
+          "process_id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4294967295
+          },
+          "event_instance_ids": {
+            "type": "array",
+            "maxItems": 2000,
+            "items": {
+              "type": "string",
+              "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            }
+          },
+          "snapshot_process": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "process_id",
+                  "parent_id",
+                  "process_instance_id",
+                  "start_event_id",
+                  "start_timestamp_utc"
+                ],
+                "properties": {
+                  "process_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 4294967295
+                  },
+                  "parent_id": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 4294967295
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "process_instance_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_event_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_timestamp_utc": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,6})?(?:Z|[+-](?:[01][0-9]|2[0-3]):[0-5][0-9])$",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "enum": [
+              "no_snapshot_row",
+              "event_lifecycle_or_time_is_ambiguous",
+              "snapshot_identity_conflicts",
+              "no_event_candidate_at_snapshot_time",
+              "snapshot_lacks_instance_evidence",
+              "parent_observations_conflict",
+              "matching_instance_observations"
+            ]
+          }
+        }
+      }
+    },
+    "snapshot_only": {
+      "type": "array",
+      "maxItems": 4000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "process_id",
+          "event_instance_ids",
+          "snapshot_process",
+          "reason"
+        ],
+        "properties": {
+          "process_id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4294967295
+          },
+          "event_instance_ids": {
+            "type": "array",
+            "maxItems": 2000,
+            "items": {
+              "type": "string",
+              "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            }
+          },
+          "snapshot_process": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "process_id",
+                  "parent_id",
+                  "process_instance_id",
+                  "start_event_id",
+                  "start_timestamp_utc"
+                ],
+                "properties": {
+                  "process_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 4294967295
+                  },
+                  "parent_id": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 4294967295
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "process_instance_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_event_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_timestamp_utc": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,6})?(?:Z|[+-](?:[01][0-9]|2[0-3]):[0-5][0-9])$",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "enum": [
+              "no_snapshot_row",
+              "event_lifecycle_or_time_is_ambiguous",
+              "snapshot_identity_conflicts",
+              "no_event_candidate_at_snapshot_time",
+              "snapshot_lacks_instance_evidence",
+              "parent_observations_conflict",
+              "matching_instance_observations"
+            ]
+          }
+        }
+      }
+    },
+    "uncertain": {
+      "type": "array",
+      "maxItems": 4000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "process_id",
+          "event_instance_ids",
+          "snapshot_process",
+          "reason"
+        ],
+        "properties": {
+          "process_id": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4294967295
+          },
+          "event_instance_ids": {
+            "type": "array",
+            "maxItems": 2000,
+            "items": {
+              "type": "string",
+              "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+            }
+          },
+          "snapshot_process": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "process_id",
+                  "parent_id",
+                  "process_instance_id",
+                  "start_event_id",
+                  "start_timestamp_utc"
+                ],
+                "properties": {
+                  "process_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 4294967295
+                  },
+                  "parent_id": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 4294967295
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "process_instance_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_event_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "start_timestamp_utc": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,6})?(?:Z|[+-](?:[01][0-9]|2[0-3]):[0-5][0-9])$",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "enum": [
+              "no_snapshot_row",
+              "event_lifecycle_or_time_is_ambiguous",
+              "snapshot_identity_conflicts",
+              "no_event_candidate_at_snapshot_time",
+              "snapshot_lacks_instance_evidence",
+              "parent_observations_conflict",
+              "matching_instance_observations"
+            ]
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "both",
+        "event_only",
+        "snapshot_only",
+        "uncertain"
+      ],
+      "properties": {
+        "both": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4000
+        },
+        "event_only": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4000
+        },
+        "snapshot_only": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4000
+        },
+        "uncertain": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4000
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 128
+      }
+    }
+  }
+}
