@@ -70,6 +70,14 @@ jobs:
           py=build/part10/ci-venv/bin/python
           "$py" -m pip --disable-pip-version-check download --only-binary=:all: --require-hashes --dest build/part10/ci-wheels -r requirements/part10-runtime-linux-py312.lock -r requirements/part10-validation-linux-py312.lock
           "$py" -m pip --disable-pip-version-check install --no-index --find-links build/part10/ci-wheels --require-hashes -r requirements/part10-runtime-linux-py312.lock -r requirements/part10-validation-linux-py312.lock
+      - name: Set a canonical Windows fixture temp root
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $root = (New-Item -ItemType Directory -Path (Join-Path $env:RUNNER_TEMP 'defensive-lab-validation') -Force).FullName
+          foreach ($name in 'TEMP','TMP','TMPDIR') {
+            "$name=$root" >> $env:GITHUB_ENV
+          }
       - name: Windows local tests
         if: runner.os == 'Windows'
         shell: pwsh
