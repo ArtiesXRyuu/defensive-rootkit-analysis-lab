@@ -30,7 +30,8 @@ def main():
             files = step["with"]["path"].splitlines()
             assert set(files) == {f"build/part10/{name}" for name in (
                 "ci-summary.json", "ci-coverage.json", "schemas-core.json", "content-audit-ci.json",
-                "ci-sbom-validation.json", "ci-advisories.json")}
+                "ci-sbom-validation.json", "ci-advisories.json", "s02-report-links.json",
+                "ci-network-isolation.json")}
     assert actual == expected
     matrix = job["strategy"]["matrix"]["include"]
     assert {(m["runner"], m["compiler"], m["configuration"]) for m in matrix} == {

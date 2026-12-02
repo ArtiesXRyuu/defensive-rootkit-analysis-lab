@@ -197,9 +197,11 @@ def check_link(root, base, kind):
         print("JUNCTION PASS: fixture child and root")
         return 0
     link = root / "linked.bin"
+    directory_link = root / "linked-directory"
     try:
         if kind == "symlink":
             link.symlink_to(target)
+            directory_link.symlink_to(sibling, target_is_directory=True)
         else:
             os.link(target, link)
     except OSError as error:
@@ -207,6 +209,12 @@ def check_link(root, base, kind):
             print(f"{kind.upper()} NOT RUN: OS error {error.winerror if os.name == 'nt' else error.errno}")
             return 77
         raise
+    if kind == "symlink":
+        require(link.is_symlink() and directory_link.is_symlink(), "Expected actual symlink objects")
+        failed(metadata(root, "linked-directory/outside.bin"), 3, "UNSAFE_PATH", base)
+        failed(metadata(directory_link, "outside.bin"), 3, "UNSAFE_PATH", base)
+    else:
+        require(link.stat().st_nlink >= 2 and os.path.samefile(target, link), "Expected an actual hardlink")
     failed(metadata(root, link.name), 3, "UNSAFE_PATH", base)
     print(f"{kind.upper()} PASS")
     return 0

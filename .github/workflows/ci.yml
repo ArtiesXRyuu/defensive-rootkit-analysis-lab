@@ -74,7 +74,12 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          $root = (New-Item -ItemType Directory -Path (Join-Path $env:RUNNER_TEMP 'defensive-lab-validation') -Force).FullName
+          $profileTemp = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Temp'
+          $root = (New-Item -ItemType Directory -Path (Join-Path $profileTemp "defensive-lab-ci-$env:GITHUB_RUN_ID") -Force).FullName
+          $volume = [IO.DriveInfo]::new([IO.Path]::GetPathRoot($root))
+          if ($volume.DriveType -ne 'Fixed' -or $volume.DriveFormat -ne 'NTFS') {
+            throw 'A fixed NTFS volume is required for the native fixture reader'
+          }
           foreach ($name in 'TEMP','TMP','TMPDIR') {
             "$name=$root" >> $env:GITHUB_ENV
           }
@@ -94,6 +99,16 @@ jobs:
         if: runner.os == 'Linux' && matrix.compiler == 'g++' && matrix.configuration == 'Release'
         shell: bash
         run: bash scripts/demo.sh build/part10/ci-wheels
+      - name: Windows real report storage links
+        if: runner.os == 'Windows' && matrix.configuration == 'Release'
+        shell: pwsh
+        run: build/part10/ci-venv/Scripts/python.exe -B scripts/probe_report_links.py
+      - name: Linux real report storage links and isolated analysis probe
+        if: runner.os == 'Linux' && matrix.compiler == 'g++' && matrix.configuration == 'Release'
+        shell: bash
+        run: |
+          build/part10/ci-venv/bin/python -B scripts/probe_report_links.py
+          build/part10/ci-venv/bin/python -B scripts/probe_network_isolation.py
       - name: Windows SBOM and advisory audit
         if: runner.os == 'Windows' && matrix.configuration == 'Release'
         shell: pwsh
@@ -114,4 +129,6 @@ jobs:
             build/part10/content-audit-ci.json
             build/part10/ci-sbom-validation.json
             build/part10/ci-advisories.json
+            build/part10/s02-report-links.json
+            build/part10/ci-network-isolation.json
           if-no-files-found: ignore
