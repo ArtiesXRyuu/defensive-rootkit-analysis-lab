@@ -24,9 +24,16 @@ foreach($architecture in ('Win32','x64')){
 if($LASTEXITCODE){exit $LASTEXITCODE}
 & cmake --build build/part04 --config $env:LAB_CONFIGURATION
 if($LASTEXITCODE){exit $LASTEXITCODE}
-if($env:LAB_CONFIGURATION -ne 'Release'){
-    & cmake --build build/part04 --config Release
+foreach($configuration in ('Debug','Release')){
+    if($configuration -eq $env:LAB_CONFIGURATION){ continue }
+    & cmake --build build/part04 --config $configuration
     if($LASTEXITCODE){exit $LASTEXITCODE}
+}
+foreach($configuration in ('Debug','Release')){
+    $native="build/part04/native/$configuration/defensive-lab-native.exe"
+    if(!(Test-Path -LiteralPath $native -PathType Leaf)){
+        throw "Required $configuration native helper was not built: $native"
+    }
 }
 & ctest --test-dir build/part04 -C $env:LAB_CONFIGURATION --output-on-failure
 if($LASTEXITCODE){exit $LASTEXITCODE}
