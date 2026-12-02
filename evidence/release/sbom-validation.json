@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "Windows exact installed distributions, published lock hashes and retained BOM",
+  "components": 53,
+  "format": "CycloneDX 1.6",
+  "runtime": 22,
+  "validation_or_build": 31,
+  "source_sbom_sha256": "6eb47974afdc88e07ebbe23e70d62e1a850f9ec0f61f2ddc4614318b5ca612e4"
+}

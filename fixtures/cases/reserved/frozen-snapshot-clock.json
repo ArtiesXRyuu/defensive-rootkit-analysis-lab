@@ -1,0 +1,267 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "frozen-snapshot-clock",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-frozen-snapshot-clock"
+  },
+  "scope": [
+    {
+      "host_id": "host-frozen-snapshot-clock",
+      "session_id": "session-frozen-snapshot-clock"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "frozen-snapshot-clock-start",
+          "timestamp_utc": "2026-01-28T00:01:10.000000Z",
+          "host_id": "host-frozen-snapshot-clock",
+          "session_id": "session-frozen-snapshot-clock",
+          "event_type": "process_start",
+          "process_id": 36,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "frozen-snapshot-clock-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "frozen-snapshot-clock-file",
+          "timestamp_utc": "2026-01-28T00:02:00.000000Z",
+          "host_id": "host-frozen-snapshot-clock",
+          "session_id": "session-frozen-snapshot-clock",
+          "event_type": "file_modified",
+          "process_id": 36,
+          "parent_id": null,
+          "artifact_id": "artifact-0e40078bcbfdfebdecf4a95cb79775c8ff4a8be7f2cf494c714e77d42d758406",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "frozen-snapshot-clock-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "frozen-snapshot-clock-stop",
+          "timestamp_utc": "2026-01-28T00:06:40.000000Z",
+          "host_id": "host-frozen-snapshot-clock",
+          "session_id": "session-frozen-snapshot-clock",
+          "event_type": "process_stop",
+          "process_id": 36,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "frozen-snapshot-clock-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "frozen-snapshot-clock-after",
+      "artifact_references": [
+        {
+          "event_id": "frozen-snapshot-clock-file",
+          "artifact_id": "artifact-0e40078bcbfdfebdecf4a95cb79775c8ff4a8be7f2cf494c714e77d42d758406",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "frozen-snapshot-clock-before",
+        "scope_id": "scope-frozen-snapshot-clock",
+        "source": "lab-synthetic",
+        "fixture_label": "frozen-snapshot-clock-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-0e40078bcbfdfebdecf4a95cb79775c8ff4a8be7f2cf494c714e77d42d758406",
+            "relative_path": "frozen-snapshot-clock.txt",
+            "size_bytes": 52,
+            "sha256": "22e5d82d378980a5de7c565a824e1603f3d9f0450f186a4c8761db7cab55bdd8",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "frozen-snapshot-clock-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "frozen-snapshot-clock-after",
+        "scope_id": "scope-frozen-snapshot-clock",
+        "source": "lab-synthetic",
+        "fixture_label": "frozen-snapshot-clock-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-0e40078bcbfdfebdecf4a95cb79775c8ff4a8be7f2cf494c714e77d42d758406",
+            "relative_path": "frozen-snapshot-clock.txt",
+            "size_bytes": 51,
+            "sha256": "6c2083425e6223165ab26f4a9cdd3b2e4ac28cb8df901586f382f5053c4f309b",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "frozen-snapshot-clock-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "frozen-snapshot-clock-before",
+        "current_manifest_id": "frozen-snapshot-clock-after",
+        "scope_id": "scope-frozen-snapshot-clock",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "frozen-snapshot-clock.txt",
+            "artifact_id": "artifact-0e40078bcbfdfebdecf4a95cb79775c8ff4a8be7f2cf494c714e77d42d758406",
+            "previous": {
+              "size_bytes": 52,
+              "sha256": "22e5d82d378980a5de7c565a824e1603f3d9f0450f186a4c8761db7cab55bdd8"
+            },
+            "current": {
+              "size_bytes": 51,
+              "sha256": "6c2083425e6223165ab26f4a9cdd3b2e4ac28cb8df901586f382f5053c4f309b"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-frozen-snapshot-clock",
+        "session_id": "session-frozen-snapshot-clock",
+        "baseline_utc": "2026-01-28T00:00:00Z",
+        "current_utc": "2026-01-28T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-frozen-snapshot-clock-start",
+          "host_id": "host-frozen-snapshot-clock",
+          "session_id": "session-frozen-snapshot-clock",
+          "process_id": 36,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "frozen-snapshot-clock-start",
+          "stop_event_id": "frozen-snapshot-clock-stop",
+          "start_timestamp_utc": "2026-01-28T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-28T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "frozen-snapshot-clock-start",
+            "frozen-snapshot-clock-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "frozen-snapshot-clock-snapshot",
+        "host_id": "host-frozen-snapshot-clock",
+        "session_id": "session-frozen-snapshot-clock",
+        "timestamp_utc": "2026-01-28T00:02:00Z",
+        "processes": [],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "frozen-snapshot-clock-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "frozen-snapshot-clock-snapshot",
+        "host_id": "host-frozen-snapshot-clock",
+        "session_id": "session-frozen-snapshot-clock",
+        "timestamp_utc": "2026-01-28T00:02:00.000000Z",
+        "both": [],
+        "event_only": [
+          {
+            "process_id": 36,
+            "event_instance_ids": [
+              "process-frozen-snapshot-clock-start"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          }
+        ],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 0,
+          "event_only": 1,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:correlation-result:0.1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "synthetic",
+    "window_seconds",
+    "evaluations",
+    "evidence",
+    "findings",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "window_seconds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 900
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rule_id",
+          "rule_version",
+          "match_status",
+          "finding_ids",
+          "limitations"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "rule_id": {
+            "enum": [
+              "manifest-event",
+              "snapshot-event",
+              "artifact-event",
+              "combined-observation"
+            ]
+          },
+          "rule_version": {
+            "const": "1.0.0"
+          },
+          "match_status": {
+            "enum": [
+              "match",
+              "no_match",
+              "indeterminate"
+            ]
+          },
+          "finding_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 72,
+              "pattern": "^finding-[a-f0-9]{64}$"
+            },
+            "maxItems": 1000,
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "maxItems": 10,
+            "minItems": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "match_status": {
+                  "const": "match"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "finding_ids": {
+                  "minItems": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "finding_ids": {
+                  "maxItems": 0
+                }
+              }
+            }
+          }
+        ]
+      },
+      "maxItems": 4,
+      "minItems": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "type",
+          "source_evidence_ids"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 105,
+            "pattern": "^(?:artifact|artifact-version|artifact-alias|manifest|deviation|ioc|ioc-catalog|indicator|rule-source|event|process|snapshot|snapshot-observation|detection|finding):[A-Za-z0-9][A-Za-z0-9._-]{0,72}$"
+          },
+          "type": {
+            "enum": [
+              "artifact",
+              "artifact-version",
+              "artifact-alias",
+              "manifest",
+              "deviation",
+              "ioc",
+                "ioc-catalog",
+                "indicator",
+                "rule-source",
+              "event",
+              "process",
+              "snapshot",
+              "snapshot-observation",
+              "detection",
+              "finding"
+            ]
+          },
+          "source_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 105,
+              "pattern": "^(?:artifact|artifact-version|artifact-alias|manifest|deviation|ioc|ioc-catalog|indicator|rule-source|event|process|snapshot|snapshot-observation|detection|finding):[A-Za-z0-9][A-Za-z0-9._-]{0,72}$"
+            },
+            "maxItems": 4096,
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        }
+      },
+      "maxItems": 4096,
+      "minItems": 0
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:defensive-lab:schema:finding:0.3.0"
+      },
+      "maxItems": 1000,
+      "minItems": 0
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "maxItems": 10,
+      "minItems": 1
+    }
+  }
+}

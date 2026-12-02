@@ -1,0 +1,4 @@
+LAB SYNTHETIC FIXTURE
+Kit: LAB_TRAINING_BRIDGE
+Inventory: six dowels, one deck and a paper template.
+Use a ruler to check lengths.

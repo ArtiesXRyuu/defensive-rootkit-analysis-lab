@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "baseline_entries": 237,
+  "unchanged_entries": 218,
+  "reviewed_changes": [
+    "README.md",
+    "SECURITY.md",
+    "docs/architecture.md",
+    "docs/content-policy.md",
+    "docs/dependencies.md",
+    "docs/source-provenance.md",
+    "docs/test-plan.md",
+    "docs/test-report.md",
+    "docs/threat-model.md",
+    "docs/toolchain-compatibility.md",
+    "pyproject.toml",
+    "src/defensive_lab/__main__.py",
+    "src/defensive_lab/cli.py",
+    "src/defensive_lab/contracts.py",
+    "src/defensive_lab/correlation.py",
+    "src/defensive_lab/detection/service.py",
+    "src/defensive_lab/evidence.py",
+    "src/defensive_lab/fixture_io.py",
+    "src/defensive_lab/forensic_schema.py"
+  ],
+  "unexpected_changes": [],
+  "publication_candidates": 289,
+  "content_issues": [],
+  "scope": "Local text allowlist and selected secret patterns; no Git history or ignored build outputs."
+}

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:evidence-record:0.2.0",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "kind",
+    "source_id",
+    "relative_path",
+    "size_bytes",
+    "sha256",
+    "availability",
+    "source_evidence_ids",
+    "timestamp_utc",
+    "acquisition_context",
+    "provenance",
+    "limitations",
+    "schema_version",
+    "source",
+    "case_id",
+    "analyst",
+    "synthetic",
+    "integrity_status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 105,
+      "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+    },
+    "kind": {
+      "enum": [
+        "artifact",
+        "native-metadata",
+        "pe-metadata",
+        "manifest",
+        "manifest-diff",
+        "ioc",
+        "events",
+        "inventory",
+        "snapshot",
+        "detection",
+        "correlation-input",
+        "correlation",
+        "attack",
+        "re-analysis"
+      ]
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 73,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "relative_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "size_bytes": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16777216
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "availability": {
+      "enum": [
+        "available",
+        "unavailable",
+        "unverified"
+      ]
+    },
+    "source_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 105,
+        "pattern": "^[a-z][a-z-]{0,23}:[A-Za-z0-9][A-Za-z0-9._-]{0,79}$"
+      },
+      "maxItems": 32,
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "timestamp_utc": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 27,
+          "pattern": "Z$",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "acquisition_context": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240
+    },
+    "provenance": {
+      "enum": [
+        "authored_fixture",
+        "self_compiled",
+        "imported_analysis"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "maxItems": 8,
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 73
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "analyst": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "integrity_status": {
+      "enum": [
+        "verified",
+        "unavailable",
+        "unverified"
+      ]
+    }
+  }
+}

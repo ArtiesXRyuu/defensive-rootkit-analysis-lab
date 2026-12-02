@@ -1,0 +1,281 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "crossed-file-reference",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-crossed-file-reference"
+  },
+  "scope": [
+    {
+      "host_id": "host-crossed-file-reference",
+      "session_id": "session-crossed-file-reference"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "crossed-file-reference-start",
+          "timestamp_utc": "2026-01-27T00:01:10.000000Z",
+          "host_id": "host-crossed-file-reference",
+          "session_id": "session-crossed-file-reference",
+          "event_type": "process_start",
+          "process_id": 35,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "crossed-file-reference-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "crossed-file-reference-file",
+          "timestamp_utc": "2026-01-27T00:02:00.000000Z",
+          "host_id": "host-crossed-file-reference",
+          "session_id": "session-crossed-file-reference",
+          "event_type": "file_created",
+          "process_id": 35,
+          "parent_id": null,
+          "artifact_id": "artifact-15a2bb39d500de881c0848681ae7aedfe6be32f9b3b9d7fad2bc995df85fa664",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "crossed-file-reference-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "crossed-file-reference-stop",
+          "timestamp_utc": "2026-01-27T00:06:40.000000Z",
+          "host_id": "host-crossed-file-reference",
+          "session_id": "session-crossed-file-reference",
+          "event_type": "process_stop",
+          "process_id": 35,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "crossed-file-reference-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "crossed-file-reference-after",
+      "artifact_references": [
+        {
+          "event_id": "crossed-file-reference-file",
+          "artifact_id": "artifact-15a2bb39d500de881c0848681ae7aedfe6be32f9b3b9d7fad2bc995df85fa664",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "crossed-file-reference-before",
+        "scope_id": "scope-crossed-file-reference",
+        "source": "lab-synthetic",
+        "fixture_label": "crossed-file-reference-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-15a2bb39d500de881c0848681ae7aedfe6be32f9b3b9d7fad2bc995df85fa664",
+            "relative_path": "crossed-file-reference.txt",
+            "size_bytes": 53,
+            "sha256": "6d6eba60892eb202be30a24cbdfdaabad24e2beb6067aab6ad70a0e69472c205",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "crossed-file-reference-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "crossed-file-reference-after",
+        "scope_id": "scope-crossed-file-reference",
+        "source": "lab-synthetic",
+        "fixture_label": "crossed-file-reference-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-15a2bb39d500de881c0848681ae7aedfe6be32f9b3b9d7fad2bc995df85fa664",
+            "relative_path": "crossed-file-reference.txt",
+            "size_bytes": 52,
+            "sha256": "9f9061c10261c020476f009fa63a454496cf23ae3355f733e9d5c4a72191be4c",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "crossed-file-reference-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "crossed-file-reference-before",
+        "current_manifest_id": "crossed-file-reference-after",
+        "scope_id": "scope-crossed-file-reference",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "crossed-file-reference.txt",
+            "artifact_id": "artifact-15a2bb39d500de881c0848681ae7aedfe6be32f9b3b9d7fad2bc995df85fa664",
+            "previous": {
+              "size_bytes": 53,
+              "sha256": "6d6eba60892eb202be30a24cbdfdaabad24e2beb6067aab6ad70a0e69472c205"
+            },
+            "current": {
+              "size_bytes": 52,
+              "sha256": "9f9061c10261c020476f009fa63a454496cf23ae3355f733e9d5c4a72191be4c"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-crossed-file-reference",
+        "session_id": "session-crossed-file-reference",
+        "baseline_utc": "2026-01-27T00:00:00Z",
+        "current_utc": "2026-01-27T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-crossed-file-reference-start",
+          "host_id": "host-crossed-file-reference",
+          "session_id": "session-crossed-file-reference",
+          "process_id": 35,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "crossed-file-reference-start",
+          "stop_event_id": "crossed-file-reference-stop",
+          "start_timestamp_utc": "2026-01-27T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-27T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "crossed-file-reference-start",
+            "crossed-file-reference-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "crossed-file-reference-snapshot",
+        "host_id": "host-crossed-file-reference",
+        "session_id": "session-crossed-file-reference",
+        "timestamp_utc": "2026-01-27T00:02:30Z",
+        "processes": [
+          {
+            "process_id": 35,
+            "parent_id": null,
+            "process_instance_id": null,
+            "start_event_id": "crossed-file-reference-start",
+            "start_timestamp_utc": null
+          }
+        ],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "crossed-file-reference-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "crossed-file-reference-snapshot",
+        "host_id": "host-crossed-file-reference",
+        "session_id": "session-crossed-file-reference",
+        "timestamp_utc": "2026-01-27T00:02:30.000000Z",
+        "both": [
+          {
+            "process_id": 35,
+            "event_instance_ids": [
+              "process-crossed-file-reference-start"
+            ],
+            "snapshot_process": {
+              "process_id": 35,
+              "parent_id": null,
+              "process_instance_id": null,
+              "start_event_id": "crossed-file-reference-start",
+              "start_timestamp_utc": null
+            },
+            "reason": "matching_instance_observations"
+          }
+        ],
+        "event_only": [],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 1,
+          "event_only": 0,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

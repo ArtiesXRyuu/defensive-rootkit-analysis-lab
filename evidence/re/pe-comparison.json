@@ -1,0 +1,364 @@
+{
+  "Debug": {
+    "dumpbin_exit_code": 0,
+    "dumpbin_version": "14.52.37029.0",
+    "independent": {
+      "architecture": "x86_64",
+      "characteristics": 34,
+      "entry_point_rva": 4166,
+      "file_alignment": 512,
+      "image_base": "0x0000000140000000",
+      "machine": 34404,
+      "number_of_sections": 8,
+      "optional_header_size": 240,
+      "pe_format": "PE32+",
+      "section_alignment": 4096,
+      "sections": [
+        {
+          "characteristics": 1610612768,
+          "name": ".text",
+          "name_bytes_hex": "2e74657874000000",
+          "raw_offset": 1024,
+          "raw_size": 32768,
+          "virtual_address": 4096,
+          "virtual_size": 32303
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rdata",
+          "name_bytes_hex": "2e72646174610000",
+          "raw_offset": 33792,
+          "raw_size": 12288,
+          "virtual_address": 36864,
+          "virtual_size": 12043
+        },
+        {
+          "characteristics": 3221225536,
+          "name": ".data",
+          "name_bytes_hex": "2e64617461000000",
+          "raw_offset": 46080,
+          "raw_size": 512,
+          "virtual_address": 49152,
+          "virtual_size": 721
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".pdata",
+          "name_bytes_hex": "2e70646174610000",
+          "raw_offset": 46592,
+          "raw_size": 2048,
+          "virtual_address": 53248,
+          "virtual_size": 1716
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".idata",
+          "name_bytes_hex": "2e69646174610000",
+          "raw_offset": 48640,
+          "raw_size": 3584,
+          "virtual_address": 57344,
+          "virtual_size": 3578
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".00cfg",
+          "name_bytes_hex": "2e30306366670000",
+          "raw_offset": 52224,
+          "raw_size": 512,
+          "virtual_address": 61440,
+          "virtual_size": 373
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rsrc",
+          "name_bytes_hex": "2e72737263000000",
+          "raw_offset": 52736,
+          "raw_size": 1536,
+          "virtual_address": 65536,
+          "virtual_size": 1084
+        },
+        {
+          "characteristics": 1107296320,
+          "name": ".reloc",
+          "name_bytes_hex": "2e72656c6f630000",
+          "raw_offset": 54272,
+          "raw_size": 512,
+          "virtual_address": 69632,
+          "virtual_size": 407
+        }
+      ],
+      "size_of_headers": 1024,
+      "size_of_image": 73728,
+      "subsystem": 3,
+      "timestamp_raw": 1796151066
+    },
+    "native": {
+      "analysis_status": "completed",
+      "architecture": "x86_64",
+      "characteristics": 34,
+      "entry_point_rva": 4166,
+      "errors": [],
+      "file_alignment": 512,
+      "file_type": "regular",
+      "image_base": "0x0000000140000000",
+      "limitations": [
+        "Header metadata only.",
+        "COFF timestamp is unverified.",
+        "Loadability and safety were not evaluated."
+      ],
+      "machine": 34404,
+      "number_of_sections": 8,
+      "optional_header_size": 240,
+      "pe_format": "PE32+",
+      "relative_path": "worksheet-debug.exe",
+      "schema_version": "0.1.0",
+      "section_alignment": 4096,
+      "sections": [
+        {
+          "characteristics": 1610612768,
+          "name": ".text",
+          "name_bytes_hex": "2e74657874000000",
+          "raw_offset": 1024,
+          "raw_size": 32768,
+          "virtual_address": 4096,
+          "virtual_size": 32303
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rdata",
+          "name_bytes_hex": "2e72646174610000",
+          "raw_offset": 33792,
+          "raw_size": 12288,
+          "virtual_address": 36864,
+          "virtual_size": 12043
+        },
+        {
+          "characteristics": 3221225536,
+          "name": ".data",
+          "name_bytes_hex": "2e64617461000000",
+          "raw_offset": 46080,
+          "raw_size": 512,
+          "virtual_address": 49152,
+          "virtual_size": 721
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".pdata",
+          "name_bytes_hex": "2e70646174610000",
+          "raw_offset": 46592,
+          "raw_size": 2048,
+          "virtual_address": 53248,
+          "virtual_size": 1716
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".idata",
+          "name_bytes_hex": "2e69646174610000",
+          "raw_offset": 48640,
+          "raw_size": 3584,
+          "virtual_address": 57344,
+          "virtual_size": 3578
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".00cfg",
+          "name_bytes_hex": "2e30306366670000",
+          "raw_offset": 52224,
+          "raw_size": 512,
+          "virtual_address": 61440,
+          "virtual_size": 373
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rsrc",
+          "name_bytes_hex": "2e72737263000000",
+          "raw_offset": 52736,
+          "raw_size": 1536,
+          "virtual_address": 65536,
+          "virtual_size": 1084
+        },
+        {
+          "characteristics": 1107296320,
+          "name": ".reloc",
+          "name_bytes_hex": "2e72656c6f630000",
+          "raw_offset": 54272,
+          "raw_size": 512,
+          "virtual_address": 69632,
+          "virtual_size": 407
+        }
+      ],
+      "size_bytes": 54784,
+      "size_of_headers": 1024,
+      "size_of_image": 73728,
+      "subsystem": 3,
+      "timestamp_raw": 1796151066,
+      "tool_version": "0.1.0"
+    },
+    "native_exit_code": 0,
+    "original_and_pe_staging_unchanged": true,
+    "secure_reader_sha256": "846417e8bf1a824d437fcd37b020aaaf9cbd238bff5df12890dbd5fc79e34cf6"
+  },
+  "Release": {
+    "dumpbin_exit_code": 0,
+    "dumpbin_version": "14.52.37029.0",
+    "independent": {
+      "architecture": "x86_64",
+      "characteristics": 34,
+      "entry_point_rva": 5792,
+      "file_alignment": 512,
+      "image_base": "0x0000000140000000",
+      "machine": 34404,
+      "number_of_sections": 6,
+      "optional_header_size": 240,
+      "pe_format": "PE32+",
+      "section_alignment": 4096,
+      "sections": [
+        {
+          "characteristics": 1610612768,
+          "name": ".text",
+          "name_bytes_hex": "2e74657874000000",
+          "raw_offset": 1024,
+          "raw_size": 4608,
+          "virtual_address": 4096,
+          "virtual_size": 4232
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rdata",
+          "name_bytes_hex": "2e72646174610000",
+          "raw_offset": 5632,
+          "raw_size": 4096,
+          "virtual_address": 12288,
+          "virtual_size": 3628
+        },
+        {
+          "characteristics": 3221225536,
+          "name": ".data",
+          "name_bytes_hex": "2e64617461000000",
+          "raw_offset": 9728,
+          "raw_size": 512,
+          "virtual_address": 16384,
+          "virtual_size": 280
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".pdata",
+          "name_bytes_hex": "2e70646174610000",
+          "raw_offset": 10240,
+          "raw_size": 512,
+          "virtual_address": 20480,
+          "virtual_size": 384
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rsrc",
+          "name_bytes_hex": "2e72737263000000",
+          "raw_offset": 10752,
+          "raw_size": 512,
+          "virtual_address": 24576,
+          "virtual_size": 480
+        },
+        {
+          "characteristics": 1107296320,
+          "name": ".reloc",
+          "name_bytes_hex": "2e72656c6f630000",
+          "raw_offset": 11264,
+          "raw_size": 512,
+          "virtual_address": 28672,
+          "virtual_size": 44
+        }
+      ],
+      "size_of_headers": 1024,
+      "size_of_image": 32768,
+      "subsystem": 3,
+      "timestamp_raw": 1796151071
+    },
+    "native": {
+      "analysis_status": "completed",
+      "architecture": "x86_64",
+      "characteristics": 34,
+      "entry_point_rva": 5792,
+      "errors": [],
+      "file_alignment": 512,
+      "file_type": "regular",
+      "image_base": "0x0000000140000000",
+      "limitations": [
+        "Header metadata only.",
+        "COFF timestamp is unverified.",
+        "Loadability and safety were not evaluated."
+      ],
+      "machine": 34404,
+      "number_of_sections": 6,
+      "optional_header_size": 240,
+      "pe_format": "PE32+",
+      "relative_path": "worksheet-release.exe",
+      "schema_version": "0.1.0",
+      "section_alignment": 4096,
+      "sections": [
+        {
+          "characteristics": 1610612768,
+          "name": ".text",
+          "name_bytes_hex": "2e74657874000000",
+          "raw_offset": 1024,
+          "raw_size": 4608,
+          "virtual_address": 4096,
+          "virtual_size": 4232
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rdata",
+          "name_bytes_hex": "2e72646174610000",
+          "raw_offset": 5632,
+          "raw_size": 4096,
+          "virtual_address": 12288,
+          "virtual_size": 3628
+        },
+        {
+          "characteristics": 3221225536,
+          "name": ".data",
+          "name_bytes_hex": "2e64617461000000",
+          "raw_offset": 9728,
+          "raw_size": 512,
+          "virtual_address": 16384,
+          "virtual_size": 280
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".pdata",
+          "name_bytes_hex": "2e70646174610000",
+          "raw_offset": 10240,
+          "raw_size": 512,
+          "virtual_address": 20480,
+          "virtual_size": 384
+        },
+        {
+          "characteristics": 1073741888,
+          "name": ".rsrc",
+          "name_bytes_hex": "2e72737263000000",
+          "raw_offset": 10752,
+          "raw_size": 512,
+          "virtual_address": 24576,
+          "virtual_size": 480
+        },
+        {
+          "characteristics": 1107296320,
+          "name": ".reloc",
+          "name_bytes_hex": "2e72656c6f630000",
+          "raw_offset": 11264,
+          "raw_size": 512,
+          "virtual_address": 28672,
+          "virtual_size": 44
+        }
+      ],
+      "size_bytes": 11776,
+      "size_of_headers": 1024,
+      "size_of_image": 32768,
+      "subsystem": 3,
+      "timestamp_raw": 1796151071,
+      "tool_version": "0.1.0"
+    },
+    "native_exit_code": 0,
+    "original_and_pe_staging_unchanged": true,
+    "secure_reader_sha256": "b40f88253dacbc4dac1011b35e0a4a49b574df7c104e2b92dd96e316545e0ebb"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+    "rule_version": "1.0.0",
+    "description": "Observes a designated process start.",
+    "severity": "info",
+    "confidence": 80,
+    "provenance": "defensive-lab-educational",
+    "synthetic": true,
+    "positive_cases": [
+      "process-positive-1",
+      "process-positive-2"
+    ],
+    "negative_cases": [
+      "process-negative-1",
+      "process-negative-2"
+    ],
+    "limitations": [
+      "Classroom annotations apply only to designated synthetic evidence."
+    ]
+  },
+  {
+    "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+    "rule_version": "1.0.0",
+    "description": "Observes a designated artifact change.",
+    "severity": "info",
+    "confidence": 80,
+    "provenance": "defensive-lab-educational",
+    "synthetic": true,
+    "positive_cases": [
+      "artifact-positive-1",
+      "artifact-positive-2"
+    ],
+    "negative_cases": [
+      "artifact-negative-1",
+      "artifact-negative-2"
+    ],
+    "limitations": [
+      "Classroom annotations apply only to designated synthetic evidence."
+    ]
+  },
+  {
+    "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+    "rule_version": "1.0.0",
+    "description": "Observes selected session and host data with a parent condition.",
+    "severity": "info",
+    "confidence": 80,
+    "provenance": "defensive-lab-educational",
+    "synthetic": true,
+    "positive_cases": [
+      "branch-positive-1",
+      "branch-positive-2"
+    ],
+    "negative_cases": [
+      "branch-negative-1",
+      "branch-negative-2"
+    ],
+    "limitations": [
+      "Classroom annotations apply only to designated synthetic evidence."
+    ]
+  }
+]

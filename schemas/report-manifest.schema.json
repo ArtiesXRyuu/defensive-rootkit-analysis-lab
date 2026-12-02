@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:report-manifest:0.1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "synthetic",
+    "status",
+    "files",
+    "operation"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "status": {
+      "const": "complete"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relative_filename",
+          "size_bytes",
+          "sha256",
+          "artifact_type",
+          "schema_version",
+          "case_id",
+          "generation_status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "relative_filename": {
+            "enum": [
+              "case-manifest.json",
+              "timeline.json",
+              "report.json",
+              "report.html"
+            ]
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4194304
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "artifact_type": {
+            "enum": [
+              "case-manifest",
+              "timeline",
+              "report",
+              "html_report"
+            ]
+          },
+          "schema_version": {
+            "anyOf": [
+              {
+                "enum": [
+                  "0.1.0",
+                  "0.2.0"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "case_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+          },
+          "generation_status": {
+            "const": "complete"
+          }
+        }
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "uniqueItems": false
+    },
+    "operation": {
+      "$ref": "urn:defensive-lab:schema:operation-history:0.1.0#/$defs/operation"
+    }
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "differences": [],
+  "measurements_seconds": {
+    "correlate": [
+      0.4746265999856405,
+      0.4976005000062287,
+      0.4965930999896955,
+      0.4831578000157606,
+      0.5306951999955345,
+      0.505120399990119,
+      0.6241342999855988,
+      0.5242633000016212,
+      0.5708790999779012
+    ],
+    "events-normalize": [
+      0.3232084000192117
+    ],
+    "sigma-evaluate": [
+      0.7599284999887459
+    ],
+    "yara-scan": [
+      0.5498046000138856,
+      0.5401150000107009,
+      0.554598899994744,
+      0.5210413000022527,
+      0.6676467999932356,
+      0.5658203999919351,
+      0.8219764000095893,
+      1.0137683999782894,
+      0.999161899992032,
+      0.8857539000164252,
+      0.8879578000050969,
+      0.9513680000090972
+    ]
+  },
+  "metrics": {
+    "correlation-case": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 6,
+      "cases": 9,
+      "error": 0,
+      "expected_ambiguous": 3,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 3,
+      "tp": 3,
+      "unexpected_ambiguous": 0
+    },
+    "correlation-rule:artifact-event": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 8,
+      "cases": 9,
+      "error": 0,
+      "expected_ambiguous": 1,
+      "f1": null,
+      "fn": 0,
+      "fp": 0,
+      "precision": null,
+      "recall": null,
+      "timeout": 0,
+      "tn": 8,
+      "tp": 0,
+      "unexpected_ambiguous": 0
+    },
+    "correlation-rule:combined-observation": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 7,
+      "cases": 9,
+      "error": 0,
+      "expected_ambiguous": 2,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 6,
+      "tp": 1,
+      "unexpected_ambiguous": 0
+    },
+    "correlation-rule:manifest-event": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 8,
+      "cases": 9,
+      "error": 0,
+      "expected_ambiguous": 1,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 4,
+      "tp": 4,
+      "unexpected_ambiguous": 0
+    },
+    "correlation-rule:snapshot-event": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 9,
+      "cases": 9,
+      "error": 0,
+      "expected_ambiguous": 0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 5,
+      "tp": 4,
+      "unexpected_ambiguous": 0
+    },
+    "event": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 12,
+      "cases": 18,
+      "error": 0,
+      "expected_ambiguous": 6,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 6,
+      "tp": 6,
+      "unexpected_ambiguous": 0
+    },
+    "event-rule:018ed985-6f6a-4adc-9fbf-1c3cd48da001": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 4,
+      "cases": 6,
+      "error": 0,
+      "expected_ambiguous": 2,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 2,
+      "tp": 2,
+      "unexpected_ambiguous": 0
+    },
+    "event-rule:018ed985-6f6a-4adc-9fbf-1c3cd48da002": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 4,
+      "cases": 6,
+      "error": 0,
+      "expected_ambiguous": 2,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 2,
+      "tp": 2,
+      "unexpected_ambiguous": 0
+    },
+    "event-rule:018ed985-6f6a-4adc-9fbf-1c3cd48da003": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 4,
+      "cases": 6,
+      "error": 0,
+      "expected_ambiguous": 2,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 2,
+      "tp": 2,
+      "unexpected_ambiguous": 0
+    },
+    "file": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 12,
+      "cases": 12,
+      "error": 0,
+      "expected_ambiguous": 0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 6,
+      "tp": 6,
+      "unexpected_ambiguous": 0
+    },
+    "file-rule:lab_marker_pair": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 4,
+      "cases": 4,
+      "error": 0,
+      "expected_ambiguous": 0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 2,
+      "tp": 2,
+      "unexpected_ambiguous": 0
+    },
+    "file-rule:lab_marker_single": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 4,
+      "cases": 4,
+      "error": 0,
+      "expected_ambiguous": 0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 2,
+      "tp": 2,
+      "unexpected_ambiguous": 0
+    },
+    "file-rule:lab_marker_small": {
+      "ambiguous_mismatch": 0,
+      "binary_eligible": 4,
+      "cases": 4,
+      "error": 0,
+      "expected_ambiguous": 0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "timeout": 0,
+      "tn": 2,
+      "tp": 2,
+      "unexpected_ambiguous": 0
+    }
+  },
+  "protocol_sha256": "901edec28f1f89c9b7cd362432e22ed034d768c21ac1e4155ed7bcdb65a36a1a",
+  "results": [
+    {
+      "case": "inventory-rack-card",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "lab_marker_single",
+      "unit": "file"
+    },
+    {
+      "case": "origami-agenda",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "lab_marker_single",
+      "unit": "file"
+    },
+    {
+      "case": "painting-receipt",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "lab_marker_single",
+      "unit": "file"
+    },
+    {
+      "case": "workbook-page",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "lab_marker_single",
+      "unit": "file"
+    },
+    {
+      "case": "river-gauge-exercise",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "lab_marker_pair",
+      "unit": "file"
+    },
+    {
+      "case": "bridge-poem-index",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "lab_marker_pair",
+      "unit": "file"
+    },
+    {
+      "case": "wooden-model-parts",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "lab_marker_pair",
+      "unit": "file"
+    },
+    {
+      "case": "river-roundtable",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "lab_marker_pair",
+      "unit": "file"
+    },
+    {
+      "case": "short-bin-sticker",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "lab_marker_small",
+      "unit": "file"
+    },
+    {
+      "case": "stamp-transcript",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "lab_marker_small",
+      "unit": "file"
+    },
+    {
+      "case": "large-paper-ledger",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "lab_marker_small",
+      "unit": "file"
+    },
+    {
+      "case": "compact-drawing-label",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "lab_marker_small",
+      "unit": "file"
+    },
+    {
+      "case": "a-peer-review",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+      "unit": "event"
+    },
+    {
+      "case": "b-reading-group",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+      "unit": "event"
+    },
+    {
+      "case": "same-lab-older-parent",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+      "unit": "event"
+    },
+    {
+      "case": "different-host",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+      "unit": "event"
+    },
+    {
+      "case": "a-partial-roster",
+      "expected": "indeterminate",
+      "match": true,
+      "observed": "indeterminate",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+      "unit": "event"
+    },
+    {
+      "case": "b-missing-parent",
+      "expected": "indeterminate",
+      "match": true,
+      "observed": "indeterminate",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da001",
+      "unit": "event"
+    },
+    {
+      "case": "session-branch",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+      "unit": "event"
+    },
+    {
+      "case": "host-branch",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+      "unit": "event"
+    },
+    {
+      "case": "excluded-parent",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+      "unit": "event"
+    },
+    {
+      "case": "no-selection",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+      "unit": "event"
+    },
+    {
+      "case": "session-unresolved",
+      "expected": "indeterminate",
+      "match": true,
+      "observed": "indeterminate",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+      "unit": "event"
+    },
+    {
+      "case": "host-unresolved",
+      "expected": "indeterminate",
+      "match": true,
+      "observed": "indeterminate",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da003",
+      "unit": "event"
+    },
+    {
+      "case": "reviewed-header",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+      "unit": "event"
+    },
+    {
+      "case": "second-room-note",
+      "expected": "match",
+      "match": true,
+      "observed": "match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+      "unit": "event"
+    },
+    {
+      "case": "unrelated-text",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+      "unit": "event"
+    },
+    {
+      "case": "creation-only",
+      "expected": "no_match",
+      "match": true,
+      "observed": "no_match",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+      "unit": "event"
+    },
+    {
+      "case": "missing-report-link",
+      "expected": "indeterminate",
+      "match": true,
+      "observed": "indeterminate",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+      "unit": "event"
+    },
+    {
+      "case": "missing-audit-link",
+      "expected": "indeterminate",
+      "match": true,
+      "observed": "indeterminate",
+      "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da002",
+      "unit": "event"
+    },
+    {
+      "case": "archive-added-card",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "match",
+        "snapshot-event": "no_match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "match",
+        "snapshot-event": "no_match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "disposable-card-removal-review",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "match",
+        "manifest-event": "match",
+        "snapshot-event": "match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "match",
+        "manifest-event": "match",
+        "snapshot-event": "match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "three-helper-coverage-review",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "quiet-scope-archive",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "independently-confirmed-start",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "crossed-file-reference",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "no_match",
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "frozen-snapshot-clock",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate",
+        "manifest-event": "match",
+        "snapshot-event": "match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate",
+        "manifest-event": "match",
+        "snapshot-event": "match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "unknown-pid-in-file-event",
+      "expected": {
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate",
+        "manifest-event": "match",
+        "snapshot-event": "match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate",
+        "manifest-event": "match",
+        "snapshot-event": "match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    },
+    {
+      "case": "reference-to-unlisted-artifact",
+      "expected": {
+        "artifact-event": "indeterminate",
+        "combined-observation": "no_match",
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match"
+      },
+      "match": true,
+      "observed": {
+        "artifact-event": "indeterminate",
+        "combined-observation": "no_match",
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match"
+      },
+      "rule_id": null,
+      "unit": "correlation"
+    }
+  ],
+  "version": "1.0.0"
+}

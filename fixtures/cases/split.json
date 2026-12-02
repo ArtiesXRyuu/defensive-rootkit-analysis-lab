@@ -1,0 +1,1424 @@
+{
+  "dataset_version": "1.0.0",
+  "seed": null,
+  "unit": "case",
+  "grouping_policy": "Fixed assignment by scenario family, source and content identity.",
+  "development": [
+    "combined-classroom",
+    "changed-notebook",
+    "omitted-drawing-helper",
+    "steady-card",
+    "witnessed-same-content",
+    "file-before-window",
+    "neighbor-host",
+    "neighbor-session",
+    "reused-numeric-pid",
+    "unseen-parent",
+    "unlinked-file-event",
+    "unavailable-checkpoint",
+    "unavailable-snapshot",
+    "ambiguous-instance",
+    "late-batch-replay",
+    "unavailable-observation-time",
+    "inclusive-window-edge",
+    "simultaneous-observation",
+    "empty-event-stream",
+    "absent-event-stream",
+    "named-independent-observation"
+  ],
+  "reserved": [
+    "archive-added-card",
+    "disposable-card-removal-review",
+    "three-helper-coverage-review",
+    "quiet-scope-archive",
+    "independently-confirmed-start",
+    "crossed-file-reference",
+    "frozen-snapshot-clock",
+    "unknown-pid-in-file-event",
+    "reference-to-unlisted-artifact"
+  ],
+  "cases": [
+    {
+      "case_id": "combined-classroom",
+      "scenario_family": "combined-classroom",
+      "dataset_role": "development",
+      "case_path": "development/combined-classroom.json",
+      "description": "The manifest changes while a verified process event and an independent snapshot disagree.",
+      "source_fixture_ids": [
+        "case-combined-classroom",
+        "combined-classroom-event-log",
+        "combined-classroom-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "match"
+      },
+      "expected_finding_rules": [
+        "manifest-event",
+        "snapshot-event",
+        "combined-observation"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": true,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "changed-notebook",
+      "scenario_family": "changed-notebook",
+      "dataset_role": "development",
+      "case_path": "development/changed-notebook.json",
+      "description": "The classroom scenario tests manifest.",
+      "source_fixture_ids": [
+        "case-changed-notebook",
+        "changed-notebook-event-log",
+        "changed-notebook-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [
+        "manifest-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "omitted-drawing-helper",
+      "scenario_family": "omitted-drawing-helper",
+      "dataset_role": "development",
+      "case_path": "development/omitted-drawing-helper.json",
+      "description": "The classroom scenario tests snapshot.",
+      "source_fixture_ids": [
+        "case-omitted-drawing-helper",
+        "omitted-drawing-helper-event-log",
+        "omitted-drawing-helper-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [
+        "snapshot-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "steady-card",
+      "scenario_family": "steady-card",
+      "dataset_role": "development",
+      "case_path": "development/steady-card.json",
+      "description": "The classroom scenario tests normal.",
+      "source_fixture_ids": [
+        "case-steady-card",
+        "steady-card-event-log",
+        "steady-card-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "witnessed-same-content",
+      "scenario_family": "witnessed-same-content",
+      "dataset_role": "development",
+      "case_path": "development/witnessed-same-content.json",
+      "description": "The classroom scenario tests unchanged event.",
+      "source_fixture_ids": [
+        "case-witnessed-same-content",
+        "witnessed-same-content-event-log",
+        "witnessed-same-content-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "file-before-window",
+      "scenario_family": "file-before-window",
+      "dataset_role": "development",
+      "case_path": "development/file-before-window.json",
+      "description": "The classroom scenario tests outside.",
+      "source_fixture_ids": [
+        "case-file-before-window",
+        "file-before-window-event-log",
+        "file-before-window-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "neighbor-host",
+      "scenario_family": "neighbor-host",
+      "dataset_role": "development",
+      "case_path": "development/neighbor-host.json",
+      "description": "The classroom scenario tests foreign host.",
+      "source_fixture_ids": [
+        "case-neighbor-host",
+        "neighbor-host-event-log",
+        "neighbor-host-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "neighbor-session",
+      "scenario_family": "neighbor-session",
+      "dataset_role": "development",
+      "case_path": "development/neighbor-session.json",
+      "description": "The classroom scenario tests foreign session.",
+      "source_fixture_ids": [
+        "case-neighbor-session",
+        "neighbor-session-event-log",
+        "neighbor-session-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "reused-numeric-pid",
+      "scenario_family": "reused-numeric-pid",
+      "dataset_role": "development",
+      "case_path": "development/reused-numeric-pid.json",
+      "description": "A second process reuses the PID after the file event from the first instance.",
+      "source_fixture_ids": [
+        "case-reused-numeric-pid",
+        "reused-numeric-pid-event-log",
+        "reused-numeric-pid-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [
+        "manifest-event",
+        "snapshot-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "unseen-parent",
+      "scenario_family": "unseen-parent",
+      "dataset_role": "development",
+      "case_path": "development/unseen-parent.json",
+      "description": "The classroom scenario tests missing parent.",
+      "source_fixture_ids": [
+        "case-unseen-parent",
+        "unseen-parent-event-log",
+        "unseen-parent-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "indeterminate",
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate"
+      },
+      "expected_finding_rules": [
+        "manifest-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "unlinked-file-event",
+      "scenario_family": "unlinked-file-event",
+      "dataset_role": "development",
+      "case_path": "development/unlinked-file-event.json",
+      "description": "The classroom scenario tests missing artifact.",
+      "source_fixture_ids": [
+        "case-unlinked-file-event",
+        "unlinked-file-event-event-log",
+        "unlinked-file-event-inspection"
+      ],
+      "expected": {
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match",
+        "artifact-event": "indeterminate",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "unavailable-checkpoint",
+      "scenario_family": "unavailable-checkpoint",
+      "dataset_role": "development",
+      "case_path": "development/unavailable-checkpoint.json",
+      "description": "The classroom scenario tests missing manifest.",
+      "source_fixture_ids": [
+        "case-unavailable-checkpoint",
+        "unavailable-checkpoint-event-log",
+        "unavailable-checkpoint-inspection"
+      ],
+      "expected": {
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match",
+        "artifact-event": "indeterminate",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "unavailable-snapshot",
+      "scenario_family": "unavailable-snapshot",
+      "dataset_role": "development",
+      "case_path": "development/unavailable-snapshot.json",
+      "description": "The classroom scenario tests missing snapshot.",
+      "source_fixture_ids": [
+        "case-unavailable-snapshot",
+        "unavailable-snapshot-event-log"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "indeterminate",
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate"
+      },
+      "expected_finding_rules": [
+        "manifest-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "ambiguous-instance",
+      "scenario_family": "ambiguous-instance",
+      "dataset_role": "development",
+      "case_path": "development/ambiguous-instance.json",
+      "description": "The classroom scenario tests ambiguous.",
+      "source_fixture_ids": [
+        "case-ambiguous-instance",
+        "ambiguous-instance-event-log",
+        "ambiguous-instance-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "indeterminate",
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate"
+      },
+      "expected_finding_rules": [
+        "manifest-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "late-batch-replay",
+      "scenario_family": "late-batch-replay",
+      "dataset_role": "development",
+      "case_path": "development/late-batch-replay.json",
+      "description": "Event transport order is reversed while UTC observations remain fixed.",
+      "source_fixture_ids": [
+        "case-late-batch-replay",
+        "late-batch-replay-event-log",
+        "late-batch-replay-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "match"
+      },
+      "expected_finding_rules": [
+        "manifest-event",
+        "snapshot-event",
+        "combined-observation"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": true,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "unavailable-observation-time",
+      "scenario_family": "unavailable-observation-time",
+      "dataset_role": "development",
+      "case_path": "development/unavailable-observation-time.json",
+      "description": "The classroom scenario tests missing clock.",
+      "source_fixture_ids": [
+        "case-unavailable-observation-time",
+        "unavailable-observation-time-event-log",
+        "unavailable-observation-time-inspection"
+      ],
+      "expected": {
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "inclusive-window-edge",
+      "scenario_family": "inclusive-window-edge",
+      "dataset_role": "development",
+      "case_path": "development/inclusive-window-edge.json",
+      "description": "The classroom scenario tests boundary.",
+      "source_fixture_ids": [
+        "case-inclusive-window-edge",
+        "inclusive-window-edge-event-log",
+        "inclusive-window-edge-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [
+        "manifest-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "simultaneous-observation",
+      "scenario_family": "simultaneous-observation",
+      "dataset_role": "development",
+      "case_path": "development/simultaneous-observation.json",
+      "description": "The classroom scenario tests equal.",
+      "source_fixture_ids": [
+        "case-simultaneous-observation",
+        "simultaneous-observation-event-log",
+        "simultaneous-observation-inspection"
+      ],
+      "expected": {
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "empty-event-stream",
+      "scenario_family": "empty-event-stream",
+      "dataset_role": "development",
+      "case_path": "development/empty-event-stream.json",
+      "description": "The classroom scenario tests empty.",
+      "source_fixture_ids": [
+        "case-empty-event-stream",
+        "empty-event-stream-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "absent-event-stream",
+      "scenario_family": "absent-event-stream",
+      "dataset_role": "development",
+      "case_path": "development/absent-event-stream.json",
+      "description": "The classroom scenario tests missing events.",
+      "source_fixture_ids": [
+        "case-absent-event-stream"
+      ],
+      "expected": {
+        "manifest-event": "indeterminate",
+        "snapshot-event": "indeterminate",
+        "artifact-event": "indeterminate",
+        "combined-observation": "indeterminate"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "named-independent-observation",
+      "scenario_family": "named-independent-observation",
+      "dataset_role": "development",
+      "case_path": "development/named-independent-observation.json",
+      "description": "The classroom scenario tests agreement.",
+      "source_fixture_ids": [
+        "case-named-independent-observation",
+        "named-independent-observation-event-log",
+        "named-independent-observation-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "archive-added-card",
+      "scenario_family": "archive-added-card",
+      "dataset_role": "reserved",
+      "case_path": "reserved/archive-added-card.json",
+      "description": "The classroom scenario tests reserved add.",
+      "source_fixture_ids": [
+        "case-archive-added-card",
+        "archive-added-card-event-log",
+        "archive-added-card-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [
+        "manifest-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "disposable-card-removal-review",
+      "scenario_family": "disposable-card-removal-review",
+      "dataset_role": "reserved",
+      "case_path": "reserved/disposable-card-removal-review.json",
+      "description": "A scoped deletion joins a distinct omission in the inspection snapshot.",
+      "source_fixture_ids": [
+        "case-disposable-card-removal-review",
+        "disposable-card-removal-review-event-log",
+        "disposable-card-removal-review-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "match"
+      },
+      "expected_finding_rules": [
+        "manifest-event",
+        "snapshot-event",
+        "combined-observation"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": true,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "three-helper-coverage-review",
+      "scenario_family": "three-helper-coverage-review",
+      "dataset_role": "reserved",
+      "case_path": "reserved/three-helper-coverage-review.json",
+      "description": "The classroom scenario tests reserved three.",
+      "source_fixture_ids": [
+        "case-three-helper-coverage-review",
+        "three-helper-coverage-review-event-log",
+        "three-helper-coverage-review-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [
+        "snapshot-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "suspicious-educational",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "quiet-scope-archive",
+      "scenario_family": "quiet-scope-archive",
+      "dataset_role": "reserved",
+      "case_path": "reserved/quiet-scope-archive.json",
+      "description": "The classroom scenario tests reserved quiet.",
+      "source_fixture_ids": [
+        "case-quiet-scope-archive",
+        "quiet-scope-archive-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "independently-confirmed-start",
+      "scenario_family": "independently-confirmed-start",
+      "dataset_role": "reserved",
+      "case_path": "reserved/independently-confirmed-start.json",
+      "description": "The classroom scenario tests reserved confirmed.",
+      "source_fixture_ids": [
+        "case-independently-confirmed-start",
+        "independently-confirmed-start-event-log",
+        "independently-confirmed-start-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "crossed-file-reference",
+      "scenario_family": "crossed-file-reference",
+      "dataset_role": "reserved",
+      "case_path": "reserved/crossed-file-reference.json",
+      "description": "The classroom scenario tests reserved crosslink.",
+      "source_fixture_ids": [
+        "case-crossed-file-reference",
+        "crossed-file-reference-event-log",
+        "crossed-file-reference-inspection"
+      ],
+      "expected": {
+        "manifest-event": "no_match",
+        "snapshot-event": "no_match",
+        "artifact-event": "no_match",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "normal",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "frozen-snapshot-clock",
+      "scenario_family": "frozen-snapshot-clock",
+      "dataset_role": "reserved",
+      "case_path": "reserved/frozen-snapshot-clock.json",
+      "description": "The classroom scenario tests reserved tie.",
+      "source_fixture_ids": [
+        "case-frozen-snapshot-clock",
+        "frozen-snapshot-clock-event-log",
+        "frozen-snapshot-clock-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate"
+      },
+      "expected_finding_rules": [
+        "manifest-event",
+        "snapshot-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "unknown-pid-in-file-event",
+      "scenario_family": "unknown-pid-in-file-event",
+      "dataset_role": "reserved",
+      "case_path": "reserved/unknown-pid-in-file-event.json",
+      "description": "The classroom scenario tests reserved unknown pid.",
+      "source_fixture_ids": [
+        "case-unknown-pid-in-file-event",
+        "unknown-pid-in-file-event-event-log",
+        "unknown-pid-in-file-event-inspection"
+      ],
+      "expected": {
+        "manifest-event": "match",
+        "snapshot-event": "match",
+        "artifact-event": "no_match",
+        "combined-observation": "indeterminate"
+      },
+      "expected_finding_rules": [
+        "manifest-event",
+        "snapshot-event"
+      ],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    },
+    {
+      "case_id": "reference-to-unlisted-artifact",
+      "scenario_family": "reference-to-unlisted-artifact",
+      "dataset_role": "reserved",
+      "case_path": "reserved/reference-to-unlisted-artifact.json",
+      "description": "The classroom scenario tests reserved unlisted.",
+      "source_fixture_ids": [
+        "case-reference-to-unlisted-artifact",
+        "reference-to-unlisted-artifact-event-log",
+        "reference-to-unlisted-artifact-inspection"
+      ],
+      "expected": {
+        "manifest-event": "indeterminate",
+        "snapshot-event": "no_match",
+        "artifact-event": "indeterminate",
+        "combined-observation": "no_match"
+      },
+      "expected_finding_rules": [],
+      "expected_evidence_types": {
+        "manifest-event": [
+          "artifact",
+          "event",
+          "deviation"
+        ],
+        "snapshot-event": [
+          "snapshot-observation",
+          "process",
+          "event"
+        ],
+        "combined-observation": [
+          "deviation",
+          "snapshot-observation",
+          "process",
+          "event"
+        ]
+      },
+      "expected_limitations": [
+        "Synthetic education only",
+        "No causal conclusion"
+      ],
+      "attack_expected": false,
+      "label": "ambiguous",
+      "provenance": "original-classroom-scenario",
+      "synthetic": true
+    }
+  ]
+}

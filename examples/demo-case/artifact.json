@@ -1,0 +1,12 @@
+{
+  "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+  "provenance": {
+    "fixture_label": "current",
+    "kind": "synthetic_fixture",
+    "source": "lab-synthetic"
+  },
+  "relative_path": "classroom.txt",
+  "sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+  "size_bytes": 71,
+  "synthetic": true
+}

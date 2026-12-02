@@ -1,0 +1,16 @@
+title: Classroom process condition
+id: 018ed985-6f6a-4adc-9fbf-1c3cd48da001
+status: test
+description: Observes a designated process start.
+author: Defensive Lab Educational Project
+logsource:
+  product: defensive_lab
+  category: process_creation
+detection:
+  sel_start:
+    event_type: process_start
+    source: lab-synthetic
+    host_id: [host-training-a, host-training-b]
+    parent_id: 42
+  condition: sel_start
+level: informational

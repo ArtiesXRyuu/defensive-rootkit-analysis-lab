@@ -1,0 +1,62 @@
+[
+  {
+    "rule_id": "lab_marker_single",
+    "rule_version": "1.0.0",
+    "description": "Matches the classroom amber marker.",
+    "severity": "info",
+    "confidence": 80,
+    "provenance": "defensive-lab-educational",
+    "synthetic": true,
+    "positive_cases": [
+      "single-positive-1",
+      "single-positive-2"
+    ],
+    "negative_cases": [
+      "single-negative-1",
+      "single-negative-2"
+    ],
+    "limitations": [
+      "Classroom annotations apply only to designated synthetic evidence."
+    ]
+  },
+  {
+    "rule_id": "lab_marker_pair",
+    "rule_version": "1.0.0",
+    "description": "Requires both classroom bridge markers.",
+    "severity": "info",
+    "confidence": 80,
+    "provenance": "defensive-lab-educational",
+    "synthetic": true,
+    "positive_cases": [
+      "pair-positive-1",
+      "pair-positive-2"
+    ],
+    "negative_cases": [
+      "pair-negative-1",
+      "pair-negative-2"
+    ],
+    "limitations": [
+      "Classroom annotations apply only to designated synthetic evidence."
+    ]
+  },
+  {
+    "rule_id": "lab_marker_small",
+    "rule_version": "1.0.0",
+    "description": "Matches the classroom size marker in text of at most 100 bytes.",
+    "severity": "info",
+    "confidence": 80,
+    "provenance": "defensive-lab-educational",
+    "synthetic": true,
+    "positive_cases": [
+      "small-positive-1",
+      "small-positive-2"
+    ],
+    "negative_cases": [
+      "small-negative-1",
+      "small-negative-2"
+    ],
+    "limitations": [
+      "Classroom annotations apply only to designated synthetic evidence."
+    ]
+  }
+]

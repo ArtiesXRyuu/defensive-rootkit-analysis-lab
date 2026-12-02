@@ -1,0 +1,5 @@
+LAB SYNTHETIC FIXTURE
+Index to the poetry packet
+A: LAB_TRAINING_BRIDGE.
+B: Cypress grove.
+C: LAB_TRAINING_RIVER beside the field.

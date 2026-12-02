@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:finding:0.3.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "finding_id",
+    "case_id",
+    "host_id",
+    "session_id",
+    "start_utc",
+    "end_utc",
+    "rule_id",
+    "rule_version",
+    "process_instance_id",
+    "evidence_ids",
+    "severity",
+    "confidence",
+    "explanation",
+    "limitations",
+    "synthetic",
+    "match_status",
+    "attack_technique"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.3.0"
+    },
+    "finding_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 72,
+      "pattern": "^finding-[a-f0-9]{64}$"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "host_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "start_utc": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 27,
+      "pattern": "Z$",
+      "format": "date-time"
+    },
+    "end_utc": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 27,
+      "pattern": "Z$",
+      "format": "date-time"
+    },
+    "rule_id": {
+      "enum": [
+        "manifest-event",
+        "snapshot-event",
+        "artifact-event",
+        "combined-observation"
+      ]
+    },
+    "rule_version": {
+      "const": "1.0.0"
+    },
+    "process_instance_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 72,
+          "pattern": "^process-[A-Za-z0-9][A-Za-z0-9._-]*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 105,
+        "pattern": "^(?:artifact|artifact-version|artifact-alias|manifest|deviation|ioc|ioc-catalog|indicator|rule-source|event|process|snapshot|snapshot-observation|detection|finding):[A-Za-z0-9][A-Za-z0-9._-]{0,72}$"
+      },
+      "maxItems": 4096,
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "severity": {
+      "enum": [
+        "info",
+        "low"
+      ]
+    },
+    "confidence": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 220
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "maxItems": 10,
+      "minItems": 1
+    },
+    "synthetic": {
+      "const": true
+    },
+    "match_status": {
+      "const": "match"
+    },
+    "attack_technique": {
+      "anyOf": [
+        {
+          "const": "T1014"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "rule_id": {
+            "const": "combined-observation"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "attack_technique": {
+            "const": "T1014"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "attack_technique": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

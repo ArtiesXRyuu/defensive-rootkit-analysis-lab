@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "links": {
+    "markdown_files": 59,
+    "internal_links": 308,
+    "markdown_fragments": 12
+  },
+  "contracts_and_cli": {
+    "contract_examples": 16,
+    "executed_documentation_examples": 24,
+    "cli_invocations": 31,
+    "negative_cli_invocations": 5
+  },
+  "report": {
+    "matching_findings": 6,
+    "matching_evidence": 14,
+    "timed": 12,
+    "untimed": 15,
+    "historic_html_legacy_render": "PASS",
+    "matching_memory_status": "PASS"
+  },
+  "historical_inputs": {
+    "part10_evidence_digests": 16,
+    "frozen_fingerprints": 40,
+    "part08_part09_inputs": 10,
+    "reviewed_report_only_changes": [
+      "src/defensive_lab/report_html.py",
+      "src/defensive_lab/reporting.py"
+    ],
+    "holdout_reexecuted": false
+  },
+  "presentation": {
+    "pptx_slides": 18,
+    "speaker_notes": 18,
+    "rendered_previews": 18,
+    "browser_screenshots": 1,
+    "external_pptx_relationships": 0,
+    "pptx_sha256": "2af4fb538564f30d40f4d9cdb6b3c45f5c7b381aa9b3dda0db038050b012ec2b"
+  }
+}

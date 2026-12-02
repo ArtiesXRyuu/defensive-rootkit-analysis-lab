@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "holdout_fingerprints": 40,
+  "protocol_sha256": "901edec28f1f89c9b7cd362432e22ed034d768c21ac1e4155ed7bcdb65a36a1a",
+  "wheel_archives": 72
+}

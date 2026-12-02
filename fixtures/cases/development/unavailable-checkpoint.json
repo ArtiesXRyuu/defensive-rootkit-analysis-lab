@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "unavailable-checkpoint",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-unavailable-checkpoint"
+  },
+  "scope": [
+    {
+      "host_id": "host-unavailable-checkpoint",
+      "session_id": "session-unavailable-checkpoint"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "unavailable-checkpoint-start",
+          "timestamp_utc": "2026-01-12T00:01:10.000000Z",
+          "host_id": "host-unavailable-checkpoint",
+          "session_id": "session-unavailable-checkpoint",
+          "event_type": "process_start",
+          "process_id": 20,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "unavailable-checkpoint-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "unavailable-checkpoint-file",
+          "timestamp_utc": "2026-01-12T00:02:00.000000Z",
+          "host_id": "host-unavailable-checkpoint",
+          "session_id": "session-unavailable-checkpoint",
+          "event_type": "file_modified",
+          "process_id": 20,
+          "parent_id": null,
+          "artifact_id": "artifact-54febc53b11527e9a8f292c256408fa6fedbdecb1ee847edd5df8fe57c9a5889",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "unavailable-checkpoint-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "unavailable-checkpoint-stop",
+          "timestamp_utc": "2026-01-12T00:06:40.000000Z",
+          "host_id": "host-unavailable-checkpoint",
+          "session_id": "session-unavailable-checkpoint",
+          "event_type": "process_stop",
+          "process_id": 20,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "unavailable-checkpoint-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "unavailable-checkpoint-after",
+      "artifact_references": [
+        {
+          "event_id": "unavailable-checkpoint-file",
+          "artifact_id": "artifact-54febc53b11527e9a8f292c256408fa6fedbdecb1ee847edd5df8fe57c9a5889",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": null,
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-unavailable-checkpoint-start",
+          "host_id": "host-unavailable-checkpoint",
+          "session_id": "session-unavailable-checkpoint",
+          "process_id": 20,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "unavailable-checkpoint-start",
+          "stop_event_id": "unavailable-checkpoint-stop",
+          "start_timestamp_utc": "2026-01-12T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-12T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "unavailable-checkpoint-start",
+            "unavailable-checkpoint-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "unavailable-checkpoint-snapshot",
+        "host_id": "host-unavailable-checkpoint",
+        "session_id": "session-unavailable-checkpoint",
+        "timestamp_utc": "2026-01-12T00:02:30Z",
+        "processes": [
+          {
+            "process_id": 20,
+            "parent_id": null,
+            "process_instance_id": null,
+            "start_event_id": "unavailable-checkpoint-start",
+            "start_timestamp_utc": null
+          }
+        ],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "unavailable-checkpoint-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "unavailable-checkpoint-snapshot",
+        "host_id": "host-unavailable-checkpoint",
+        "session_id": "session-unavailable-checkpoint",
+        "timestamp_utc": "2026-01-12T00:02:30.000000Z",
+        "both": [
+          {
+            "process_id": 20,
+            "event_instance_ids": [
+              "process-unavailable-checkpoint-start"
+            ],
+            "snapshot_process": {
+              "process_id": 20,
+              "parent_id": null,
+              "process_instance_id": null,
+              "start_event_id": "unavailable-checkpoint-start",
+              "start_timestamp_utc": null
+            },
+            "reason": "matching_instance_observations"
+          }
+        ],
+        "event_only": [],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 1,
+          "event_only": 0,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

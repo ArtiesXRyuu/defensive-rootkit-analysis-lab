@@ -1,0 +1,281 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "file-before-window",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-file-before-window"
+  },
+  "scope": [
+    {
+      "host_id": "host-file-before-window",
+      "session_id": "session-file-before-window"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "file-before-window-file",
+          "timestamp_utc": "2026-01-06T00:00:59.000000Z",
+          "host_id": "host-file-before-window",
+          "session_id": "session-file-before-window",
+          "event_type": "file_modified",
+          "process_id": 14,
+          "parent_id": null,
+          "artifact_id": "artifact-a8334f256a97eb080cb61e8281ebc8ae5ac8f9ae57721588f187711405b6df6d",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "file-before-window-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "file-before-window-start",
+          "timestamp_utc": "2026-01-06T00:01:10.000000Z",
+          "host_id": "host-file-before-window",
+          "session_id": "session-file-before-window",
+          "event_type": "process_start",
+          "process_id": 14,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "file-before-window-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "file-before-window-stop",
+          "timestamp_utc": "2026-01-06T00:06:40.000000Z",
+          "host_id": "host-file-before-window",
+          "session_id": "session-file-before-window",
+          "event_type": "process_stop",
+          "process_id": 14,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "file-before-window-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "file-before-window-after",
+      "artifact_references": [
+        {
+          "event_id": "file-before-window-file",
+          "artifact_id": "artifact-a8334f256a97eb080cb61e8281ebc8ae5ac8f9ae57721588f187711405b6df6d",
+          "status": "resolved"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "file-before-window-before",
+        "scope_id": "scope-file-before-window",
+        "source": "lab-synthetic",
+        "fixture_label": "file-before-window-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-a8334f256a97eb080cb61e8281ebc8ae5ac8f9ae57721588f187711405b6df6d",
+            "relative_path": "file-before-window.txt",
+            "size_bytes": 49,
+            "sha256": "c4cf1976cd8b73e2b27f214bd197f12704aaf1fde3b0088ea21a857cb64df492",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "file-before-window-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "file-before-window-after",
+        "scope_id": "scope-file-before-window",
+        "source": "lab-synthetic",
+        "fixture_label": "file-before-window-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-a8334f256a97eb080cb61e8281ebc8ae5ac8f9ae57721588f187711405b6df6d",
+            "relative_path": "file-before-window.txt",
+            "size_bytes": 48,
+            "sha256": "d88dbdbe37e0dcbb27a3f41eef22ee5219d0b5c1ac05f158ec4dced1ecad27d0",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "file-before-window-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "file-before-window-before",
+        "current_manifest_id": "file-before-window-after",
+        "scope_id": "scope-file-before-window",
+        "added": [],
+        "modified": [
+          {
+            "relative_path": "file-before-window.txt",
+            "artifact_id": "artifact-a8334f256a97eb080cb61e8281ebc8ae5ac8f9ae57721588f187711405b6df6d",
+            "previous": {
+              "size_bytes": 49,
+              "sha256": "c4cf1976cd8b73e2b27f214bd197f12704aaf1fde3b0088ea21a857cb64df492"
+            },
+            "current": {
+              "size_bytes": 48,
+              "sha256": "d88dbdbe37e0dcbb27a3f41eef22ee5219d0b5c1ac05f158ec4dced1ecad27d0"
+            }
+          }
+        ],
+        "removed": [],
+        "unchanged": [],
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-file-before-window",
+        "session_id": "session-file-before-window",
+        "baseline_utc": "2026-01-06T00:00:00Z",
+        "current_utc": "2026-01-06T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-file-before-window-start",
+          "host_id": "host-file-before-window",
+          "session_id": "session-file-before-window",
+          "process_id": 14,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "file-before-window-start",
+          "stop_event_id": "file-before-window-stop",
+          "start_timestamp_utc": "2026-01-06T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-06T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "file-before-window-start",
+            "file-before-window-stop"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "file-before-window-snapshot",
+        "host_id": "host-file-before-window",
+        "session_id": "session-file-before-window",
+        "timestamp_utc": "2026-01-06T00:02:30Z",
+        "processes": [
+          {
+            "process_id": 14,
+            "parent_id": null,
+            "process_instance_id": null,
+            "start_event_id": "file-before-window-start",
+            "start_timestamp_utc": null
+          }
+        ],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "file-before-window-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "file-before-window-snapshot",
+        "host_id": "host-file-before-window",
+        "session_id": "session-file-before-window",
+        "timestamp_utc": "2026-01-06T00:02:30.000000Z",
+        "both": [
+          {
+            "process_id": 14,
+            "event_instance_ids": [
+              "process-file-before-window-start"
+            ],
+            "snapshot_process": {
+              "process_id": 14,
+              "parent_id": null,
+              "process_instance_id": null,
+              "start_event_id": "file-before-window-start",
+              "start_timestamp_utc": null
+            },
+            "reason": "matching_instance_observations"
+          }
+        ],
+        "event_only": [],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 1,
+          "event_only": 0,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

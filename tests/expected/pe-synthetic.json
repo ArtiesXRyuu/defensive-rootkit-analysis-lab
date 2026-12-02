@@ -1,0 +1,58 @@
+{
+  "synthetic32.bin": {
+    "size_bytes": 224,
+    "pe_format": "PE32",
+    "architecture": "x86",
+    "machine": 332,
+    "number_of_sections": 1,
+    "characteristics": 34,
+    "timestamp_raw": 2309737967,
+    "optional_header_size": 96,
+    "entry_point_rva": 0,
+    "image_base": "0x0000000000400000",
+    "section_alignment": 4096,
+    "file_alignment": 512,
+    "size_of_image": 8192,
+    "size_of_headers": 224,
+    "subsystem": 3,
+    "sections": [
+      {
+        "name": "eight888",
+        "name_bytes_hex": "6569676874383838",
+        "virtual_size": 16,
+        "virtual_address": 4096,
+        "raw_size": 0,
+        "raw_offset": 0,
+        "characteristics": 1073741888
+      }
+    ]
+  },
+  "synthetic64.bin": {
+    "size_bytes": 256,
+    "pe_format": "PE32+",
+    "architecture": "x86_64",
+    "machine": 34404,
+    "number_of_sections": 1,
+    "characteristics": 34,
+    "timestamp_raw": 2309737967,
+    "optional_header_size": 112,
+    "entry_point_rva": 0,
+    "image_base": "0xfedcba9876543210",
+    "section_alignment": 4096,
+    "file_alignment": 512,
+    "size_of_image": 8192,
+    "size_of_headers": 240,
+    "subsystem": 3,
+    "sections": [
+      {
+        "name": "A\\xff\\x01\\x5cZ",
+        "name_bytes_hex": "41ff015c5a0080fe",
+        "virtual_size": 16,
+        "virtual_address": 4096,
+        "raw_size": 16,
+        "raw_offset": 240,
+        "characteristics": 1073741888
+      }
+    ]
+  }
+}

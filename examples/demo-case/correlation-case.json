@@ -1,0 +1,459 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "integration-classroom-case",
+  "synthetic": true,
+  "scope": [
+    {
+      "host_id": "classroom-host",
+      "session_id": "classroom-session"
+    }
+  ],
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "integration-classroom-case"
+  },
+  "limitations": [
+    "Classroom worksheet and inspection case."
+  ],
+  "sources": {
+    "manifests": {
+      "baseline": {
+        "artifacts": [
+          {
+            "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "provenance": {
+              "fixture_label": "baseline",
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic"
+            },
+            "relative_path": "classroom.txt",
+            "sha256": "5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+            "size_bytes": 33,
+            "synthetic": true
+          }
+        ],
+        "fixture_label": "baseline",
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ],
+        "manifest_id": "baseline",
+        "schema_version": "0.1.0",
+        "scope_id": "part07-classroom",
+        "source": "lab-synthetic",
+        "synthetic": true,
+        "tool_version": "0.1.0"
+      },
+      "current": {
+        "artifacts": [
+          {
+            "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "provenance": {
+              "fixture_label": "current",
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic"
+            },
+            "relative_path": "classroom.txt",
+            "sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+            "size_bytes": 71,
+            "synthetic": true
+          }
+        ],
+        "fixture_label": "current",
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ],
+        "manifest_id": "current",
+        "schema_version": "0.1.0",
+        "scope_id": "part07-classroom",
+        "source": "lab-synthetic",
+        "synthetic": true,
+        "tool_version": "0.1.0"
+      },
+      "diff": {
+        "added": [],
+        "baseline_manifest_id": "baseline",
+        "current_manifest_id": "current",
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "modified": [
+          {
+            "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "current": {
+              "sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+              "size_bytes": 71
+            },
+            "previous": {
+              "sha256": "5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582",
+              "size_bytes": 33
+            },
+            "relative_path": "classroom.txt"
+          }
+        ],
+        "removed": [],
+        "schema_version": "0.1.0",
+        "scope_id": "part07-classroom",
+        "summary": {
+          "added": 0,
+          "modified": 1,
+          "removed": 0,
+          "unchanged": 0
+        },
+        "tool_version": "0.1.0",
+        "unchanged": []
+      },
+      "observation": {
+        "host_id": "classroom-host",
+        "session_id": "classroom-session",
+        "baseline_utc": "2026-01-02T00:00:00Z",
+        "current_utc": "2026-01-02T00:06:00Z"
+      }
+    },
+    "events": {
+      "artifact_manifest_id": "current",
+      "artifact_references": [
+        {
+          "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "event_id": "class-file",
+          "status": "resolved"
+        }
+      ],
+      "events": [
+        {
+          "artifact_id": null,
+          "event_id": "class-start",
+          "event_type": "process_start",
+          "host_id": "classroom-host",
+          "label": null,
+          "limitations": [],
+          "parent_id": null,
+          "process_id": 23,
+          "provenance": {
+            "fixture_id": "integration-event-source",
+            "kind": "synthetic_fixture"
+          },
+          "schema_version": "0.2.0",
+          "session_id": "classroom-session",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "timestamp_utc": "2026-01-02T00:01:15.000000Z"
+        },
+        {
+          "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "event_id": "class-file",
+          "event_type": "file_modified",
+          "host_id": "classroom-host",
+          "label": null,
+          "limitations": [],
+          "parent_id": null,
+          "process_id": 23,
+          "provenance": {
+            "fixture_id": "integration-event-source",
+            "kind": "synthetic_fixture"
+          },
+          "schema_version": "0.2.0",
+          "session_id": "classroom-session",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "timestamp_utc": "2026-01-02T00:02:00.000000Z"
+        },
+        {
+          "artifact_id": null,
+          "event_id": "class-stop",
+          "event_type": "process_stop",
+          "host_id": "classroom-host",
+          "label": null,
+          "limitations": [],
+          "parent_id": null,
+          "process_id": 23,
+          "provenance": {
+            "fixture_id": "integration-event-source",
+            "kind": "synthetic_fixture"
+          },
+          "schema_version": "0.2.0",
+          "session_id": "classroom-session",
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "timestamp_utc": "2026-01-02T00:07:00.000000Z"
+        }
+      ],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ],
+      "schema_version": "0.2.0",
+      "synthetic": true
+    },
+    "inventory": {
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ],
+      "processes": [
+        {
+          "evidence_event_ids": [
+            "class-start",
+            "class-stop"
+          ],
+          "host_id": "classroom-host",
+          "lifecycle_status": "stopped",
+          "limitations": [],
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "process_id": 23,
+          "process_instance_id": "process-class-start",
+          "relationship_status": "no_parent_declared",
+          "session_id": "classroom-session",
+          "start_event_id": "class-start",
+          "start_timestamp_utc": "2026-01-02T00:01:15.000000Z",
+          "stop_event_id": "class-stop",
+          "stop_timestamp_utc": "2026-01-02T00:07:00.000000Z"
+        }
+      ],
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "unpaired_stops": []
+    },
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "class-detached-snapshot",
+        "host_id": "classroom-host",
+        "session_id": "classroom-session",
+        "timestamp_utc": "2026-01-02T00:03:00Z",
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "integration-snapshot-source"
+        },
+        "synthetic": true,
+        "processes": []
+      },
+      "comparison": {
+        "both": [],
+        "event_only": [
+          {
+            "event_instance_ids": [
+              "process-class-start"
+            ],
+            "process_id": 23,
+            "reason": "no_snapshot_row",
+            "snapshot_process": null
+          }
+        ],
+        "host_id": "classroom-host",
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ],
+        "schema_version": "0.2.0",
+        "session_id": "classroom-session",
+        "snapshot_id": "class-detached-snapshot",
+        "snapshot_only": [],
+        "summary": {
+          "both": 0,
+          "event_only": 1,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "synthetic": true,
+        "timestamp_utc": "2026-01-02T00:03:00.000000Z",
+        "uncertain": []
+      }
+    },
+    "ioc": {
+      "catalog": {
+        "schema_version": "0.1.0",
+        "catalog_id": "classroom-indicators",
+        "synthetic": true,
+        "indicators": [
+          {
+            "indicator_id": "classroom-worksheet",
+            "type": "sha256",
+            "value": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+            "confidence": "low",
+            "source": "lab-synthetic",
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic"
+            },
+            "created_at": "2026-01-02T00:00:00Z",
+            "expiry": "2026-01-03T00:00:00Z",
+            "synthetic": true
+          }
+        ]
+      },
+      "result": {
+        "as_of": "2026-01-02T00:06:00Z",
+        "catalog_id": "classroom-indicators",
+        "limitations": [
+          "Synthetic SHA-256 equality is an observation, not a malware or breach diagnosis.",
+          "Confidence is a catalog label, not a probability or accuracy metric."
+        ],
+        "manifest_id": "current",
+        "matches": [
+          {
+            "artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+            "as_of": "2026-01-02T00:06:00Z",
+            "confidence": "low",
+            "explanation": "Exact equality with an active synthetic SHA-256 indicator.",
+            "indicator_id": "classroom-worksheet",
+            "indicator_type": "sha256",
+            "limitations": [
+              "Synthetic SHA-256 equality is an observation, not a malware or breach diagnosis.",
+              "Confidence is a catalog label, not a probability or accuracy metric."
+            ],
+            "relative_path": "classroom.txt",
+            "sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+            "source": "lab-synthetic"
+          }
+        ],
+        "schema_version": "0.1.0",
+        "summary": {
+          "matched": 1,
+          "unmatched": 0
+        },
+        "tool_version": "0.1.0"
+      }
+    },
+    "detections": [
+      {
+        "case_id": "integration-classroom-case",
+        "result": {
+          "engine": "yara-x",
+          "engine_version": "1.25.0",
+          "evaluations": [
+            {
+              "artifact_id": "artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+              "artifact_sha256": "9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2",
+              "confidence": 80,
+              "engine": "yara-x",
+              "engine_version": "1.25.0",
+              "explanation": "Matches the classroom amber marker.",
+              "limitations": [
+                "Classroom annotations apply only to designated synthetic evidence."
+              ],
+              "match_status": "match",
+              "relative_path": "classroom.txt",
+              "rule_id": "lab_marker_single",
+              "rule_version": "1.0.0",
+              "schema_version": "0.1.0",
+              "severity": "info",
+              "source_sha256": "c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+              "synthetic": true
+            }
+          ],
+          "findings": [
+            {
+              "confidence": 80,
+              "engine": "yara-x",
+              "engine_version": "1.25.0",
+              "evidence_ids": [
+                "artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561"
+              ],
+              "explanation": "Matches the classroom amber marker.",
+              "finding_id": "finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+              "limitations": [
+                "Classroom annotations apply only to designated synthetic evidence."
+              ],
+              "match_status": "match",
+              "rule_id": "lab_marker_single",
+              "rule_version": "1.0.0",
+              "schema_version": "0.2.0",
+              "severity": "info",
+              "source_sha256": "c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+              "synthetic": true
+            }
+          ],
+          "limitations": [
+            "Educational observations from synthetic evidence only.",
+            "Severity and confidence are rule annotations."
+          ],
+          "operation": "evaluate",
+          "rules": [
+            {
+              "rule_id": "lab_marker_single",
+              "rule_version": "1.0.0",
+              "source_sha256": "c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e"
+            }
+          ],
+          "schema_version": "0.1.0",
+          "synthetic": true
+        },
+        "artifact_alias": {
+          "detection_artifact_id": "artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+          "manifest_artifact_id": "artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+          "manifest_id": "current",
+          "host_id": "classroom-host",
+          "session_id": "classroom-session"
+        }
+      },
+      {
+        "case_id": "integration-classroom-case",
+        "result": {
+          "engine": "pysigma",
+          "engine_version": "2.2.0",
+          "evaluations": [
+            {
+              "confidence": 50,
+              "engine": "pysigma",
+              "engine_version": "2.2.0",
+              "event_id": "class-file",
+              "explanation": "Matches the authored worksheet revision.",
+              "host_id": "classroom-host",
+              "limitations": [
+                "Classroom exercise only."
+              ],
+              "match_status": "match",
+              "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da007",
+              "rule_version": "1.0.0",
+              "schema_version": "0.1.0",
+              "session_id": "classroom-session",
+              "severity": "info",
+              "source_sha256": "55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c",
+              "synthetic": true,
+              "timestamp_utc": "2026-01-02T00:02:00.000000Z"
+            }
+          ],
+          "findings": [
+            {
+              "confidence": 50,
+              "engine": "pysigma",
+              "engine_version": "2.2.0",
+              "evidence_ids": [
+                "class-file"
+              ],
+              "explanation": "Matches the authored worksheet revision.",
+              "finding_id": "finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+              "limitations": [
+                "Classroom exercise only."
+              ],
+              "match_status": "match",
+              "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da007",
+              "rule_version": "1.0.0",
+              "schema_version": "0.2.0",
+              "severity": "info",
+              "source_sha256": "55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c",
+              "synthetic": true
+            }
+          ],
+          "limitations": [
+            "Educational observations from synthetic evidence only.",
+            "Severity and confidence are rule annotations."
+          ],
+          "operation": "evaluate",
+          "rules": [
+            {
+              "rule_id": "018ed985-6f6a-4adc-9fbf-1c3cd48da007",
+              "rule_version": "1.0.0",
+              "source_sha256": "55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c"
+            }
+          ],
+          "schema_version": "0.1.0",
+          "synthetic": true
+        },
+        "artifact_alias": null
+      }
+    ]
+  }
+}

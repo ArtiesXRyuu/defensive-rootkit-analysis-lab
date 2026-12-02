@@ -1,0 +1,16 @@
+{
+  "acceptance.md": "12bf1943f833d29d980e73bcedd1cbf73f803638db23fbca0abd2ed30618a6ed",
+  "case-manifest.json": "b0541fab83f35cd524a345fa22a3858a363ea3ff3aa16925862f36fd5e67629c",
+  "cli-transcript.txt": "6715998da9d246a659eabcbcb8931d3a9d657a7a5b2922146d5b0dfece100999",
+  "demo-manifest.json": "46e047885a55d149289008ad9a5f3b9226120291d602a42ffb43d1cd9721ed78",
+  "demo-summary.md": "956865f98920653ba5c0b982dee5546ca222e376e6082912a7d57b3f735ebb33",
+  "demo-validation.json": "da2ce58a58d06bf4d488e5cce04ae0584efe520b7d6059a52c0f448612123b62",
+  "documentation-validation.json": "8278e02b18af4a00af7663115f7922eed321ecf3f564f87334e9cda2f3adc3bd",
+  "legacy-verification.json": "0324605b81988ed2a418e7d08e475e4a643ac8d5007dddc07c46348839430bf7",
+  "publication-audit.json": "a4ec98538b9cec9673d7086edd081fd272a73f6e6db4d59ba08e12ea16568097",
+  "report-manifest.json": "b2d52659d940d29f16bc4990437429459a9a2679547c20becf4d9435174b4a56",
+  "report.html": "0abe7d13385b734c211bd0e66299edfdad7ab0502ec714bacb360a0bb6894d7e",
+  "report.json": "39a37fa0b4a06eb018e1ad571126e51dc5de33fd17b7e8018a4f4921f8d32070",
+  "screenshots/report-overview.png": "24fb7845945f098e796ea113a576cf2cdfc97e65912e2ad37b65c642b6f4881e",
+  "timeline.json": "cfee3db1389e4a2e8267c64a684d50515b3fa4c19578e04ca9d8ad1ea0786075"
+}

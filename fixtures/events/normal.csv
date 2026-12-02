@@ -1,0 +1,13 @@
+schema_version,event_id,timestamp_utc,host_id,session_id,event_type,process_id,parent_id,artifact_id,source,synthetic,label,fixture_id
+0.2.0,reuse,2026-01-01T00:00:04Z,host-a,session-a,process_start,11,10,,lab-synthetic,true,,events-normal
+0.2.0,child2,2026-01-01T00:00:02Z,host-a,session-a,process_start,12,10,,lab-synthetic,true,,events-normal
+0.2.0,parent,2026-01-01T03:00:00+03:00,host-a,session-a,process_start,10,,,lab-synthetic,true,Étude 雪,events-normal
+0.2.0,child,2026-01-01T00:00:01Z,host-a,session-a,process_start,11,10,,lab-synthetic,true,,events-normal
+0.2.0,child-end,2026-01-01T00:00:03Z,host-a,session-a,process_stop,11,,,lab-synthetic,true,,events-normal
+0.2.0,child2-end,2026-01-01T00:00:06Z,host-a,session-a,process_stop,12,,,lab-synthetic,true,,events-normal
+0.2.0,parent-end,2026-01-01T00:00:07Z,host-a,session-a,process_stop,10,,,lab-synthetic,true,,events-normal
+0.2.0,external-host,2026-01-01T00:00:00Z,host-b,session-a,process_start,10,,,lab-synthetic,true,,events-normal
+0.2.0,external-session,2026-01-01T00:00:00Z,host-a,session-b,process_start,10,,,lab-synthetic,true,,events-normal
+0.2.0,file-create,2026-01-01T00:00:05Z,host-a,session-a,file_created,11,,artifact-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,lab-synthetic,true,,events-normal
+0.2.0,file-modify,2026-01-01T00:00:05Z,host-a,session-a,file_modified,11,,,lab-synthetic,true,,events-normal
+0.2.0,file-delete,2026-01-01T00:00:05Z,host-a,session-a,file_deleted,,,,lab-synthetic,true,,events-normal

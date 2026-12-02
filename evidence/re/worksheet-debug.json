@@ -1,0 +1,1567 @@
+{
+  "analysis_id": "re-6a39d77619bbba5a982306cc76aa07c51223832ed5abae4b0764e1ba09351e3b",
+  "analysis_status": "complete",
+  "artifact_id": "artifact-7b4ee3e0d2cac8b9a5d0195a5d15f33253cdeb21ae5fe46753f29e565a6e3c15",
+  "binary_sha256": "846417e8bf1a824d437fcd37b020aaaf9cbd238bff5df12890dbd5fc79e34cf6",
+  "configuration": "Debug",
+  "evidence_references": [
+    "tests/fixtures/pe/manifest.json",
+    "education/re/scripts/WorksheetEvidence.java",
+    "docs/reverse-engineering-report.md"
+  ],
+  "ghidra": {
+    "binary_sha256": "846417e8bf1a824d437fcd37b020aaaf9cbd238bff5df12890dbd5fc79e34cf6",
+    "format": "Portable Executable (PE)",
+    "function_count": 304,
+    "functions": [
+      {
+        "calling_convention": "__fastcall",
+        "calls": [],
+        "cfg": {
+          "edges": [
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001710",
+              "internal": true,
+              "referent": "140001724",
+              "to": "140001734"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001710",
+              "internal": true,
+              "referent": "140001724",
+              "to": "140001726"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001726",
+              "internal": true,
+              "referent": "14000172b",
+              "to": "140001734"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001726",
+              "internal": true,
+              "referent": "14000172b",
+              "to": "14000172d"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "14000172d",
+              "internal": true,
+              "referent": "140001732",
+              "to": "14000173b"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "14000172d",
+              "internal": true,
+              "referent": "140001732",
+              "to": "140001734"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "140001734",
+              "internal": true,
+              "referent": "140001739",
+              "to": "140001798"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "14000173b",
+              "internal": true,
+              "referent": "14000174a",
+              "to": "140001756"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "14000174c",
+              "internal": true,
+              "referent": "140001752",
+              "to": "140001756"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001756",
+              "internal": true,
+              "referent": "14000175e",
+              "to": "140001795"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001756",
+              "internal": true,
+              "referent": "14000175e",
+              "to": "140001760"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001760",
+              "internal": true,
+              "referent": "140001775",
+              "to": "14000177e"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001760",
+              "internal": true,
+              "referent": "140001775",
+              "to": "140001777"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001777",
+              "internal": true,
+              "referent": "14000177c",
+              "to": "140001785"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001777",
+              "internal": true,
+              "referent": "14000177c",
+              "to": "14000177e"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "14000177e",
+              "internal": true,
+              "referent": "140001783",
+              "to": "140001798"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "140001785",
+              "internal": true,
+              "referent": "140001793",
+              "to": "14000174c"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001795",
+              "internal": true,
+              "referent": "140001795",
+              "to": "140001798"
+            }
+          ],
+          "nodes": [
+            {
+              "end": "140001725",
+              "id": "140001710",
+              "start": "140001710",
+              "terminal": false
+            },
+            {
+              "end": "14000172c",
+              "id": "140001726",
+              "start": "140001726",
+              "terminal": false
+            },
+            {
+              "end": "140001733",
+              "id": "14000172d",
+              "start": "14000172d",
+              "terminal": false
+            },
+            {
+              "end": "14000173a",
+              "id": "140001734",
+              "start": "140001734",
+              "terminal": false
+            },
+            {
+              "end": "14000174b",
+              "id": "14000173b",
+              "start": "14000173b",
+              "terminal": false
+            },
+            {
+              "end": "140001755",
+              "id": "14000174c",
+              "start": "14000174c",
+              "terminal": false
+            },
+            {
+              "end": "14000175f",
+              "id": "140001756",
+              "start": "140001756",
+              "terminal": false
+            },
+            {
+              "end": "140001776",
+              "id": "140001760",
+              "start": "140001760",
+              "terminal": false
+            },
+            {
+              "end": "14000177d",
+              "id": "140001777",
+              "start": "140001777",
+              "terminal": false
+            },
+            {
+              "end": "140001784",
+              "id": "14000177e",
+              "start": "14000177e",
+              "terminal": false
+            },
+            {
+              "end": "140001794",
+              "id": "140001785",
+              "start": "140001785",
+              "terminal": false
+            },
+            {
+              "end": "140001797",
+              "id": "140001795",
+              "start": "140001795",
+              "terminal": false
+            },
+            {
+              "end": "14000179d",
+              "id": "140001798",
+              "start": "140001798",
+              "terminal": true
+            }
+          ]
+        },
+        "decompiler": {
+          "c": "\r\nint FUN_140001710(longlong param_1,uint param_2)\r\n\r\n{\r\n  int iVar1;\r\n  int local_18;\r\n  uint local_14;\r\n  \r\n  if (((param_1 == 0) || (param_2 == 0)) || (8 < param_2)) {\r\n    local_18 = -0x80000000;\r\n  }\r\n  else {\r\n    local_18 = 0;\r\n    for (local_14 = 0; local_14 < param_2; local_14 = local_14 + 1) {\r\n      iVar1 = *(int *)(param_1 + (ulonglong)local_14 * 4);\r\n      if ((iVar1 < -100) || (100 < iVar1)) {\r\n        return -0x80000000;\r\n      }\r\n      local_18 = local_18 + iVar1;\r\n    }\r\n  }\r\n  return local_18;\r\n}\r\n\r\n",
+          "status": "complete"
+        },
+        "entry": "140001710",
+        "export_address": "140001041",
+        "export_rva": 4161,
+        "export_symbol": "lab_sum",
+        "export_symbol_source": "IMPORTED",
+        "instructions": [
+          {
+            "address": "140001710",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x10],EDX"
+          },
+          {
+            "address": "140001714",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV qword ptr [RSP + 0x8],RCX"
+          },
+          {
+            "address": "140001719",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "PUSH RDI"
+          },
+          {
+            "address": "14000171a",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "SUB RSP,0x10"
+          },
+          {
+            "address": "14000171e",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP qword ptr [RSP + 0x20],0x0"
+          },
+          {
+            "address": "140001724",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JZ 0x140001734"
+          },
+          {
+            "address": "140001726",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x28],0x0"
+          },
+          {
+            "address": "14000172b",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JZ 0x140001734"
+          },
+          {
+            "address": "14000172d",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x28],0x8"
+          },
+          {
+            "address": "140001732",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JBE 0x14000173b"
+          },
+          {
+            "address": "140001734",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x80000000"
+          },
+          {
+            "address": "140001739",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x140001798"
+          },
+          {
+            "address": "14000173b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP],0x0"
+          },
+          {
+            "address": "140001742",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x4],0x0"
+          },
+          {
+            "address": "14000174a",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x140001756"
+          },
+          {
+            "address": "14000174c",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,dword ptr [RSP + 0x4]"
+          },
+          {
+            "address": "140001750",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "INC EAX"
+          },
+          {
+            "address": "140001752",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x4],EAX"
+          },
+          {
+            "address": "140001756",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,dword ptr [RSP + 0x28]"
+          },
+          {
+            "address": "14000175a",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x4],EAX"
+          },
+          {
+            "address": "14000175e",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNC 0x140001795"
+          },
+          {
+            "address": "140001760",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,dword ptr [RSP + 0x4]"
+          },
+          {
+            "address": "140001764",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001769",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,dword ptr [RCX + RAX*0x4]"
+          },
+          {
+            "address": "14000176c",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x8],EAX"
+          },
+          {
+            "address": "140001770",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x8],-0x64"
+          },
+          {
+            "address": "140001775",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JL 0x14000177e"
+          },
+          {
+            "address": "140001777",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x8],0x64"
+          },
+          {
+            "address": "14000177c",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JLE 0x140001785"
+          },
+          {
+            "address": "14000177e",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x80000000"
+          },
+          {
+            "address": "140001783",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x140001798"
+          },
+          {
+            "address": "140001785",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,dword ptr [RSP + 0x8]"
+          },
+          {
+            "address": "140001789",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV ECX,dword ptr [RSP]"
+          },
+          {
+            "address": "14000178c",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "ADD ECX,EAX"
+          },
+          {
+            "address": "14000178e",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,ECX"
+          },
+          {
+            "address": "140001790",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP],EAX"
+          },
+          {
+            "address": "140001793",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x14000174c"
+          },
+          {
+            "address": "140001795",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,dword ptr [RSP]"
+          },
+          {
+            "address": "140001798",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "ADD RSP,0x10"
+          },
+          {
+            "address": "14000179c",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "POP RDI"
+          },
+          {
+            "address": "14000179d",
+            "flow_type": "TERMINATOR",
+            "instruction": "RET"
+          }
+        ],
+        "observed_name": "FUN_140001710",
+        "parameters": [
+          {
+            "name": "param_1",
+            "storage": "RCX:8",
+            "type": "longlong"
+          },
+          {
+            "name": "param_2",
+            "storage": "EDX:4",
+            "type": "uint"
+          }
+        ],
+        "ranges": [
+          {
+            "end": "14000179d",
+            "start": "140001710"
+          }
+        ],
+        "return_type": "int",
+        "rva": 5904,
+        "source_name": "lab_sum",
+        "symbol_source": "DEFAULT"
+      },
+      {
+        "calling_convention": "__fastcall",
+        "calls": [],
+        "cfg": {
+          "edges": [
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "1400017b0",
+              "internal": true,
+              "referent": "1400017bd",
+              "to": "1400017c8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400017b0",
+              "internal": true,
+              "referent": "1400017bd",
+              "to": "1400017bf"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "1400017bf",
+              "internal": true,
+              "referent": "1400017c6",
+              "to": "1400017ef"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "1400017c8",
+              "internal": true,
+              "referent": "1400017cd",
+              "to": "1400017d8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400017c8",
+              "internal": true,
+              "referent": "1400017cd",
+              "to": "1400017cf"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "1400017cf",
+              "internal": true,
+              "referent": "1400017d6",
+              "to": "1400017ef"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "1400017d8",
+              "internal": true,
+              "referent": "1400017dd",
+              "to": "1400017e8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400017d8",
+              "internal": true,
+              "referent": "1400017dd",
+              "to": "1400017df"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "1400017df",
+              "internal": true,
+              "referent": "1400017e6",
+              "to": "1400017ef"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400017e8",
+              "internal": true,
+              "referent": "1400017e8",
+              "to": "1400017ef"
+            }
+          ],
+          "nodes": [
+            {
+              "end": "1400017be",
+              "id": "1400017b0",
+              "start": "1400017b0",
+              "terminal": false
+            },
+            {
+              "end": "1400017c7",
+              "id": "1400017bf",
+              "start": "1400017bf",
+              "terminal": false
+            },
+            {
+              "end": "1400017ce",
+              "id": "1400017c8",
+              "start": "1400017c8",
+              "terminal": false
+            },
+            {
+              "end": "1400017d7",
+              "id": "1400017cf",
+              "start": "1400017cf",
+              "terminal": false
+            },
+            {
+              "end": "1400017de",
+              "id": "1400017d8",
+              "start": "1400017d8",
+              "terminal": false
+            },
+            {
+              "end": "1400017e7",
+              "id": "1400017df",
+              "start": "1400017df",
+              "terminal": false
+            },
+            {
+              "end": "1400017ee",
+              "id": "1400017e8",
+              "start": "1400017e8",
+              "terminal": false
+            },
+            {
+              "end": "1400017f0",
+              "id": "1400017ef",
+              "start": "1400017ef",
+              "terminal": true
+            }
+          ]
+        },
+        "decompiler": {
+          "c": "\r\nchar * FUN_1400017b0(int param_1)\r\n\r\n{\r\n  char *pcVar1;\r\n  \r\n  if (param_1 == -0x80000000) {\r\n    pcVar1 = \"CLASSROOM INVALID\";\r\n  }\r\n  else if (param_1 < 10) {\r\n    pcVar1 = \"CLASSROOM START\";\r\n  }\r\n  else if (param_1 < 0x19) {\r\n    pcVar1 = \"CLASSROOM PRACTICE\";\r\n  }\r\n  else {\r\n    pcVar1 = \"CLASSROOM READY\";\r\n  }\r\n  return pcVar1;\r\n}\r\n\r\n",
+          "status": "complete"
+        },
+        "entry": "1400017b0",
+        "export_address": "14000104b",
+        "export_rva": 4171,
+        "export_symbol": "lab_grade",
+        "export_symbol_source": "IMPORTED",
+        "instructions": [
+          {
+            "address": "1400017b0",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x8],ECX"
+          },
+          {
+            "address": "1400017b4",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "PUSH RDI"
+          },
+          {
+            "address": "1400017b5",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x10],0x80000000"
+          },
+          {
+            "address": "1400017bd",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x1400017c8"
+          },
+          {
+            "address": "1400017bf",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "LEA RAX,[0x140009ce0]"
+          },
+          {
+            "address": "1400017c6",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x1400017ef"
+          },
+          {
+            "address": "1400017c8",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x10],0xa"
+          },
+          {
+            "address": "1400017cd",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JGE 0x1400017d8"
+          },
+          {
+            "address": "1400017cf",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "LEA RAX,[0x140009cf8]"
+          },
+          {
+            "address": "1400017d6",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x1400017ef"
+          },
+          {
+            "address": "1400017d8",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x10],0x19"
+          },
+          {
+            "address": "1400017dd",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JGE 0x1400017e8"
+          },
+          {
+            "address": "1400017df",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "LEA RAX,[0x140009d08]"
+          },
+          {
+            "address": "1400017e6",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x1400017ef"
+          },
+          {
+            "address": "1400017e8",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "LEA RAX,[0x140009d20]"
+          },
+          {
+            "address": "1400017ef",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "POP RDI"
+          },
+          {
+            "address": "1400017f0",
+            "flow_type": "TERMINATOR",
+            "instruction": "RET"
+          }
+        ],
+        "observed_name": "FUN_1400017b0",
+        "parameters": [
+          {
+            "name": "param_1",
+            "storage": "ECX:4",
+            "type": "int"
+          }
+        ],
+        "ranges": [
+          {
+            "end": "1400017f0",
+            "start": "1400017b0"
+          }
+        ],
+        "return_type": "char *",
+        "rva": 6064,
+        "source_name": "lab_grade",
+        "symbol_source": "DEFAULT"
+      },
+      {
+        "calling_convention": "__fastcall",
+        "calls": [],
+        "cfg": {
+          "edges": [
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001800",
+              "internal": true,
+              "referent": "140001810",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001800",
+              "internal": true,
+              "referent": "140001810",
+              "to": "140001816"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001816",
+              "internal": true,
+              "referent": "14000182b",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001816",
+              "internal": true,
+              "referent": "14000182b",
+              "to": "14000182d"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "14000182d",
+              "internal": true,
+              "referent": "140001842",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "14000182d",
+              "internal": true,
+              "referent": "140001842",
+              "to": "140001844"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001844",
+              "internal": true,
+              "referent": "140001859",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001844",
+              "internal": true,
+              "referent": "140001859",
+              "to": "14000185b"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "14000185b",
+              "internal": true,
+              "referent": "140001870",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "14000185b",
+              "internal": true,
+              "referent": "140001870",
+              "to": "140001872"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001872",
+              "internal": true,
+              "referent": "140001887",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001872",
+              "internal": true,
+              "referent": "140001887",
+              "to": "140001889"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "140001889",
+              "internal": true,
+              "referent": "14000189d",
+              "to": "1400018a8"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "140001889",
+              "internal": true,
+              "referent": "14000189d",
+              "to": "14000189f"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "14000189f",
+              "internal": true,
+              "referent": "1400018a6",
+              "to": "1400018af"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400018a8",
+              "internal": true,
+              "referent": "1400018a8",
+              "to": "1400018af"
+            }
+          ],
+          "nodes": [
+            {
+              "end": "140001815",
+              "id": "140001800",
+              "start": "140001800",
+              "terminal": false
+            },
+            {
+              "end": "14000182c",
+              "id": "140001816",
+              "start": "140001816",
+              "terminal": false
+            },
+            {
+              "end": "140001843",
+              "id": "14000182d",
+              "start": "14000182d",
+              "terminal": false
+            },
+            {
+              "end": "14000185a",
+              "id": "140001844",
+              "start": "140001844",
+              "terminal": false
+            },
+            {
+              "end": "140001871",
+              "id": "14000185b",
+              "start": "14000185b",
+              "terminal": false
+            },
+            {
+              "end": "140001888",
+              "id": "140001872",
+              "start": "140001872",
+              "terminal": false
+            },
+            {
+              "end": "14000189e",
+              "id": "140001889",
+              "start": "140001889",
+              "terminal": false
+            },
+            {
+              "end": "1400018a7",
+              "id": "14000189f",
+              "start": "14000189f",
+              "terminal": false
+            },
+            {
+              "end": "1400018ae",
+              "id": "1400018a8",
+              "start": "1400018a8",
+              "terminal": false
+            },
+            {
+              "end": "1400018b8",
+              "id": "1400018af",
+              "start": "1400018af",
+              "terminal": true
+            }
+          ]
+        },
+        "decompiler": {
+          "c": "\r\nundefined1 FUN_140001800(char *param_1)\r\n\r\n{\r\n  undefined1 local_18;\r\n  \r\n  if ((((param_1 == (char *)0x0) || (*param_1 != 'L')) || (param_1[1] != 'A')) ||\r\n     (((param_1[2] != 'B' || (param_1[3] < '0')) || (('9' < param_1[3] || (param_1[4] != '\\0'))))))\r\n  {\r\n    local_18 = 0;\r\n  }\r\n  else {\r\n    local_18 = 1;\r\n  }\r\n  return local_18;\r\n}\r\n\r\n",
+          "status": "complete"
+        },
+        "entry": "140001800",
+        "export_address": "140001186",
+        "export_rva": 4486,
+        "export_symbol": "lab_valid_tag",
+        "export_symbol_source": "IMPORTED",
+        "instructions": [
+          {
+            "address": "140001800",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV qword ptr [RSP + 0x8],RCX"
+          },
+          {
+            "address": "140001805",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "PUSH RDI"
+          },
+          {
+            "address": "140001806",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "SUB RSP,0x10"
+          },
+          {
+            "address": "14000180a",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP qword ptr [RSP + 0x20],0x0"
+          },
+          {
+            "address": "140001810",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JZ 0x1400018a8"
+          },
+          {
+            "address": "140001816",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x1"
+          },
+          {
+            "address": "14000181b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "IMUL RAX,RAX,0x0"
+          },
+          {
+            "address": "14000181f",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001824",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVSX EAX,byte ptr [RCX + RAX*0x1]"
+          },
+          {
+            "address": "140001828",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP EAX,0x4c"
+          },
+          {
+            "address": "14000182b",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x1400018a8"
+          },
+          {
+            "address": "14000182d",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x1"
+          },
+          {
+            "address": "140001832",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "IMUL RAX,RAX,0x1"
+          },
+          {
+            "address": "140001836",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "14000183b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVSX EAX,byte ptr [RCX + RAX*0x1]"
+          },
+          {
+            "address": "14000183f",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP EAX,0x41"
+          },
+          {
+            "address": "140001842",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x1400018a8"
+          },
+          {
+            "address": "140001844",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x1"
+          },
+          {
+            "address": "140001849",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "IMUL RAX,RAX,0x2"
+          },
+          {
+            "address": "14000184d",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001852",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVSX EAX,byte ptr [RCX + RAX*0x1]"
+          },
+          {
+            "address": "140001856",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP EAX,0x42"
+          },
+          {
+            "address": "140001859",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x1400018a8"
+          },
+          {
+            "address": "14000185b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x1"
+          },
+          {
+            "address": "140001860",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "IMUL RAX,RAX,0x3"
+          },
+          {
+            "address": "140001864",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001869",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVSX EAX,byte ptr [RCX + RAX*0x1]"
+          },
+          {
+            "address": "14000186d",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP EAX,0x30"
+          },
+          {
+            "address": "140001870",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JL 0x1400018a8"
+          },
+          {
+            "address": "140001872",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x1"
+          },
+          {
+            "address": "140001877",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "IMUL RAX,RAX,0x3"
+          },
+          {
+            "address": "14000187b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001880",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVSX EAX,byte ptr [RCX + RAX*0x1]"
+          },
+          {
+            "address": "140001884",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP EAX,0x39"
+          },
+          {
+            "address": "140001887",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JG 0x1400018a8"
+          },
+          {
+            "address": "140001889",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x1"
+          },
+          {
+            "address": "14000188e",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "IMUL RAX,RAX,0x4"
+          },
+          {
+            "address": "140001892",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001897",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVSX EAX,byte ptr [RCX + RAX*0x1]"
+          },
+          {
+            "address": "14000189b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "TEST EAX,EAX"
+          },
+          {
+            "address": "14000189d",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x1400018a8"
+          },
+          {
+            "address": "14000189f",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP],0x1"
+          },
+          {
+            "address": "1400018a6",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x1400018af"
+          },
+          {
+            "address": "1400018a8",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP],0x0"
+          },
+          {
+            "address": "1400018af",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVZX EAX,byte ptr [RSP]"
+          },
+          {
+            "address": "1400018b3",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "ADD RSP,0x10"
+          },
+          {
+            "address": "1400018b7",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "POP RDI"
+          },
+          {
+            "address": "1400018b8",
+            "flow_type": "TERMINATOR",
+            "instruction": "RET"
+          }
+        ],
+        "observed_name": "FUN_140001800",
+        "parameters": [
+          {
+            "name": "param_1",
+            "storage": "RCX:8",
+            "type": "char *"
+          }
+        ],
+        "ranges": [
+          {
+            "end": "1400018b8",
+            "start": "140001800"
+          }
+        ],
+        "return_type": "undefined1",
+        "rva": 6144,
+        "source_name": "lab_valid_tag",
+        "symbol_source": "DEFAULT"
+      },
+      {
+        "calling_convention": "__fastcall",
+        "calls": [
+          {
+            "address": "1400018d8",
+            "name": "lab_valid_tag",
+            "target": "140001186"
+          },
+          {
+            "address": "1400018f4",
+            "name": "lab_sum",
+            "target": "140001041"
+          },
+          {
+            "address": "140001912",
+            "name": "FUN_140001930",
+            "target": "140001930"
+          }
+        ],
+        "cfg": {
+          "edges": [
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "1400018c0",
+              "internal": true,
+              "referent": "1400018e2",
+              "to": "1400018eb"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400018c0",
+              "internal": true,
+              "referent": "1400018e2",
+              "to": "1400018e4"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "1400018e4",
+              "internal": true,
+              "referent": "1400018e9",
+              "to": "140001917"
+            },
+            {
+              "conditional": true,
+              "flow_type": "CONDITIONAL_JUMP",
+              "from": "1400018eb",
+              "internal": true,
+              "referent": "140001905",
+              "to": "14000190e"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "1400018eb",
+              "internal": true,
+              "referent": "140001905",
+              "to": "140001907"
+            },
+            {
+              "conditional": false,
+              "flow_type": "UNCONDITIONAL_JUMP",
+              "from": "140001907",
+              "internal": true,
+              "referent": "14000190c",
+              "to": "140001917"
+            },
+            {
+              "conditional": false,
+              "flow_type": "FALL_THROUGH",
+              "from": "14000190e",
+              "internal": true,
+              "referent": "140001912",
+              "to": "140001917"
+            }
+          ],
+          "nodes": [
+            {
+              "end": "1400018e3",
+              "id": "1400018c0",
+              "start": "1400018c0",
+              "terminal": false
+            },
+            {
+              "end": "1400018ea",
+              "id": "1400018e4",
+              "start": "1400018e4",
+              "terminal": false
+            },
+            {
+              "end": "140001906",
+              "id": "1400018eb",
+              "start": "1400018eb",
+              "terminal": false
+            },
+            {
+              "end": "14000190d",
+              "id": "140001907",
+              "start": "140001907",
+              "terminal": false
+            },
+            {
+              "end": "140001916",
+              "id": "14000190e",
+              "start": "14000190e",
+              "terminal": false
+            },
+            {
+              "end": "14000191c",
+              "id": "140001917",
+              "start": "140001917",
+              "terminal": true
+            }
+          ]
+        },
+        "decompiler": {
+          "c": "\r\nint FUN_1400018c0(longlong param_1,uint param_2,char *param_3)\r\n\r\n{\r\n  char cVar1;\r\n  int iVar2;\r\n  \r\n  cVar1 = lab_valid_tag(param_3);\r\n  if (cVar1 == '\\0') {\r\n    iVar2 = -0x80000000;\r\n  }\r\n  else {\r\n    iVar2 = lab_sum(param_1,param_2);\r\n    if (iVar2 == -0x80000000) {\r\n      iVar2 = -0x80000000;\r\n    }\r\n    else {\r\n      iVar2 = FUN_140001930(iVar2);\r\n    }\r\n  }\r\n  return iVar2;\r\n}\r\n\r\n",
+          "status": "complete"
+        },
+        "entry": "1400018c0",
+        "export_address": "140001104",
+        "export_rva": 4356,
+        "export_symbol": "lab_evaluate",
+        "export_symbol_source": "IMPORTED",
+        "instructions": [
+          {
+            "address": "1400018c0",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV qword ptr [RSP + 0x18],R8"
+          },
+          {
+            "address": "1400018c5",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x10],EDX"
+          },
+          {
+            "address": "1400018c9",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV qword ptr [RSP + 0x8],RCX"
+          },
+          {
+            "address": "1400018ce",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "PUSH RDI"
+          },
+          {
+            "address": "1400018cf",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "SUB RSP,0x30"
+          },
+          {
+            "address": "1400018d3",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x50]"
+          },
+          {
+            "address": "1400018d8",
+            "flow_type": "UNCONDITIONAL_CALL",
+            "instruction": "CALL 0x140001186"
+          },
+          {
+            "address": "1400018dd",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOVZX EAX,AL"
+          },
+          {
+            "address": "1400018e0",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "TEST EAX,EAX"
+          },
+          {
+            "address": "1400018e2",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x1400018eb"
+          },
+          {
+            "address": "1400018e4",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x80000000"
+          },
+          {
+            "address": "1400018e9",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x140001917"
+          },
+          {
+            "address": "1400018eb",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EDX,dword ptr [RSP + 0x48]"
+          },
+          {
+            "address": "1400018ef",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV RCX,qword ptr [RSP + 0x40]"
+          },
+          {
+            "address": "1400018f4",
+            "flow_type": "UNCONDITIONAL_CALL",
+            "instruction": "CALL 0x140001041"
+          },
+          {
+            "address": "1400018f9",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV dword ptr [RSP + 0x20],EAX"
+          },
+          {
+            "address": "1400018fd",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "CMP dword ptr [RSP + 0x20],0x80000000"
+          },
+          {
+            "address": "140001905",
+            "flow_type": "CONDITIONAL_JUMP",
+            "instruction": "JNZ 0x14000190e"
+          },
+          {
+            "address": "140001907",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV EAX,0x80000000"
+          },
+          {
+            "address": "14000190c",
+            "flow_type": "UNCONDITIONAL_JUMP",
+            "instruction": "JMP 0x140001917"
+          },
+          {
+            "address": "14000190e",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "MOV ECX,dword ptr [RSP + 0x20]"
+          },
+          {
+            "address": "140001912",
+            "flow_type": "UNCONDITIONAL_CALL",
+            "instruction": "CALL 0x140001930"
+          },
+          {
+            "address": "140001917",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "ADD RSP,0x30"
+          },
+          {
+            "address": "14000191b",
+            "flow_type": "FALL_THROUGH",
+            "instruction": "POP RDI"
+          },
+          {
+            "address": "14000191c",
+            "flow_type": "TERMINATOR",
+            "instruction": "RET"
+          }
+        ],
+        "observed_name": "FUN_1400018c0",
+        "parameters": [
+          {
+            "name": "param_1",
+            "storage": "RCX:8",
+            "type": "longlong"
+          },
+          {
+            "name": "param_2",
+            "storage": "EDX:4",
+            "type": "uint"
+          },
+          {
+            "name": "param_3",
+            "storage": "R8:8",
+            "type": "char *"
+          }
+        ],
+        "ranges": [
+          {
+            "end": "14000191c",
+            "start": "1400018c0"
+          }
+        ],
+        "return_type": "int",
+        "rva": 6336,
+        "source_name": "lab_evaluate",
+        "symbol_source": "DEFAULT"
+      }
+    ],
+    "ghidra_version": "12.2",
+    "image_base": "140000000",
+    "language": "x86:LE:64:default",
+    "strings": [
+      {
+        "address": "140009c98",
+        "references": [
+          "14000154f"
+        ],
+        "text": "CLASSROOM WORKSHEET score=%d grade=%s\n"
+      },
+      {
+        "address": "140009ce0",
+        "references": [
+          "1400017bf"
+        ],
+        "text": "CLASSROOM INVALID"
+      },
+      {
+        "address": "140009cf8",
+        "references": [
+          "1400017cf"
+        ],
+        "text": "CLASSROOM START"
+      },
+      {
+        "address": "140009d08",
+        "references": [
+          "1400017df"
+        ],
+        "text": "CLASSROOM PRACTICE"
+      },
+      {
+        "address": "140009d20",
+        "references": [
+          "1400017e8"
+        ],
+        "text": "CLASSROOM READY"
+      }
+    ]
+  },
+  "integrity": {
+    "original": true,
+    "pdb": true,
+    "sources": true,
+    "staging": true
+  },
+  "limitations": [
+    "Decompiler output is a C-like reconstruction with inferred names and types.",
+    "Static control flow describes modeled edges and does not establish all runtime paths.",
+    "Scope is limited to named classroom exports and their resolved code bodies."
+  ],
+  "limits": {
+    "analysis_timeout_seconds": 120,
+    "cpus": 4,
+    "decompiler_timeout_seconds": 30,
+    "heap_mib": 4096,
+    "outer_timeout_seconds": 300,
+    "output_bytes": 2097152
+  },
+  "run": {
+    "analyzed": true,
+    "exit_code": 0,
+    "imported": true,
+    "pdb_used": false,
+    "script_completed": true
+  },
+  "schema_version": "0.1.0",
+  "synthetic": true,
+  "tool_versions": {
+    "cmake": "4.3.1-msvc1",
+    "compiler": "MSVC 19.52.37029.0",
+    "ctest": "4.3.1-msvc1",
+    "dumpbin": "14.52.37029.0",
+    "ghidra": "12.2",
+    "jdk": "Temurin 25.0.5.1+2"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "0.1.0",
+  "synthetic": true,
+  "artifact_ids": [
+    "worksheet-note",
+    "worksheet-label"
+  ],
+  "tables": [
+    {
+      "snapshot_id": "table-a",
+      "fixture_id": "classroom-first",
+      "host_id": "lab-host",
+      "session_id": "lab-session",
+      "timestamp_utc": "2026-01-02T10:00:00+03:00",
+      "synthetic": true,
+      "processes": [
+        {
+          "observation_id": "a-101",
+          "process_id": 101,
+          "parent_id": null,
+          "process_instance_id": "process-first-101",
+          "process_name": "virtual-worksheet-101",
+          "artifact_ids": [],
+          "synthetic": true
+        },
+        {
+          "observation_id": "a-102",
+          "process_id": 102,
+          "parent_id": 101,
+          "process_instance_id": "process-first-102",
+          "process_name": "virtual-worksheet-102",
+          "artifact_ids": [],
+          "synthetic": true
+        },
+        {
+          "observation_id": "a-103",
+          "process_id": 103,
+          "parent_id": 101,
+          "process_instance_id": "process-first-103",
+          "process_name": "virtual-worksheet-103",
+          "artifact_ids": [],
+          "synthetic": true
+        },
+        {
+          "observation_id": "a-104",
+          "process_id": 104,
+          "parent_id": 101,
+          "process_instance_id": "process-first-104",
+          "process_name": "virtual-worksheet-104",
+          "artifact_ids": [
+            "worksheet-note"
+          ],
+          "synthetic": true
+        },
+        {
+          "observation_id": "a-105",
+          "process_id": 105,
+          "parent_id": 101,
+          "process_instance_id": null,
+          "process_name": "virtual-worksheet-105",
+          "artifact_ids": [],
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "snapshot_id": "table-b",
+      "fixture_id": "classroom-second",
+      "host_id": "lab-host",
+      "session_id": "lab-session",
+      "timestamp_utc": "2026-01-02T07:15:00Z",
+      "synthetic": true,
+      "processes": [
+        {
+          "observation_id": "b-101",
+          "process_id": 101,
+          "parent_id": null,
+          "process_instance_id": "process-first-101",
+          "process_name": "virtual-worksheet-101",
+          "artifact_ids": [],
+          "synthetic": true
+        },
+        {
+          "observation_id": "b-103",
+          "process_id": 103,
+          "parent_id": 101,
+          "process_instance_id": "process-later-103",
+          "process_name": "virtual-worksheet-103",
+          "artifact_ids": [],
+          "synthetic": true
+        },
+        {
+          "observation_id": "b-104",
+          "process_id": 104,
+          "parent_id": 101,
+          "process_instance_id": "process-first-104",
+          "process_name": "virtual-worksheet-104",
+          "artifact_ids": [
+            "worksheet-label"
+          ],
+          "synthetic": true
+        },
+        {
+          "observation_id": "b-105",
+          "process_id": 105,
+          "parent_id": 101,
+          "process_instance_id": "process-first-105",
+          "process_name": "virtual-worksheet-105",
+          "artifact_ids": [],
+          "synthetic": true
+        },
+        {
+          "observation_id": "b-106",
+          "process_id": 106,
+          "parent_id": 101,
+          "process_instance_id": "process-later-106",
+          "process_name": "virtual-worksheet-106",
+          "artifact_ids": [],
+          "synthetic": true
+        }
+      ]
+    }
+  ]
+}

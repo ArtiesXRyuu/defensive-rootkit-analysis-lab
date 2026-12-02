@@ -1,0 +1,372 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "three-helper-coverage-review",
+  "synthetic": true,
+  "provenance": {
+    "kind": "synthetic_fixture",
+    "fixture_id": "case-three-helper-coverage-review"
+  },
+  "scope": [
+    {
+      "host_id": "host-three-helper-coverage-review",
+      "session_id": "session-three-helper-coverage-review"
+    }
+  ],
+  "sources": {
+    "events": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "events": [
+        {
+          "schema_version": "0.2.0",
+          "event_id": "three-helper-coverage-review-start",
+          "timestamp_utc": "2026-01-24T00:01:10.000000Z",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "event_type": "process_start",
+          "process_id": 32,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "three-helper-coverage-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "three-helper-coverage-review-additional-start-1",
+          "timestamp_utc": "2026-01-24T00:01:13.000000Z",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "event_type": "process_start",
+          "process_id": 33,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "three-helper-coverage-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "three-helper-coverage-review-additional-start-2",
+          "timestamp_utc": "2026-01-24T00:01:14.000000Z",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "event_type": "process_start",
+          "process_id": 34,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "three-helper-coverage-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "three-helper-coverage-review-stop",
+          "timestamp_utc": "2026-01-24T00:06:40.000000Z",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "event_type": "process_stop",
+          "process_id": 32,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "three-helper-coverage-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "three-helper-coverage-review-additional-stop-1",
+          "timestamp_utc": "2026-01-24T00:06:51.000000Z",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "event_type": "process_stop",
+          "process_id": 33,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "three-helper-coverage-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        },
+        {
+          "schema_version": "0.2.0",
+          "event_id": "three-helper-coverage-review-additional-stop-2",
+          "timestamp_utc": "2026-01-24T00:06:52.000000Z",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "event_type": "process_stop",
+          "process_id": 34,
+          "parent_id": null,
+          "artifact_id": null,
+          "source": "lab-synthetic",
+          "synthetic": true,
+          "provenance": {
+            "kind": "synthetic_fixture",
+            "fixture_id": "three-helper-coverage-review-event-log"
+          },
+          "label": null,
+          "limitations": []
+        }
+      ],
+      "artifact_manifest_id": "three-helper-coverage-review-after",
+      "artifact_references": [],
+      "limitations": [
+        "Synthetic observations only.",
+        "Equal timestamps do not establish causality."
+      ]
+    },
+    "manifests": {
+      "baseline": {
+        "schema_version": "0.1.0",
+        "manifest_id": "three-helper-coverage-review-before",
+        "scope_id": "scope-three-helper-coverage-review",
+        "source": "lab-synthetic",
+        "fixture_label": "three-helper-coverage-review-before",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-daead3769d5bbd2ebe2fca3d265215e1a564d9d8670ac3569ce72a2582165fef",
+            "relative_path": "three-helper-coverage-review.txt",
+            "size_bytes": 59,
+            "sha256": "68f7f28db20ad6bcfe2ba5840d77a63a25b7b2258c86ea099234f41a314f1a09",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "three-helper-coverage-review-before"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "current": {
+        "schema_version": "0.1.0",
+        "manifest_id": "three-helper-coverage-review-after",
+        "scope_id": "scope-three-helper-coverage-review",
+        "source": "lab-synthetic",
+        "fixture_label": "three-helper-coverage-review-after",
+        "tool_version": "0.1.0",
+        "synthetic": true,
+        "artifacts": [
+          {
+            "artifact_id": "artifact-daead3769d5bbd2ebe2fca3d265215e1a564d9d8670ac3569ce72a2582165fef",
+            "relative_path": "three-helper-coverage-review.txt",
+            "size_bytes": 59,
+            "sha256": "68f7f28db20ad6bcfe2ba5840d77a63a25b7b2258c86ea099234f41a314f1a09",
+            "synthetic": true,
+            "provenance": {
+              "kind": "synthetic_fixture",
+              "source": "lab-synthetic",
+              "fixture_label": "three-helper-coverage-review-after"
+            }
+          }
+        ],
+        "limitations": [
+          "This manifest represents an explicit synthetic fixture inventory."
+        ]
+      },
+      "diff": {
+        "schema_version": "0.1.0",
+        "baseline_manifest_id": "three-helper-coverage-review-before",
+        "current_manifest_id": "three-helper-coverage-review-after",
+        "scope_id": "scope-three-helper-coverage-review",
+        "added": [],
+        "modified": [],
+        "removed": [],
+        "unchanged": [
+          {
+            "relative_path": "three-helper-coverage-review.txt",
+            "artifact_id": "artifact-daead3769d5bbd2ebe2fca3d265215e1a564d9d8670ac3569ce72a2582165fef",
+            "previous": {
+              "size_bytes": 59,
+              "sha256": "68f7f28db20ad6bcfe2ba5840d77a63a25b7b2258c86ea099234f41a314f1a09"
+            },
+            "current": {
+              "size_bytes": 59,
+              "sha256": "68f7f28db20ad6bcfe2ba5840d77a63a25b7b2258c86ea099234f41a314f1a09"
+            }
+          }
+        ],
+        "summary": {
+          "added": 0,
+          "modified": 0,
+          "removed": 0,
+          "unchanged": 1
+        },
+        "limitations": [
+          "Changes compare hash and size; renames appear as removal and addition."
+        ],
+        "tool_version": "0.1.0"
+      },
+      "observation": {
+        "host_id": "host-three-helper-coverage-review",
+        "session_id": "session-three-helper-coverage-review",
+        "baseline_utc": "2026-01-24T00:00:00Z",
+        "current_utc": "2026-01-24T00:06:00Z"
+      }
+    },
+    "inventory": {
+      "schema_version": "0.2.0",
+      "synthetic": true,
+      "processes": [
+        {
+          "process_instance_id": "process-three-helper-coverage-review-start",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "process_id": 32,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "three-helper-coverage-review-start",
+          "stop_event_id": "three-helper-coverage-review-stop",
+          "start_timestamp_utc": "2026-01-24T00:01:10.000000Z",
+          "stop_timestamp_utc": "2026-01-24T00:06:40.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "three-helper-coverage-review-start",
+            "three-helper-coverage-review-stop"
+          ],
+          "limitations": []
+        },
+        {
+          "process_instance_id": "process-three-helper-coverage-review-additional-start-1",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "process_id": 33,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "three-helper-coverage-review-additional-start-1",
+          "stop_event_id": "three-helper-coverage-review-additional-stop-1",
+          "start_timestamp_utc": "2026-01-24T00:01:13.000000Z",
+          "stop_timestamp_utc": "2026-01-24T00:06:51.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "three-helper-coverage-review-additional-start-1",
+            "three-helper-coverage-review-additional-stop-1"
+          ],
+          "limitations": []
+        },
+        {
+          "process_instance_id": "process-three-helper-coverage-review-additional-start-2",
+          "host_id": "host-three-helper-coverage-review",
+          "session_id": "session-three-helper-coverage-review",
+          "process_id": 34,
+          "parent_id": null,
+          "parent_process_instance_id": null,
+          "start_event_id": "three-helper-coverage-review-additional-start-2",
+          "stop_event_id": "three-helper-coverage-review-additional-stop-2",
+          "start_timestamp_utc": "2026-01-24T00:01:14.000000Z",
+          "stop_timestamp_utc": "2026-01-24T00:06:52.000000Z",
+          "lifecycle_status": "stopped",
+          "relationship_status": "no_parent_declared",
+          "evidence_event_ids": [
+            "three-helper-coverage-review-additional-start-2",
+            "three-helper-coverage-review-additional-stop-2"
+          ],
+          "limitations": []
+        }
+      ],
+      "unpaired_stops": [],
+      "limitations": [
+        "Lifecycles describe collected observations, not live state.",
+        "Simultaneous observations do not imply causal order."
+      ]
+    },
+    "ioc": null,
+    "detections": [],
+    "snapshot": {
+      "observation": {
+        "schema_version": "0.2.0",
+        "snapshot_id": "three-helper-coverage-review-snapshot",
+        "host_id": "host-three-helper-coverage-review",
+        "session_id": "session-three-helper-coverage-review",
+        "timestamp_utc": "2026-01-24T00:02:30Z",
+        "processes": [],
+        "source": "lab-synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "fixture_id": "three-helper-coverage-review-inspection"
+        },
+        "synthetic": true
+      },
+      "comparison": {
+        "schema_version": "0.2.0",
+        "synthetic": true,
+        "snapshot_id": "three-helper-coverage-review-snapshot",
+        "host_id": "host-three-helper-coverage-review",
+        "session_id": "session-three-helper-coverage-review",
+        "timestamp_utc": "2026-01-24T00:02:30.000000Z",
+        "both": [],
+        "event_only": [
+          {
+            "process_id": 32,
+            "event_instance_ids": [
+              "process-three-helper-coverage-review-start"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          },
+          {
+            "process_id": 33,
+            "event_instance_ids": [
+              "process-three-helper-coverage-review-additional-start-1"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          },
+          {
+            "process_id": 34,
+            "event_instance_ids": [
+              "process-three-helper-coverage-review-additional-start-2"
+            ],
+            "snapshot_process": null,
+            "reason": "no_snapshot_row"
+          }
+        ],
+        "snapshot_only": [],
+        "uncertain": [],
+        "summary": {
+          "both": 0,
+          "event_only": 3,
+          "snapshot_only": 0,
+          "uncertain": 0
+        },
+        "limitations": [
+          "Comparison uses event evidence available through the snapshot time.",
+          "Disagreement or absence is not a security diagnosis."
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Only fictional classroom observations are included."
+  ]
+}

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Classroom forensic case report</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#162c33;background:#edf4f3;margin:0}
+main{max-width:76rem;background:white;margin:0 auto;padding:clamp(1.25rem,5vw,4rem)}
+header{background:#122c36;color:#fff;padding:2rem;border-radius:.5rem}header p{color:#d5ede9}
+h1,h2{line-height:1.2}h2{border-bottom:2px solid #417c77;padding-bottom:.35rem;margin-top:2.25rem}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}
+th,td{padding:.6rem;border-bottom:1px solid #c4d1d1;vertical-align:top;overflow-wrap:anywhere}
+th{background:#dcecea;color:#122c36}tbody tr:nth-child(even){background:#f2f7f6}
+.table{overflow-x:auto}td,li,header,h1{overflow-wrap:anywhere}
+@media print{body,main,header{background:white;color:#111}header p{color:#222}
+main{padding:0}.table{overflow:visible}thead{display:table-header-group}tr{break-inside:avoid}h2{break-after:avoid}}
+</style></head><body><main>
+<header><p>Synthetic digital forensics case</p><h1>Worksheet review</h1><p>integration-classroom-case · complete</p></header><h2>Executive summary</h2>
+<p>This case covers original classroom evidence.</p><div class='table'><table><thead><tr><th scope='col'>Verified evidence</th><th scope='col'>Findings</th><th scope='col'>Integrity</th></tr></thead><tbody>
+<tr><td>18</td><td>6</td><td>input_digests_rechecked</td></tr>
+</tbody></table></div>
+<div class='table'><table><thead><tr><th scope='col'>Missing sources</th><th scope='col'>Ambiguous observations</th><th scope='col'>Indeterminate evaluations</th></tr></thead><tbody>
+<tr><td>0</td><td>0</td><td>0</td></tr>
+</tbody></table></div>
+<h2>Case information</h2>
+<div class='table'><table><thead><tr><th scope='col'>Case</th><th scope='col'>Analyst</th><th scope='col'>Case time (UTC)</th><th scope='col'>Scope</th></tr></thead><tbody>
+<tr><td>integration-classroom-case</td><td>ANALYST-LAB-001</td><td>2026-01-02T00:06:30.000000Z</td><td>classroom-host / classroom-session</td></tr>
+</tbody></table></div>
+<h2>Evidence inventory and integrity</h2>
+<div class='table'><table><thead><tr><th scope='col'>Evidence ID</th><th scope='col'>Source</th><th scope='col'>Integrity</th><th scope='col'>SHA-256</th><th scope='col'>Acquisition context</th></tr></thead><tbody>
+<tr><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3</td><td>artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3</td><td>verified</td><td>9e2bd9535f96c74fbf678cff89d8d32233c419f3f12f9bac17fd95c2962391b2</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>artifact:artifact-4c4a25c2d2c4ffd028982673e0839a10a69efa2ca6a75a7f77cf60ca23f862c3</td><td>artifact-4c4a25c2d2c4ffd028982673e0839a10a69efa2ca6a75a7f77cf60ca23f862c3</td><td>verified</td><td>b40f88253dacbc4dac1011b35e0a4a49b574df7c104e2b92dd96e316545e0ebb</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582</td><td>artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582</td><td>verified</td><td>5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>attack:part07-attack</td><td>part07-attack</td><td>verified</td><td>c6e78629fdee682639894945b084d3f85b15ddf1ba0dd3941e6391c6bb6f22bf</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>correlation-input:part07-context</td><td>part07-context</td><td>verified</td><td>bf80b2c2d8372e89b75b767219b5def6c4b4aae226b5fb68799b61d10028dd3b</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>correlation:part07-result</td><td>part07-result</td><td>verified</td><td>9d29743e7d0ab3b5fc050c7738ddf025d03704e927291f6d615e49c109389f98</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>detection:pysigma-report</td><td>pysigma-report</td><td>verified</td><td>415882f99796f9e638f25e0348a37c37bc074b786ae3adf5f390abefae28a6b2</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>detection:yara-x-report</td><td>yara-x-report</td><td>verified</td><td>ae268d467c0bb410edfc6def45773654c37ab1510779d3c4c0afddb69d477efc</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>events:events-report</td><td>events-report</td><td>verified</td><td>b423921bc001d89202061c562bdc162d9567c18338163cad62db4ac33dc85200</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>inventory:inventory-report</td><td>inventory-report</td><td>verified</td><td>0f1a901a5eab91c17856dc1e746babf96ce751997f05979920bafe82f528d9b1</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>ioc:ioc-report</td><td>ioc-report</td><td>verified</td><td>cb4df24921e2ac0f0d75b668f7b1400ffffec46ff14c6b52ead999d707f2dd33</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>manifest-diff:manifest-diff-report</td><td>manifest-diff-report</td><td>verified</td><td>405aac7c6e76adadb524cb3c3f902c66965c42da23d40ac6011ccd503af28938</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>manifest:baseline-report</td><td>baseline-report</td><td>verified</td><td>7e7865efaad7245cf111314f232d90c0ab24698dc98987d102c9bb43f8b01b62</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>manifest:current-report</td><td>current-report</td><td>verified</td><td>3eb6920482a1c53acdc9add73f5a42f374d01ee3034cda5c7b6a96de4bbe682d</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>native-metadata:native-metadata-report</td><td>native-metadata-report</td><td>verified</td><td>bc021598e7b6db01b041c2bc4196bcb1ccd149e8824849f71b1e3e0f44c508cb</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>pe-metadata:pe-metadata-report</td><td>pe-metadata-report</td><td>verified</td><td>cc5c069e90e4a9339eb01f51130e101f85465ceca5d29ee74d479fb012b8332a</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>re-analysis:part08-release</td><td>part08-release</td><td>verified</td><td>2a233633a9893385c4e95294b7f83c7c417fba03f7f1daea7f9b9804d3016634</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+<tr><td>snapshot:snapshot-report</td><td>snapshot-report</td><td>verified</td><td>32eb2c8ec7bd82cccf4bf28edd9bdfe6bbc89833d1442f34854cf620601b6dc2</td><td>Staged an authored classroom file or its traceable local result.</td></tr>
+</tbody></table></div>
+<h2>Finding summary</h2>
+<div class='table'><table><thead><tr><th scope='col'>Finding ID</th><th scope='col'>Rule</th><th scope='col'>Evidence IDs</th><th scope='col'>Severity</th><th scope='col'>Explanation</th></tr></thead><tbody>
+<tr><td>finding-2b8d40295085fc997616292bce1fb3ce530157e83cfc3e0bb8156f2bb75eec0a</td><td>manifest-event</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file</td><td>info</td><td>A verified manifest deviation and a scoped file event share the artifact.</td></tr>
+<tr><td>finding-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754</td><td>combined-observation</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file, event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td><td>low</td><td>A manifest deviation and an independent snapshot discrepancy link to the same verified process lifetime and a scoped file event.</td></tr>
+<tr><td>finding-853553bf364053d2143566861a038fbf58786bbc869767ca5d9fbe205a963093</td><td>snapshot-event</td><td>event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td><td>info</td><td>An independent snapshot omits an event-supported process instance.</td></tr>
+<tr><td>finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td><td>lab_marker_single</td><td>artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td><td>info</td><td>Matches the classroom amber marker.</td></tr>
+<tr><td>finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td><td>018ed985-6f6a-4adc-9fbf-1c3cd48da007</td><td>event:class-file, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td><td>info</td><td>Matches the authored worksheet revision.</td></tr>
+<tr><td>finding-e422cc72ae88bb0ae1ebd19bb94493e6af73a657e813a33c566bab827e1dfd0e</td><td>artifact-event</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, event:class-file, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc, ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c</td><td>info</td><td>A synthetic IOC or YARA-X observation and a scoped file event share verified content evidence.</td></tr>
+</tbody></table></div>
+<h2>UTC timeline</h2>
+<div class='table'><table><thead><tr><th scope='col'>Time (UTC)</th><th scope='col'>Time type</th><th scope='col'>Observation</th><th scope='col'>Evidence IDs</th></tr></thead><tbody>
+<tr><td>2026-01-02T00:00:00.000000Z</td><td>observation</td><td>Manifest observation supplied for this classroom scope.</td><td>correlation-input:part07-context, manifest:baseline</td></tr>
+<tr><td>2026-01-02T00:01:15.000000Z</td><td>event</td><td>Normalized synthetic event class-start.</td><td>correlation-input:part07-context, event:class-start</td></tr>
+<tr><td>2026-01-02T00:02:00.000000Z</td><td>event</td><td>Normalized synthetic event class-file.</td><td>correlation-input:part07-context, event:class-file</td></tr>
+<tr><td>2026-01-02T00:02:00.000000Z</td><td>observation</td><td>Imported educational rule finding 018ed985-6f6a-4adc-9fbf-1c3cd48da007.</td><td>correlation-input:part07-context, event:class-file, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td></tr>
+<tr><td>2026-01-02T00:03:00.000000Z</td><td>observation</td><td>Imported educational rule finding snapshot-event.</td><td>correlation:part07-result, event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td></tr>
+<tr><td>2026-01-02T00:03:00.000000Z</td><td>observation</td><td>Independent synthetic process snapshot.</td><td>correlation-input:part07-context, snapshot:class-detached-snapshot</td></tr>
+<tr><td>2026-01-02T00:06:00.000000Z</td><td>observation</td><td>Manifest observation supplied for this classroom scope.</td><td>correlation-input:part07-context, manifest:current</td></tr>
+<tr><td>2026-01-02T00:06:00.000000Z</td><td>observation</td><td>Imported educational rule finding manifest-event.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, correlation:part07-result, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file</td></tr>
+<tr><td>2026-01-02T00:06:00.000000Z</td><td>observation</td><td>Imported educational rule finding artifact-event.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, correlation:part07-result, event:class-file, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc, ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c</td></tr>
+<tr><td>2026-01-02T00:06:00.000000Z</td><td>observation</td><td>Imported educational rule finding combined-observation.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, correlation:part07-result, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file, event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td></tr>
+<tr><td>2026-01-02T00:06:00.000000Z</td><td>observation</td><td>As-of time of the imported synthetic catalog comparison.</td><td>correlation-input:part07-context</td></tr>
+<tr><td>2026-01-02T00:06:30.000000Z</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3</td></tr>
+<tr><td>2026-01-02T00:07:00.000000Z</td><td>event</td><td>Normalized synthetic event class-stop.</td><td>correlation-input:part07-context, event:class-stop</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>events:events-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>snapshot:snapshot-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>inventory:inventory-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>correlation:part07-result</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>native-metadata:native-metadata-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>pe-metadata:pe-metadata-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>attack:part07-attack</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>correlation-input:part07-context</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>re-analysis:part08-release</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>manifest:current-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>manifest-diff:manifest-diff-report</td></tr>
+<tr><td>Untimed</td><td>observation</td><td>Imported educational rule finding lab_marker_single.</td><td>artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561, correlation-input:part07-context, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>ioc:ioc-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>manifest:baseline-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>detection:pysigma-report</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>artifact:artifact-4c4a25c2d2c4ffd028982673e0839a10a69efa2ca6a75a7f77cf60ca23f862c3</td></tr>
+<tr><td>Untimed</td><td>acquisition_context</td><td>Included in the classroom evidence manifest.</td><td>detection:yara-x-report</td></tr>
+</tbody></table></div>
+<h2>Operation history</h2>
+<div class='table'><table><thead><tr><th scope='col'>Time (UTC)</th><th scope='col'>Operation</th><th scope='col'>Provenance</th><th scope='col'>Target</th></tr></thead><tbody>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>artifact:artifact-4c4a25c2d2c4ffd028982673e0839a10a69efa2ca6a75a7f77cf60ca23f862c3</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>attack:part07-attack</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>correlation-input:part07-context</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>correlation:part07-result</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>detection:pysigma-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>detection:yara-x-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>events:events-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>inventory:inventory-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>ioc:ioc-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>manifest-diff:manifest-diff-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>manifest:baseline-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>manifest:current-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>native-metadata:native-metadata-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>pe-metadata:pe-metadata-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>re-analysis:part08-release</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>evidence_registered</td><td>actual_execution</td><td>snapshot:snapshot-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>artifact:artifact-4c4a25c2d2c4ffd028982673e0839a10a69efa2ca6a75a7f77cf60ca23f862c3</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>artifact:artifact-5dacbc3f4eec1de4e91459a5f44ddba3f950894ce7309e20b92fc829e156f582</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>attack:part07-attack</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>correlation-input:part07-context</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>correlation:part07-result</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>detection:pysigma-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>detection:yara-x-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>events:events-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>inventory:inventory-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>ioc:ioc-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>manifest-diff:manifest-diff-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>manifest:baseline-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>manifest:current-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>native-metadata:native-metadata-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>pe-metadata:pe-metadata-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>re-analysis:part08-release</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>integrity_verified</td><td>actual_execution</td><td>snapshot:snapshot-report</td></tr>
+<tr><td>2026-12-01T19:57:42.681582Z</td><td>analysis_started</td><td>actual_execution</td><td>integration-classroom-case</td></tr>
+<tr><td>2026-12-01T19:57:43.159285Z</td><td>analysis_completed</td><td>actual_execution</td><td>integration-classroom-case</td></tr>
+</tbody></table></div>
+<h2>Observations</h2>
+<div class='table'><table><thead><tr><th scope='col'>Observation</th><th scope='col'>Description</th><th scope='col'>Evidence IDs</th></tr></thead><tbody>
+<tr><td>observation-2b8d40295085fc997616292bce1fb3ce530157e83cfc3e0bb8156f2bb75eec0a</td><td>Imported rule manifest-event produced a positive classroom result.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file</td></tr>
+<tr><td>observation-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754</td><td>Imported rule combined-observation produced a positive classroom result.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file, event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td></tr>
+<tr><td>observation-853553bf364053d2143566861a038fbf58786bbc869767ca5d9fbe205a963093</td><td>Imported rule snapshot-event produced a positive classroom result.</td><td>event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td></tr>
+<tr><td>observation-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td><td>Imported rule lab_marker_single produced a positive classroom result.</td><td>artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td></tr>
+<tr><td>observation-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td><td>Imported rule 018ed985-6f6a-4adc-9fbf-1c3cd48da007 produced a positive classroom result.</td><td>event:class-file, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td></tr>
+<tr><td>observation-e422cc72ae88bb0ae1ebd19bb94493e6af73a657e813a33c566bab827e1dfd0e</td><td>Imported rule artifact-event produced a positive classroom result.</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, event:class-file, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc, ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c</td></tr>
+</tbody></table></div>
+<h2>Inferences</h2>
+<div class='table'><table><thead><tr><th scope='col'>Rationale</th><th scope='col'>Observations</th><th scope='col'>Evidence IDs</th><th scope='col'>Limitations</th></tr></thead><tbody>
+<tr><td>A verified manifest deviation and a scoped file event share the artifact.</td><td>observation-2b8d40295085fc997616292bce1fb3ce530157e83cfc3e0bb8156f2bb75eec0a</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file</td><td>These case-scoped observations are synthetic educational evidence. Temporal proximity and discrepancies do not establish causation or rootkit presence. The manifest bounds the change interval. It cannot establish who changed the artifact.</td></tr>
+<tr><td>A manifest deviation and an independent snapshot discrepancy link to the same verified process lifetime and a scoped file event.</td><td>observation-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file, event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td><td>These case-scoped observations are synthetic educational evidence. Temporal proximity and discrepancies do not establish causation or rootkit presence. The shared process identifier describes a synthetic lifetime. It does not establish file use or causal order. ATT&amp;CK is an educational technique reference.</td></tr>
+<tr><td>An independent snapshot omits an event-supported process instance.</td><td>observation-853553bf364053d2143566861a038fbf58786bbc869767ca5d9fbe205a963093</td><td>event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td><td>These case-scoped observations are synthetic educational evidence. Temporal proximity and discrepancies do not establish causation or rootkit presence. The independent snapshot and event stream can differ because of collection coverage.</td></tr>
+<tr><td>Matches the classroom amber marker.</td><td>observation-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td><td>artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713</td><td>Classroom annotations apply only to designated synthetic evidence.</td></tr>
+<tr><td>Matches the authored worksheet revision.</td><td>observation-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td><td>event:class-file, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc</td><td>Classroom exercise only.</td></tr>
+<tr><td>A synthetic IOC or YARA-X observation and a scoped file event share verified content evidence.</td><td>observation-e422cc72ae88bb0ae1ebd19bb94493e6af73a657e813a33c566bab827e1dfd0e</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, event:class-file, finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713, finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc, ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c</td><td>These case-scoped observations are synthetic educational evidence. Temporal proximity and discrepancies do not establish causation or rootkit presence. A content observation does not establish that a process used the file. Detection and inventory evidence derived from the same event are not independent.</td></tr>
+</tbody></table></div>
+<h2>ATT&amp;CK educational references</h2>
+<div class='table'><table><thead><tr><th scope='col'>Technique</th><th scope='col'>Finding</th><th scope='col'>Evidence IDs</th><th scope='col'>Context</th></tr></thead><tbody>
+<tr><td>T1014 Rootkit</td><td>finding-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754</td><td>artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3, deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94, event:class-file, event:class-start, process:process-class-start, snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6</td><td>A synthetic observation gap, manifest deviation and related event provide a classroom example for discussing the Rootkit technique taxonomy.</td></tr>
+</tbody></table></div>
+<h2>Memory education</h2>
+<div class='table'><table><thead><tr><th scope='col'>Synthetic tables</th><th scope='col'>Volatility advanced</th><th scope='col'>Actual execution</th></tr></thead><tbody>
+<tr><td>available</td><td>blocked</td><td>not_run</td></tr>
+</tbody></table></div>
+<h2>Limitations</h2>
+<ul><li>Classroom exercise with bounded source observations.</li><li>Digest consistency does not establish historical authenticity.</li><li>The report covers authored classroom observations.</li></ul>
+<h2>Recommendations</h2>
+<ul><li>Preserve the verified package alongside the synthetic input manifest.</li><li>Review unresolved observations using approved classroom sources.</li></ul>
+<h2>Tool versions</h2>
+<div class='table'><table><thead><tr><th scope='col'>Tool</th><th scope='col'>Version</th></tr></thead><tbody>
+<tr><td>forensic_cli</td><td>0.1.0</td></tr>
+<tr><td>ghidra</td><td>12.2</td></tr>
+<tr><td>jdk</td><td>Temurin 25.0.5.1+2</td></tr>
+<tr><td>jsonschema</td><td>4.26.0</td></tr>
+<tr><td>native_reader</td><td>0.1.0</td></tr>
+<tr><td>pysigma</td><td>2.2.0</td></tr>
+<tr><td>yara-x</td><td>1.25.0</td></tr>
+</tbody></table></div>
+<h2>Methodology references</h2>
+<div class='table'><table><thead><tr><th scope='col'>Reference</th><th scope='col'>Official source</th><th scope='col'>Application</th></tr></thead><tbody>
+<tr><td>NIST SP 800-61 Rev. 3</td><td>https://csrc.nist.gov/pubs/sp/800/61/r3/final</td><td>Incident response considerations and risk management context.</td></tr>
+<tr><td>NIST SP 800-86</td><td>https://csrc.nist.gov/pubs/sp/800/86/final</td><td>Collection, examination, analysis and reporting concepts.</td></tr>
+</tbody></table></div>
+</main></body></html>

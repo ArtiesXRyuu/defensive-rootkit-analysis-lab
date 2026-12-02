@@ -1,0 +1,328 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:correlation-case:0.1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "synthetic",
+    "provenance",
+    "scope",
+    "limitations",
+    "sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "kind",
+        "fixture_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "synthetic_fixture"
+        },
+        "fixture_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+        }
+      }
+    },
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "host_id",
+          "session_id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "host_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+          },
+          "session_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+          }
+        }
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      },
+      "maxItems": 8,
+      "minItems": 0
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "events",
+        "manifests",
+        "ioc",
+        "inventory",
+        "snapshot",
+        "detections"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "events": {
+          "anyOf": [
+            {
+              "$ref": "urn:defensive-lab:schema:event-collection:0.2.0"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "manifests": {
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "baseline",
+                "current",
+                "diff",
+                "observation"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "baseline": {
+                  "$ref": "urn:defensive-lab:schema:manifest:0.1.0"
+                },
+                "current": {
+                  "$ref": "urn:defensive-lab:schema:manifest:0.1.0"
+                },
+                "diff": {
+                  "$ref": "urn:defensive-lab:schema:manifest-diff:0.1.0"
+                },
+                "observation": {
+                  "type": "object",
+                  "required": [
+                    "host_id",
+                    "session_id",
+                    "baseline_utc",
+                    "current_utc"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "host_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64,
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                    },
+                    "session_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64,
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                    },
+                    "baseline_utc": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 27,
+                          "pattern": "Z$",
+                          "format": "date-time"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "current_utc": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 27,
+                          "pattern": "Z$",
+                          "format": "date-time"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ioc": {
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "catalog",
+                "result"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "catalog": {
+                  "$ref": "urn:defensive-lab:schema:ioc:0.1.0"
+                },
+                "result": {
+                  "$ref": "urn:defensive-lab:schema:ioc-match:0.1.0"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inventory": {
+          "anyOf": [
+            {
+              "$ref": "urn:defensive-lab:schema:process-inventory:0.2.0"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "snapshot": {
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "observation",
+                "comparison"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "observation": {
+                  "$ref": "urn:defensive-lab:schema:process-snapshot:0.2.0"
+                },
+                "comparison": {
+                  "$ref": "urn:defensive-lab:schema:snapshot-comparison:0.2.0"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "detections": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "case_id",
+                  "result",
+                  "artifact_alias"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "case_id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 64,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                  },
+                  "result": {
+                    "$ref": "urn:defensive-lab:schema:detection-result:0.1.0"
+                  },
+                  "artifact_alias": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "required": [
+                          "detection_artifact_id",
+                          "manifest_artifact_id",
+                          "manifest_id",
+                          "host_id",
+                          "session_id"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "detection_artifact_id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 73,
+                            "pattern": "^artifact-[a-f0-9]{64}$"
+                          },
+                          "manifest_artifact_id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 73,
+                            "pattern": "^artifact-[a-f0-9]{64}$"
+                          },
+                          "manifest_id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 64,
+                            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                          },
+                          "host_id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 64,
+                            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                          },
+                          "session_id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 64,
+                            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+                          }
+                        }
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              },
+              "maxItems": 32,
+              "minItems": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

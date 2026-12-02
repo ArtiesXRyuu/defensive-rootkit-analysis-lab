@@ -1,0 +1,45 @@
+{
+  "version": "0.1.0",
+  "status": "UNRELEASED",
+  "published": false,
+  "current_candidate": "9fd278a39a432492d3ef0100452d883d74692925",
+  "artifacts": [
+    {
+      "version": "0.1.0",
+      "signed": false,
+      "filename": "defensive_rootkit_analysis_lab-0.1.0-py3-none-any.whl",
+      "target": "Python 3.12, built and verified on Windows x86-64",
+      "size_bytes": 106436,
+      "sha256": "fe5534412a50f77a51286bfd795148f33195e311c799b4e48ec65d8a4b94cd0d",
+      "verification": "PASS - safe archive and installed demo with 31 calls",
+      "kind": "wheel"
+    },
+    {
+      "version": "0.1.0",
+      "signed": false,
+      "filename": "defensive_rootkit_analysis_lab-0.1.0.tar.gz",
+      "target": "Python 3.12, built and verified on Windows x86-64",
+      "size_bytes": 70353,
+      "sha256": "8a6007aa831336a85028c95c578becf753281bf1649102fabb907c685eab069c",
+      "verification": "PASS - safe archive and successful offline wheel rebuild",
+      "kind": "sdist"
+    },
+    {
+      "version": "0.1.0",
+      "signed": false,
+      "filename": "defensive-lab-native.exe",
+      "target": "Windows x86-64 MSVC 19.52.37029.0",
+      "size_bytes": 73728,
+      "sha256": "7ab7306935dcade0e4cbd30d30263827e2c2453d95ad990e6a5427e17fac2163",
+      "verification": "PASS - version and fixed helper used through installed CLI",
+      "kind": "native-helper"
+    }
+  ],
+  "artifact_build_commit": "37bef8fde126d678389bf137ac22bf0dc53c0896",
+  "source_equivalence": "Verified Git diff: build and demo inputs byte-identical. The subsequent commit changes only the CI workflow.",
+  "verification": {
+    "wheel_members": 75,
+    "sdist_members": 89
+  },
+  "target": "v1.0.0"
+}

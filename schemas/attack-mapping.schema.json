@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:attack-mapping:0.1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "synthetic",
+    "mappings"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "technique_id",
+          "technique_name",
+          "framework",
+          "framework_version",
+          "technique_version",
+          "reference_url",
+          "version_reference_url",
+          "verified_on",
+          "provenance",
+          "mapping_rationale",
+          "related_finding_id",
+          "evidence_ids",
+          "mapping_status",
+          "educational_context",
+          "limitations"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "technique_id": {
+            "const": "T1014"
+          },
+          "technique_name": {
+            "const": "Rootkit"
+          },
+          "framework": {
+            "const": "MITRE ATT&CK Enterprise"
+          },
+          "framework_version": {
+            "const": "20.1"
+          },
+          "technique_version": {
+            "const": "2.0"
+          },
+          "reference_url": {
+            "const": "https://attack.mitre.org/techniques/T1014/"
+          },
+          "version_reference_url": {
+            "const": "https://attack.mitre.org/resources/versions/"
+          },
+          "verified_on": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 10,
+            "format": "date"
+          },
+          "provenance": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "mapping_rationale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "related_finding_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 72,
+            "pattern": "^finding-[a-f0-9]{64}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 105,
+              "pattern": "^(?:artifact|artifact-version|artifact-alias|manifest|deviation|ioc|ioc-catalog|indicator|rule-source|event|process|snapshot|snapshot-observation|detection|finding):[A-Za-z0-9][A-Za-z0-9._-]{0,72}$"
+            },
+            "maxItems": 4096,
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "mapping_status": {
+            "const": "educational_reference"
+          },
+          "educational_context": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "maxItems": 10,
+            "minItems": 1
+          }
+        }
+      },
+      "maxItems": 1000,
+      "minItems": 0
+    }
+  }
+}

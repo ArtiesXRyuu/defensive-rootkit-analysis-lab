@@ -1,0 +1,326 @@
+{
+  "case_id": "integration-classroom-case",
+  "evaluations": [
+    {
+      "finding_ids": [
+        "finding-e422cc72ae88bb0ae1ebd19bb94493e6af73a657e813a33c566bab827e1dfd0e"
+      ],
+      "limitations": [
+        "A content observation does not establish that a process used the file.",
+        "Detection and inventory evidence derived from the same event are not independent."
+      ],
+      "match_status": "match",
+      "rule_id": "artifact-event",
+      "rule_version": "1.0.0"
+    },
+    {
+      "finding_ids": [
+        "finding-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754"
+      ],
+      "limitations": [
+        "The shared process identifier describes a synthetic lifetime. It does not establish file use or causal order.",
+        "ATT&CK is an educational technique reference."
+      ],
+      "match_status": "match",
+      "rule_id": "combined-observation",
+      "rule_version": "1.0.0"
+    },
+    {
+      "finding_ids": [
+        "finding-2b8d40295085fc997616292bce1fb3ce530157e83cfc3e0bb8156f2bb75eec0a"
+      ],
+      "limitations": [
+        "The manifest bounds the change interval. It cannot establish who changed the artifact."
+      ],
+      "match_status": "match",
+      "rule_id": "manifest-event",
+      "rule_version": "1.0.0"
+    },
+    {
+      "finding_ids": [
+        "finding-853553bf364053d2143566861a038fbf58786bbc869767ca5d9fbe205a963093"
+      ],
+      "limitations": [
+        "The independent snapshot and event stream can differ because of collection coverage."
+      ],
+      "match_status": "match",
+      "rule_id": "snapshot-event",
+      "rule_version": "1.0.0"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+      "source_evidence_ids": [
+        "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961"
+      ],
+      "type": "artifact-alias"
+    },
+    {
+      "evidence_id": "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961",
+      "source_evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "manifest:current"
+      ],
+      "type": "artifact-version"
+    },
+    {
+      "evidence_id": "artifact-version:4c4b4769be289e8d4965e9a8c138f8103a17b831c30ef741a02056765f35915b",
+      "source_evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "manifest:baseline"
+      ],
+      "type": "artifact-version"
+    },
+    {
+      "evidence_id": "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+      "source_evidence_ids": [],
+      "type": "artifact"
+    },
+    {
+      "evidence_id": "detection:7e34af8d3b32e36581c2f4a163ebd5b391556ec5cf2fb9e4df92889bb4b05fbe",
+      "source_evidence_ids": [
+        "artifact-alias:artifact-99c3e36e5f19456016efcd3014e259faa41ff3d8723ad672b891082c312af561",
+        "rule-source:c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e"
+      ],
+      "type": "detection"
+    },
+    {
+      "evidence_id": "detection:a53da2068eb673ad4006df1e2eaeaf884812df1d24a45f1e698c78489ab07cc1",
+      "source_evidence_ids": [
+        "event:class-file",
+        "rule-source:55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c"
+      ],
+      "type": "detection"
+    },
+    {
+      "evidence_id": "deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94",
+      "source_evidence_ids": [
+        "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961",
+        "artifact-version:4c4b4769be289e8d4965e9a8c138f8103a17b831c30ef741a02056765f35915b"
+      ],
+      "type": "deviation"
+    },
+    {
+      "evidence_id": "event:class-file",
+      "source_evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3"
+      ],
+      "type": "event"
+    },
+    {
+      "evidence_id": "event:class-start",
+      "source_evidence_ids": [],
+      "type": "event"
+    },
+    {
+      "evidence_id": "event:class-stop",
+      "source_evidence_ids": [],
+      "type": "event"
+    },
+    {
+      "evidence_id": "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+      "source_evidence_ids": [
+        "detection:7e34af8d3b32e36581c2f4a163ebd5b391556ec5cf2fb9e4df92889bb4b05fbe"
+      ],
+      "type": "finding"
+    },
+    {
+      "evidence_id": "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+      "source_evidence_ids": [
+        "detection:a53da2068eb673ad4006df1e2eaeaf884812df1d24a45f1e698c78489ab07cc1"
+      ],
+      "type": "finding"
+    },
+    {
+      "evidence_id": "indicator:classroom-worksheet",
+      "source_evidence_ids": [
+        "ioc-catalog:classroom-indicators"
+      ],
+      "type": "indicator"
+    },
+    {
+      "evidence_id": "ioc-catalog:classroom-indicators",
+      "source_evidence_ids": [],
+      "type": "ioc-catalog"
+    },
+    {
+      "evidence_id": "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c",
+      "source_evidence_ids": [
+        "artifact-version:1637b808418c060a7fb5999f8d138300b17da489f8a6afddf5d2ebdb85a05961",
+        "indicator:classroom-worksheet"
+      ],
+      "type": "ioc"
+    },
+    {
+      "evidence_id": "manifest:baseline",
+      "source_evidence_ids": [],
+      "type": "manifest"
+    },
+    {
+      "evidence_id": "manifest:current",
+      "source_evidence_ids": [],
+      "type": "manifest"
+    },
+    {
+      "evidence_id": "process:process-class-start",
+      "source_evidence_ids": [
+        "event:class-start",
+        "event:class-stop"
+      ],
+      "type": "process"
+    },
+    {
+      "evidence_id": "rule-source:55c619c8932c67b1cdfa67dbdda2d1498254c66cc07fab7b0523b6a47b74859c",
+      "source_evidence_ids": [],
+      "type": "rule-source"
+    },
+    {
+      "evidence_id": "rule-source:c3ced117cba7020992ddf906b2a4156571652ea608ba721989aa479eeaceb53e",
+      "source_evidence_ids": [],
+      "type": "rule-source"
+    },
+    {
+      "evidence_id": "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6",
+      "source_evidence_ids": [
+        "process:process-class-start",
+        "snapshot:class-detached-snapshot"
+      ],
+      "type": "snapshot-observation"
+    },
+    {
+      "evidence_id": "snapshot:class-detached-snapshot",
+      "source_evidence_ids": [],
+      "type": "snapshot"
+    }
+  ],
+  "findings": [
+    {
+      "attack_technique": null,
+      "case_id": "integration-classroom-case",
+      "confidence": 35,
+      "end_utc": "2026-01-02T00:06:00.000000Z",
+      "evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94",
+        "event:class-file"
+      ],
+      "explanation": "A verified manifest deviation and a scoped file event share the artifact.",
+      "finding_id": "finding-2b8d40295085fc997616292bce1fb3ce530157e83cfc3e0bb8156f2bb75eec0a",
+      "host_id": "classroom-host",
+      "limitations": [
+        "These case-scoped observations are synthetic educational evidence.",
+        "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+        "The manifest bounds the change interval. It cannot establish who changed the artifact."
+      ],
+      "match_status": "match",
+      "process_instance_id": null,
+      "rule_id": "manifest-event",
+      "rule_version": "1.0.0",
+      "schema_version": "0.3.0",
+      "session_id": "classroom-session",
+      "severity": "info",
+      "start_utc": "2026-01-02T00:02:00.000000Z",
+      "synthetic": true
+    },
+    {
+      "attack_technique": "T1014",
+      "case_id": "integration-classroom-case",
+      "confidence": 50,
+      "end_utc": "2026-01-02T00:06:00.000000Z",
+      "evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "deviation:b4d225953083dedb56cc0deb853d27f237f4b3f91a0bc00abfaa5242ddf35b94",
+        "event:class-file",
+        "event:class-start",
+        "process:process-class-start",
+        "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+      ],
+      "explanation": "A manifest deviation and an independent snapshot discrepancy link to the same verified process lifetime and a scoped file event.",
+      "finding_id": "finding-36570e1b6020e5c3a67c593159ad363f0993284517116fb85417f648f4537754",
+      "host_id": "classroom-host",
+      "limitations": [
+        "These case-scoped observations are synthetic educational evidence.",
+        "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+        "The shared process identifier describes a synthetic lifetime. It does not establish file use or causal order.",
+        "ATT&CK is an educational technique reference."
+      ],
+      "match_status": "match",
+      "process_instance_id": "process-class-start",
+      "rule_id": "combined-observation",
+      "rule_version": "1.0.0",
+      "schema_version": "0.3.0",
+      "session_id": "classroom-session",
+      "severity": "low",
+      "start_utc": "2026-01-02T00:01:15.000000Z",
+      "synthetic": true
+    },
+    {
+      "attack_technique": null,
+      "case_id": "integration-classroom-case",
+      "confidence": 35,
+      "end_utc": "2026-01-02T00:03:00.000000Z",
+      "evidence_ids": [
+        "event:class-start",
+        "process:process-class-start",
+        "snapshot-observation:4c729944967a43a30dc67584982b801303aa4afcc4eb75de8c302a2e9625cdc6"
+      ],
+      "explanation": "An independent snapshot omits an event-supported process instance.",
+      "finding_id": "finding-853553bf364053d2143566861a038fbf58786bbc869767ca5d9fbe205a963093",
+      "host_id": "classroom-host",
+      "limitations": [
+        "These case-scoped observations are synthetic educational evidence.",
+        "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+        "The independent snapshot and event stream can differ because of collection coverage."
+      ],
+      "match_status": "match",
+      "process_instance_id": "process-class-start",
+      "rule_id": "snapshot-event",
+      "rule_version": "1.0.0",
+      "schema_version": "0.3.0",
+      "session_id": "classroom-session",
+      "severity": "info",
+      "start_utc": "2026-01-02T00:01:15.000000Z",
+      "synthetic": true
+    },
+    {
+      "attack_technique": null,
+      "case_id": "integration-classroom-case",
+      "confidence": 35,
+      "end_utc": "2026-01-02T00:06:00.000000Z",
+      "evidence_ids": [
+        "artifact:artifact-383dd2701036400f7e8c584c981b1897bb4f2a127a6a02e32c13854678cc20e3",
+        "event:class-file",
+        "finding:finding-9f7b73118ace003b8f7239a22fa7d9b7b90b76dee8ddf37e14ff40769269c713",
+        "finding:finding-b880556ed6047d915227086c84e60d475b0e7627532f9e7e7e411e5f5f52acdc",
+        "ioc:e15bea12375207547eea694f3f878e42fd6316b90c610280ff4ccd1eaa94148c"
+      ],
+      "explanation": "A synthetic IOC or YARA-X observation and a scoped file event share verified content evidence.",
+      "finding_id": "finding-e422cc72ae88bb0ae1ebd19bb94493e6af73a657e813a33c566bab827e1dfd0e",
+      "host_id": "classroom-host",
+      "limitations": [
+        "These case-scoped observations are synthetic educational evidence.",
+        "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+        "A content observation does not establish that a process used the file.",
+        "Detection and inventory evidence derived from the same event are not independent."
+      ],
+      "match_status": "match",
+      "process_instance_id": null,
+      "rule_id": "artifact-event",
+      "rule_version": "1.0.0",
+      "schema_version": "0.3.0",
+      "session_id": "classroom-session",
+      "severity": "info",
+      "start_utc": "2026-01-02T00:02:00.000000Z",
+      "synthetic": true
+    }
+  ],
+  "limitations": [
+    "These case-scoped observations are synthetic educational evidence.",
+    "Temporal proximity and discrepancies do not establish causation or rootkit presence.",
+    "Classroom worksheet and inspection case."
+  ],
+  "schema_version": "0.1.0",
+  "synthetic": true,
+  "window_seconds": 300
+}

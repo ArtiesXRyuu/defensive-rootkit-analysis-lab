@@ -1,0 +1,623 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:defensive-lab:schema:re-analysis:0.1.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "analysis_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 67,
+      "pattern": "^re-[a-f0-9]{64}$"
+    },
+    "artifact_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 73,
+      "pattern": "^artifact-[a-f0-9]{64}$"
+    },
+    "binary_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "configuration": {
+      "enum": [
+        "Debug",
+        "Release"
+      ]
+    },
+    "tool_versions": {
+      "type": "object",
+      "properties": {
+        "compiler": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "cmake": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "ctest": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "ghidra": {
+          "const": "12.2"
+        },
+        "jdk": {
+          "const": "Temurin 25.0.5.1+2"
+        },
+        "dumpbin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24
+        }
+      },
+      "required": [
+        "compiler",
+        "cmake",
+        "ctest",
+        "ghidra",
+        "jdk",
+        "dumpbin"
+      ],
+      "additionalProperties": false
+    },
+    "analysis_status": {
+      "const": "complete"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "evidence_references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 180,
+        "pattern": "^(?:tests|docs|education)/"
+      },
+      "minItems": 3,
+      "maxItems": 8
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "heap_mib": {
+          "const": 4096
+        },
+        "cpus": {
+          "const": 4
+        },
+        "analysis_timeout_seconds": {
+          "const": 120
+        },
+        "decompiler_timeout_seconds": {
+          "const": 30
+        },
+        "outer_timeout_seconds": {
+          "const": 300
+        },
+        "output_bytes": {
+          "const": 2097152
+        }
+      },
+      "required": [
+        "heap_mib",
+        "cpus",
+        "analysis_timeout_seconds",
+        "decompiler_timeout_seconds",
+        "outer_timeout_seconds",
+        "output_bytes"
+      ],
+      "additionalProperties": false
+    },
+    "integrity": {
+      "type": "object",
+      "properties": {
+        "original": {
+          "const": true
+        },
+        "staging": {
+          "const": true
+        },
+        "pdb": {
+          "const": true
+        },
+        "sources": {
+          "const": true
+        }
+      },
+      "required": [
+        "original",
+        "staging",
+        "pdb",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "run": {
+      "type": "object",
+      "properties": {
+        "imported": {
+          "const": true
+        },
+        "analyzed": {
+          "const": true
+        },
+        "script_completed": {
+          "const": true
+        },
+        "exit_code": {
+          "const": 0
+        },
+        "pdb_used": {
+          "const": false
+        }
+      },
+      "required": [
+        "imported",
+        "analyzed",
+        "script_completed",
+        "exit_code",
+        "pdb_used"
+      ],
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "ghidra": {
+      "type": "object",
+      "properties": {
+        "binary_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "format": {
+          "const": "Portable Executable (PE)"
+        },
+        "ghidra_version": {
+          "const": "12.2"
+        },
+        "language": {
+          "const": "x86:LE:64:default"
+        },
+        "image_base": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16,
+          "pattern": "^[a-f0-9]{8,16}$"
+        },
+        "function_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "functions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_name": {
+                "enum": [
+                  "lab_sum",
+                  "lab_grade",
+                  "lab_valid_tag",
+                  "lab_evaluate"
+                ]
+              },
+              "observed_name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              "export_symbol": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              "export_symbol_source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 32
+              },
+              "entry": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16,
+                "pattern": "^[a-f0-9]{8,16}$"
+              },
+              "export_address": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16,
+                "pattern": "^[a-f0-9]{8,16}$"
+              },
+              "export_rva": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              },
+              "rva": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              },
+              "symbol_source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 32
+              },
+              "calling_convention": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "return_type": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "parameters": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 128
+                    },
+                    "type": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 128
+                    },
+                    "storage": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 128
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "type",
+                    "storage"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 0,
+                "maxItems": 16
+              },
+              "ranges": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "start": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 16,
+                      "pattern": "^[a-f0-9]{8,16}$"
+                    },
+                    "end": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 16,
+                      "pattern": "^[a-f0-9]{8,16}$"
+                    }
+                  },
+                  "required": [
+                    "start",
+                    "end"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "maxItems": 64
+              },
+              "instructions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "address": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 16,
+                      "pattern": "^[a-f0-9]{8,16}$"
+                    },
+                    "instruction": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 320
+                    },
+                    "flow_type": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    }
+                  },
+                  "required": [
+                    "address",
+                    "instruction",
+                    "flow_type"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "maxItems": 768
+              },
+              "calls": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "address": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 16,
+                      "pattern": "^[a-f0-9]{8,16}$"
+                    },
+                    "target": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 16,
+                      "pattern": "^[a-f0-9]{8,16}$"
+                    },
+                    "name": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 128
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "address",
+                    "target",
+                    "name"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 0,
+                "maxItems": 768
+              },
+              "cfg": {
+                "type": "object",
+                "properties": {
+                  "nodes": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 16,
+                          "pattern": "^[a-f0-9]{8,16}$"
+                        },
+                        "start": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 16,
+                          "pattern": "^[a-f0-9]{8,16}$"
+                        },
+                        "end": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 16,
+                          "pattern": "^[a-f0-9]{8,16}$"
+                        },
+                        "terminal": {
+                          "type": "boolean"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "start",
+                        "end",
+                        "terminal"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1,
+                    "maxItems": 768
+                  },
+                  "edges": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "from": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 16,
+                          "pattern": "^[a-f0-9]{8,16}$"
+                        },
+                        "to": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 16,
+                          "pattern": "^[a-f0-9]{8,16}$"
+                        },
+                        "referent": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 16,
+                          "pattern": "^[a-f0-9]{8,16}$"
+                        },
+                        "conditional": {
+                          "type": "boolean"
+                        },
+                        "flow_type": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 64
+                        },
+                        "internal": {
+                          "type": "boolean"
+                        }
+                      },
+                      "required": [
+                        "from",
+                        "to",
+                        "referent",
+                        "conditional",
+                        "flow_type",
+                        "internal"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 0,
+                    "maxItems": 3072
+                  }
+                },
+                "required": [
+                  "nodes",
+                  "edges"
+                ],
+                "additionalProperties": false
+              },
+              "decompiler": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "const": "complete"
+                  },
+                  "c": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 48000
+                  }
+                },
+                "required": [
+                  "status",
+                  "c"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "source_name",
+              "observed_name",
+              "export_symbol",
+              "export_symbol_source",
+              "entry",
+              "export_address",
+              "export_rva",
+              "rva",
+              "symbol_source",
+              "calling_convention",
+              "return_type",
+              "parameters",
+              "ranges",
+              "instructions",
+              "calls",
+              "cfg",
+              "decompiler"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "strings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "address": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16,
+                "pattern": "^[a-f0-9]{8,16}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "references": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 16,
+                  "pattern": "^[a-f0-9]{8,16}$"
+                },
+                "minItems": 0,
+                "maxItems": 32
+              }
+            },
+            "required": [
+              "address",
+              "text",
+              "references"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 32
+        }
+      },
+      "required": [
+        "binary_sha256",
+        "format",
+        "ghidra_version",
+        "language",
+        "image_base",
+        "function_count",
+        "functions",
+        "strings"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "analysis_id",
+    "artifact_id",
+    "binary_sha256",
+    "configuration",
+    "tool_versions",
+    "analysis_status",
+    "synthetic",
+    "evidence_references",
+    "limits",
+    "integrity",
+    "run",
+    "limitations",
+    "ghidra"
+  ],
+  "additionalProperties": false
+}

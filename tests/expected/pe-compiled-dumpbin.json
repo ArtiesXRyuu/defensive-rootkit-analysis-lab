@@ -1,0 +1,157 @@
+{
+  "compiled-x86.exe": {
+    "tool": "DUMPBIN /HEADERS",
+    "tool_version": "14.52.37029.0",
+    "exit": 0,
+    "sha256": "e683a7cdbc2bf5370778733704d7b16ec6e89586a333d8dd3e817eb3d43554c3",
+    "size_bytes": 9216,
+    "normalized": {
+      "machine": 332,
+      "number_of_sections": 5,
+      "timestamp_raw": 734224464,
+      "optional_header_size": 224,
+      "characteristics": 258,
+      "entry_point_rva": 4880,
+      "section_alignment": 4096,
+      "file_alignment": 512,
+      "size_of_image": 24576,
+      "size_of_headers": 1024,
+      "subsystem": 3,
+      "pe_format": "PE32",
+      "architecture": "x86",
+      "image_base": "0x0000000000400000",
+      "sections": [
+        {
+          "name": ".text",
+          "name_bytes_hex": "2e74657874000000",
+          "virtual_size": 3681,
+          "virtual_address": 4096,
+          "raw_size": 4096,
+          "raw_offset": 1024,
+          "characteristics": 1610612768
+        },
+        {
+          "name": ".rdata",
+          "name_bytes_hex": "2e72646174610000",
+          "virtual_size": 2524,
+          "virtual_address": 8192,
+          "raw_size": 2560,
+          "raw_offset": 5120,
+          "characteristics": 1073741888
+        },
+        {
+          "name": ".data",
+          "name_bytes_hex": "2e64617461000000",
+          "virtual_size": 208,
+          "virtual_address": 12288,
+          "raw_size": 512,
+          "raw_offset": 7680,
+          "characteristics": 3221225536
+        },
+        {
+          "name": ".rsrc",
+          "name_bytes_hex": "2e72737263000000",
+          "virtual_size": 480,
+          "virtual_address": 16384,
+          "raw_size": 512,
+          "raw_offset": 8192,
+          "characteristics": 1073741888
+        },
+        {
+          "name": ".reloc",
+          "name_bytes_hex": "2e72656c6f630000",
+          "virtual_size": 332,
+          "virtual_address": 20480,
+          "raw_size": 512,
+          "raw_offset": 8704,
+          "characteristics": 1107296320
+        }
+      ]
+    },
+    "source": "tests/fixtures/pe/example.cpp",
+    "generation": "Self-compiled MSVC 19.52.37029 Release with /Brepro",
+    "scenario": "Independent static comparison and before/after integrity"
+  },
+  "compiled-x64.exe": {
+    "tool": "DUMPBIN /HEADERS",
+    "tool_version": "14.52.37029.0",
+    "exit": 0,
+    "sha256": "d43f889995e154cac4f974c9f80d331e14dc4978e41cce430038dd84f5fb20ca",
+    "size_bytes": 10752,
+    "normalized": {
+      "machine": 34404,
+      "number_of_sections": 6,
+      "timestamp_raw": 3892128776,
+      "optional_header_size": 240,
+      "characteristics": 34,
+      "entry_point_rva": 5392,
+      "section_alignment": 4096,
+      "file_alignment": 512,
+      "size_of_image": 28672,
+      "size_of_headers": 1024,
+      "subsystem": 3,
+      "pe_format": "PE32+",
+      "architecture": "x86_64",
+      "image_base": "0x0000000140000000",
+      "sections": [
+        {
+          "name": ".text",
+          "name_bytes_hex": "2e74657874000000",
+          "virtual_size": 3848,
+          "virtual_address": 4096,
+          "raw_size": 4096,
+          "raw_offset": 1024,
+          "characteristics": 1610612768
+        },
+        {
+          "name": ".rdata",
+          "name_bytes_hex": "2e72646174610000",
+          "virtual_size": 3304,
+          "virtual_address": 8192,
+          "raw_size": 3584,
+          "raw_offset": 5120,
+          "characteristics": 1073741888
+        },
+        {
+          "name": ".data",
+          "name_bytes_hex": "2e64617461000000",
+          "virtual_size": 288,
+          "virtual_address": 12288,
+          "raw_size": 512,
+          "raw_offset": 8704,
+          "characteristics": 3221225536
+        },
+        {
+          "name": ".pdata",
+          "name_bytes_hex": "2e70646174610000",
+          "virtual_size": 360,
+          "virtual_address": 16384,
+          "raw_size": 512,
+          "raw_offset": 9216,
+          "characteristics": 1073741888
+        },
+        {
+          "name": ".rsrc",
+          "name_bytes_hex": "2e72737263000000",
+          "virtual_size": 480,
+          "virtual_address": 20480,
+          "raw_size": 512,
+          "raw_offset": 9728,
+          "characteristics": 1073741888
+        },
+        {
+          "name": ".reloc",
+          "name_bytes_hex": "2e72656c6f630000",
+          "virtual_size": 44,
+          "virtual_address": 24576,
+          "raw_size": 512,
+          "raw_offset": 10240,
+          "characteristics": 1107296320
+        }
+      ]
+    },
+    "source": "tests/fixtures/pe/example.cpp",
+    "generation": "Self-compiled MSVC 19.52.37029 Release with /Brepro",
+    "scenario": "Independent static comparison and before/after integrity"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "artifact": {
+    "file": "manifest",
+    "selector": "artifacts.items",
+    "version": "parent manifest 0.1.0",
+    "negative_remove": "artifact_id"
+  },
+  "event": {
+    "file": "event",
+    "selector": "",
+    "version": "0.2.0",
+    "negative_remove": "schema_version"
+  },
+  "finding-0.2": {
+    "file": "detection-result",
+    "selector": "$defs.finding",
+    "version": "0.2.0",
+    "negative_remove": "rule_id"
+  },
+  "finding": {
+    "file": "finding",
+    "selector": "",
+    "version": "0.3.0",
+    "negative_remove": "schema_version"
+  },
+  "detection-result": {
+    "file": "detection-result",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "engine"
+  },
+  "correlation-case": {
+    "file": "correlation-case",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "correlation-result": {
+    "file": "correlation-result",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "attack-mapping": {
+    "file": "attack-mapping",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "re-analysis": {
+    "file": "re-analysis",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "case": {
+    "file": "case",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "evidence-record": {
+    "file": "evidence-record",
+    "selector": "",
+    "version": "0.2.0",
+    "negative_remove": "evidence_id"
+  },
+  "forensic-case-manifest": {
+    "file": "forensic-case-manifest",
+    "selector": "",
+    "version": "0.2.0",
+    "negative_remove": "schema_version"
+  },
+  "timeline": {
+    "file": "timeline",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "report": {
+    "file": "report",
+    "selector": "",
+    "version": "0.2.0",
+    "negative_remove": "schema_version"
+  },
+  "report-manifest": {
+    "file": "report-manifest",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  },
+  "memory-observation": {
+    "file": "memory-observation",
+    "selector": "",
+    "version": "0.1.0",
+    "negative_remove": "schema_version"
+  }
+}

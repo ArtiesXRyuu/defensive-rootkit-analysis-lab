@@ -1,0 +1,882 @@
+{
+  "candidate": "9fd278a39a432492d3ef0100452d883d74692925",
+  "latest_observed_run_id": 46841947654,
+  "latest_run_for_candidate": null,
+  "candidate_status": "NOT VERIFIED",
+  "observed_runs": [
+    {
+      "id": 46841431649,
+      "commit": "bcfdad4399ebbfa23523219923f0531ce3dd6459",
+      "workflow": "Defensive laboratory validation",
+      "url": "https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46841431649",
+      "status": "completed",
+      "jobs": [
+        {
+          "id": 143322759039,
+          "name": "native-python (windows-2025-vs2026, msvc, Debug)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Windows Server 2025 VS2026",
+          "failed_steps": [
+            "Windows local tests"
+          ],
+          "native": {
+            "passed": 25,
+            "failed": 0,
+            "skipped": 0,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Passed"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 77,
+            "failed": 2,
+            "skipped": 0,
+            "errors": 23,
+            "subtests": 89,
+            "seconds": 13.1
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Fixture root rejected in hosted environment",
+          "python": "3.12.10",
+          "compiler": "MSVC 19.52.37029.0"
+        },
+        {
+          "id": 143322759298,
+          "name": "native-python (ubuntu-24.04, g++, Debug)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [
+            "Linux local tests"
+          ],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Bash CRLF syntax error",
+          "python": "3.12.16",
+          "compiler": "GNU 13.3.0"
+        },
+        {
+          "id": 143322759423,
+          "name": "native-python (windows-2025-vs2026, msvc, Release)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Windows Server 2025 VS2026",
+          "failed_steps": [
+            "Windows local tests"
+          ],
+          "native": {
+            "passed": 25,
+            "failed": 0,
+            "skipped": 0,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Passed"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 77,
+            "failed": 3,
+            "skipped": 0,
+            "errors": 23,
+            "subtests": 88,
+            "seconds": 12.94
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Fixture root rejected in hosted environment",
+          "python": "3.12.10",
+          "compiler": "MSVC 19.52.37029.0"
+        },
+        {
+          "id": 143322759450,
+          "name": "native-python (ubuntu-24.04, clang++, Release)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [
+            "Linux local tests"
+          ],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Bash CRLF syntax error",
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143322759557,
+          "name": "native-python (ubuntu-24.04, clang++, Debug)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [
+            "Linux local tests"
+          ],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Bash CRLF syntax error",
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143322759632,
+          "name": "native-python (ubuntu-24.04, clang++, Sanitized)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [
+            "Linux local tests"
+          ],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Bash CRLF syntax error",
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143322759752,
+          "name": "native-python (ubuntu-24.04, g++, Release)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [
+            "Linux local tests"
+          ],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Bash CRLF syntax error",
+          "python": "3.12.16",
+          "compiler": "GNU 13.3.0"
+        }
+      ]
+    },
+    {
+      "id": 46841744342,
+      "commit": "86c0d5f71da4f23a7a8e655090a00580a637b3d4",
+      "workflow": "Defensive laboratory validation",
+      "url": "https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46841744342",
+      "status": "completed",
+      "jobs": [
+        {
+          "id": 143323847675,
+          "name": "native-python (ubuntu-24.04, g++, Release)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 36.81
+          },
+          "demo_cli_invocations": 31,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "GNU 13.3.0"
+        },
+        {
+          "id": 143323847826,
+          "name": "native-python (ubuntu-24.04, clang++, Sanitized)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143323847890,
+          "name": "native-python (windows-2025-vs2026, msvc, Debug)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Windows Server 2025 VS2026",
+          "failed_steps": [
+            "Windows local tests"
+          ],
+          "native": {
+            "passed": 25,
+            "failed": 0,
+            "skipped": 0,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Passed"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 77,
+            "failed": 2,
+            "skipped": 0,
+            "errors": 23,
+            "subtests": 89,
+            "seconds": 10.69
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Fixture root rejected in hosted environment",
+          "python": "3.12.10",
+          "compiler": "MSVC 19.52.37029.0"
+        },
+        {
+          "id": 143323847935,
+          "name": "native-python (ubuntu-24.04, clang++, Debug)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 32.17
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143323848030,
+          "name": "native-python (ubuntu-24.04, g++, Debug)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 27.24
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "GNU 13.3.0"
+        },
+        {
+          "id": 143323848228,
+          "name": "native-python (ubuntu-24.04, clang++, Release)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 28.03
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143323848581,
+          "name": "native-python (windows-2025-vs2026, msvc, Release)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Windows Server 2025 VS2026",
+          "failed_steps": [
+            "Windows local tests"
+          ],
+          "native": {
+            "passed": 25,
+            "failed": 0,
+            "skipped": 0,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Passed"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 77,
+            "failed": 3,
+            "skipped": 0,
+            "errors": 23,
+            "subtests": 88,
+            "seconds": 8.46
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Fixture root rejected in hosted environment",
+          "python": "3.12.10",
+          "compiler": "MSVC 19.52.37029.0"
+        }
+      ]
+    },
+    {
+      "id": 46841947654,
+      "commit": "17259a9c337a75870bd553128c9be67fa9527d6f",
+      "workflow": "Defensive laboratory validation",
+      "url": "https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46841947654",
+      "status": "completed",
+      "jobs": [
+        {
+          "id": 143324516670,
+          "name": "native-python (windows-2025-vs2026, msvc, Release)",
+          "status": "completed",
+          "conclusion": "failure",
+          "platform": "Windows Server 2025 VS2026",
+          "failed_steps": [
+            "Windows local tests"
+          ],
+          "native": {
+            "passed": 9,
+            "failed": 16,
+            "skipped": 0,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Failed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Failed"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Failed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": "Fixture root rejected in hosted environment",
+          "python": "3.12.10",
+          "compiler": "MSVC 19.52.37029.0"
+        },
+        {
+          "id": 143324517084,
+          "name": "native-python (ubuntu-24.04, g++, Debug)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 28.15
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "GNU 13.3.0"
+        },
+        {
+          "id": 143324517135,
+          "name": "native-python (ubuntu-24.04, clang++, Debug)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 27.45
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143324517162,
+          "name": "native-python (ubuntu-24.04, clang++, Release)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 27.24
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        },
+        {
+          "id": 143324517163,
+          "name": "native-python (windows-2025-vs2026, msvc, Debug)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Windows Server 2025 VS2026",
+          "failed_steps": [],
+          "native": {
+            "passed": 25,
+            "failed": 0,
+            "skipped": 0,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Passed"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 102,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "subtests": 133,
+            "seconds": 50.52
+          },
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.10",
+          "compiler": "MSVC 19.52.37029.0"
+        },
+        {
+          "id": 143324517220,
+          "name": "native-python (ubuntu-24.04, g++, Release)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": {
+            "passed": 101,
+            "failed": 0,
+            "skipped": 1,
+            "errors": 0,
+            "subtests": 132,
+            "seconds": 38.18
+          },
+          "demo_cli_invocations": 31,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "GNU 13.3.0"
+        },
+        {
+          "id": 143324517420,
+          "name": "native-python (ubuntu-24.04, clang++, Sanitized)",
+          "status": "completed",
+          "conclusion": "success",
+          "platform": "Ubuntu 24.04 x64",
+          "failed_steps": [],
+          "native": {
+            "passed": 23,
+            "failed": 0,
+            "skipped": 2,
+            "links": [
+              {
+                "test": "static-symlink",
+                "result": "Passed"
+              },
+              {
+                "test": "static-junction",
+                "result": "Skipped"
+              },
+              {
+                "test": "static-hardlink",
+                "result": "Passed"
+              }
+            ]
+          },
+          "pytest": null,
+          "demo_cli_invocations": null,
+          "dependency_install": "success",
+          "report_link_probe": null,
+          "os_network": null,
+          "reason": null,
+          "python": "3.12.16",
+          "compiler": "Clang 18.1.3"
+        }
+      ]
+    }
+  ],
+  "latest_trigger_attempt": "Draft PR #1 was updated after enabling edited and synchronize triggers. No run was returned for current PR head or merge SHA."
+}

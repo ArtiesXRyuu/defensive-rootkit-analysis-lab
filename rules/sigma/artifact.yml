@@ -1,0 +1,14 @@
+title: Classroom artifact condition
+id: 018ed985-6f6a-4adc-9fbf-1c3cd48da002
+status: test
+description: Observes a designated artifact change.
+author: Defensive Lab Educational Project
+logsource:
+  product: defensive_lab
+  category: file_event
+detection:
+  sel_change:
+    event_type: file_modified
+    artifact_id: artifact-1111111111111111111111111111111111111111111111111111111111111111
+  condition: sel_change
+level: informational
