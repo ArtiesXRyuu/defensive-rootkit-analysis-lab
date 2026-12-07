@@ -1,6 +1,6 @@
 # Defensive Rootkit & Reverse Engineering Lab
 
-An offline educational laboratory that traces benign file and synthetic endpoint observations into verified forensic reports. A C++17 core reads bounded metadata and PE structures. Python validates native output, evaluates synthetic detection rules, and links findings to evidence. The historical academic project provided the motivation. The current code and academic presentation were developed independently inside the defensive workspace.
+An offline educational lab for static file analysis, integrity verification and forensic reporting. A bounded C++17 reader extracts file and PE metadata; Python validates the results, evaluates detection rules against approved benign and synthetic inputs, and connects findings to evidence. The earlier academic project motivated this separate defensive implementation.
 
 ## Status
 
@@ -56,16 +56,16 @@ The 39-case classroom holdout separates YARA-X file, Sigma event and correlation
 
 [Clean demo summary](evidence/demo/demo-summary.md) · [Demo report](evidence/demo/report.html) · [Verified RE](docs/reverse-engineering-report.md) · [Part 10 evaluation](docs/evaluation.md)
 
-## Documents, licensing and roadmap
+## Documentation and project history
 
 [Academic presentation](education/presentation/README.md) · [Interview preparation](docs/interview.md) · [CV wording](docs/cv-project-summary.md) · [Claim and evidence matrix](docs/claim-evidence-matrix.md) · [References and third-party notices](docs/references.md) · [Release readiness](docs/release-readiness.md)
 
-The owner approved MIT on 2026-12-02 for original project material; publication remains a separate decision. Confirm distribution terms and notices in the dependency inventory for any proposed publication. [Part 11 documentation acceptance](evidence/demo/acceptance.md) passed. Part 12 private source delivery is complete; final publication remains a separate decision.
+[Part 11 documentation acceptance](evidence/demo/acceptance.md) passed. See the dependency inventory and license scope for distribution terms.
 
 
 ## Private project delivery
 
-Application 0.1.0 remains unreleased. All three delivery and remediation PRs are merged into the private repository's `main` branch. Read [release notes](docs/release-notes.md), [current validation status](docs/release-readiness.md), the [project handover](docs/project-handover.md), and the preserved [historical Part 12 receipt](evidence/release/final-status.md).
+For the historical delivery record, read [release notes](docs/release-notes.md), [current validation status](docs/release-readiness.md), the [project handover](docs/project-handover.md), and the preserved [historical Part 12 receipt](evidence/release/final-status.md).
 
 ## License
 

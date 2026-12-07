@@ -36,11 +36,11 @@ Sınır kontrollü C++17 dosya okuyucusunu Python şema doğrulaması, YARA-X/Si
 
 **English**
 
-An offline defensive engineering study connecting bounded PE metadata, synthetic endpoint observations and reproducible forensic reports. GitHub Actions is configured and checked locally. Hosted execution and Linux runtime validation are pending.
+An offline defensive engineering study connecting bounded PE metadata, synthetic endpoint observations and reproducible forensic reports. Hosted Windows tests and the installed demo passed; hosted Linux core tests passed, but mandatory OS-level network isolation remains unverified.
 
 **Türkçe**
 
-Sınır kontrollü PE üst verisini, sentetik uç nokta gözlemlerini ve tekrar üretilebilir adli raporları birleştiren çevrimdışı savunma mühendisliği çalışması. GitHub Actions yapılandırması yerel olarak denetlendi. Uzak çalıştırma ve Linux doğrulaması bekliyor.
+Sınır kontrollü PE üst verisini, sentetik uç nokta gözlemlerini ve tekrar üretilebilir adli raporları birleştiren çevrimdışı savunma mühendisliği çalışması. GitHub Actions üzerinde Windows testleri ve kurulu uygulama demosu geçti. Linux çekirdek testleri geçti; zorunlu işletim sistemi düzeyinde ağ izolasyonu henüz doğrulanmadı.
 
 ## Portfolio summary
 
