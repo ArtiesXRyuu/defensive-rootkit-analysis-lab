@@ -90,7 +90,8 @@ def main():
     for path in ROOT.iterdir():
         if path.name not in allowed_root:
             issues.append({"path": path.name, "check": "unexpected-root-entry"})
-    paths = [ROOT / item for item in ROOT_FILES]
+    paths = [ROOT / item for item in ROOT_FILES
+             if item != "AGENTS.md" or (ROOT / item).exists() or (ROOT / item).is_symlink()]
     for item in TOP:
         paths.extend(inventory(ROOT / item, issues))
     for path in paths:

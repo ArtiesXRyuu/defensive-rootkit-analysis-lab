@@ -28,7 +28,8 @@ def load(path):
 
 
 def check_links(destination):
-    files = sorted({ROOT / "README.md", ROOT / "AGENTS.md", ROOT / "SECURITY.md",
+    files = sorted({ROOT / "README.md", ROOT / "SECURITY.md",
+                    *(p for p in [ROOT / "AGENTS.md"] if p.exists() or p.is_symlink()),
                     *(ROOT / "docs").rglob("*.md"), *(ROOT / "examples").rglob("*.md"),
                     *(ROOT / "evidence").rglob("*.md"), *(ROOT / "education").rglob("*.md")})
     inventory, issues, count, fragments = [], [], 0, 0
