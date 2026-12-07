@@ -2,7 +2,7 @@
 
 ## Scope and commands
 
-The telemetry module accepts only explicitly synthetic, authorized project fixture records. Use the existing dedicated local temporary fixture root from [Part 04](file-integrity.md). The existing Part 04 reader opens inputs through the pinned native helper with read-only and path controls, an eight-second per-helper deadline, and no fallback file access. CLI arguments name individual files. Output is one UTF-8 JSON document on stdout. Use a separate output location if retaining results. The launcher Python version and project package version remain 3.12.14 (Codex bundle) and 0.1.0, respectively.
+The telemetry module accepts only explicitly synthetic, authorized project fixture records. Use the existing dedicated local temporary fixture root from [Part 04](file-integrity.md). The existing Part 04 reader opens inputs through the pinned native helper with read-only and path controls, an eight-second per-helper deadline, and no fallback file access. CLI arguments name individual files. Output is one UTF-8 JSON document on stdout. Use a separate output location if retaining results. The launcher Python version and project package version remain 3.12.14 (recorded bundled interpreter; see [dependencies](dependencies.md)) and 0.1.0, respectively.
 
 ```text
 python -m defensive_lab events-normalize --fixture-root <local-root> --file normal.jsonl --format jsonl

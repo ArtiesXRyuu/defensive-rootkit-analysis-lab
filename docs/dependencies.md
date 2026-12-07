@@ -1,6 +1,6 @@
 # Part 06 verified dependencies
 
-The test environment uses a project-local Windows x64 venv in ignored `build/part06/venv`. The base executable is the Codex-bundled CPython 3.12.14 (AMD64, 64 bit, pip 26.2.2). The venv seeded pip 25.0.1. CPython 3.13 and an independent CPython installation were not exercised.
+The test environment uses a project-local Windows x64 venv in ignored `build/part06/venv`. The base executable is the bundled CPython 3.12.14 (Codex distribution) (AMD64, 64 bit, pip 26.2.2). The venv seeded pip 25.0.1. CPython 3.13 and an independent CPython installation were not exercised.
 
 | Package | Verified release and wheel | Upstream and provenance |
 |---|---|---|

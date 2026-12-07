@@ -1,6 +1,6 @@
 # Technical interview preparation
 
-Describe the project as AI-assisted development. Discuss the design decisions you can explain, the trade-offs you reviewed, and the test evidence you can reproduce. Attribute implementation and validation work accurately.
+This guide covers architecture, design trade-offs, reproducible test evidence and the limits of the recorded validation. AI-assisted implementation and individual contributions are distinct.
 
 ## C++ systems programming
 

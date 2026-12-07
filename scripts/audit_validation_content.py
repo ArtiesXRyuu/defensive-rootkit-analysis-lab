@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/part10"
 TOP = (".github", "docs", "education", "evidence", "examples", "fixtures", "native",
        "requirements", "rules", "schemas", "scripts", "src", "tests")
-ROOT_FILES = (".gitattributes", "CHANGELOG.md", ".gitignore", "AGENTS.md", "CMakeLists.txt", "README.md", "SECURITY.md", "pyproject.toml", "LICENSE", "LICENSE-SCOPE.md")
+ROOT_FILES = (".gitattributes", "CHANGELOG.md", ".gitignore", "CMakeLists.txt", "README.md", "SECURITY.md", "pyproject.toml", "LICENSE", "LICENSE-SCOPE.md")
 FORMATS = frozenset((".cmake", ".cpp", ".csv", ".hpp", ".html", ".java", ".json", ".jsonl", ".lock",
                       ".md", ".ps1", ".py", ".sh", ".svg", ".txt", ".xml", ".yar", ".yml"))
 PUBLICATION_EXPORTS = {
@@ -90,8 +90,7 @@ def main():
     for path in ROOT.iterdir():
         if path.name not in allowed_root:
             issues.append({"path": path.name, "check": "unexpected-root-entry"})
-    paths = [ROOT / item for item in ROOT_FILES
-             if item != "AGENTS.md" or (ROOT / item).exists() or (ROOT / item).is_symlink()]
+    paths = [ROOT / item for item in ROOT_FILES]
     for item in TOP:
         paths.extend(inventory(ROOT / item, issues))
     for path in paths:

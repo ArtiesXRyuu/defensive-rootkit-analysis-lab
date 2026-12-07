@@ -23,12 +23,12 @@ Use [installation](installation.md), the [CLI guide](usage.md) and the [clean de
 
 The [evaluation](evaluation.md) contains test results, historical holdout and timing scope. Platform hashes, dependencies and licensing are present in the [inventory](dependencies.md). CI uses pinned actions and sanitized artifacts. [Workflow](../.github/workflows/ci.yml) · [Release checklist](release-checklist.md) · [Historical release evidence](../evidence/release/final-status.md)
 
-The [academic presentation](../education/presentation/README.md), [interview questions](interview.md) and [CV descriptions](cv-project-summary.md) cite actual evidence. The intended private repository and application version are documented in release records. The final release gate stays closed until mandatory validations and publication-specific approvals are available.
+The [academic presentation](../education/presentation/README.md), [interview questions](interview.md) and [CV descriptions](cv-project-summary.md) cite actual evidence. The historical private delivery and application version are documented in release records; the source repository is now public. The final release gate stays closed until mandatory validations and publication-specific approvals are available.
 
 
 ## Final delivery receipt — 2026-12-02
 
-The owner closed development and source delivery after completing all twelve Parts. The repository remains PRIVATE, application version 0.1.0. The following merge commits are verified in `main`:
+The owner closed development and source delivery after completing all twelve Parts. At that delivery the repository was PRIVATE, application version 0.1.0. The following merge commits are verified in `main`:
 
 | PR | Merge commit | Scope |
 | --- | --- | --- |
@@ -46,4 +46,4 @@ Do not weaken confinement or mark a blocked security control PASS. The remaining
 
 The [Part 12 receipt](../evidence/release/final-status.md), [repository receipt](../evidence/release/repository-state.json), [source inventory](../evidence/release/final-source-inventory.json), [CI history](../evidence/release/ci-results.json) and [artifact manifest](../evidence/release/artifact-manifest.json) are historical, source-bound evidence. Their older counts, PR states and SHAs are intentional. The [Cloud validation](../evidence/release/cloud-validation-2026-12-02.json) and [remediation follow-up](../evidence/release/cloud-remediation-followup-2026-12-02.json) record the later work. This handover and release readiness supersede their earlier status statements without altering original evidence.
 
-**Development and private delivery COMPLETE; mandatory acceptance BLOCKED; final release CLOSED.** No final release, new license or public visibility is implied.
+**Development and private delivery COMPLETE; mandatory acceptance BLOCKED; final release CLOSED.** The later public visibility does not establish final release acceptance or expand the license.

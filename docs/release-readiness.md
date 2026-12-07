@@ -2,7 +2,7 @@
 
 ## Current status — 2026-12-02
 
-Development of Parts 01–12 and private GitHub source delivery are **COMPLETE** by the owner's closure decision. Application version **0.1.0** remains unreleased. The target v1.0.0 is not a certified release. **Final release gate: CLOSED.** All three PRs were merged; the delivered source snapshot is `3644a2e1642097ade4506a9c6c87f10ce9254b1d` (370 tracked files). The final Cloud branch `aeafdb5df11727e355381bbff50c752f8f07946e` had an identical tracked file tree. This is a delivery record, not a claim that all mandatory checks passed.
+Development of Parts 01–12 and private GitHub source delivery are **COMPLETE** by the owner's closure decision. The source repository is now public. Application version **0.1.0** remains unreleased. The target v1.0.0 is not a certified release. **Final release gate: CLOSED.** All three PRs were merged; the delivered source snapshot is `3644a2e1642097ade4506a9c6c87f10ce9254b1d` (370 tracked files). The final Cloud branch `aeafdb5df11727e355381bbff50c752f8f07946e` had an identical tracked file tree. This is a delivery record, not a claim that all mandatory checks passed.
 
 Latest completed hosted validation at this review: [46942756267](https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46942756267), PR #3 head `aeafdb5df11727e355381bbff50c752f8f07946e`. It completed **6/7 jobs**. No separate run for the merge SHA had been observed at the review. Subsequent documentation-only changes do not create new runtime evidence.
 
