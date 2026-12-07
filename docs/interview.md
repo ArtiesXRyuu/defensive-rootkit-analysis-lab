@@ -70,7 +70,7 @@ Define stable command-line categories and preserve observable failure distinctio
 
 ### 16. What makes timeout supervision effective?
 
-Use an absolute deadline and clean up the supervised process tree. The 30-second cap was verified on Windows with a Job Object. Linux process-group execution is pending. [Implementation and evidence](architecture.md)
+Use an absolute deadline and clean up the supervised process tree. The 30-second cap was verified on Windows with a Job Object. A later Cloud POSIX process-group cleanup probe passed; full Linux acceptance remains open. See [release readiness](release-readiness.md). [Implementation and evidence](architecture.md)
 
 ### 17. How do you test deterministic serialization?
 

@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/part10"
 TOP = (".github", "docs", "education", "evidence", "examples", "fixtures", "native",
        "requirements", "rules", "schemas", "scripts", "src", "tests")
-ROOT_FILES = (".gitattributes", "CHANGELOG.md", ".gitignore", "AGENTS.md", "CMakeLists.txt", "README.md", "SECURITY.md", "pyproject.toml")
+ROOT_FILES = (".gitattributes", "CHANGELOG.md", ".gitignore", "AGENTS.md", "CMakeLists.txt", "README.md", "SECURITY.md", "pyproject.toml", "LICENSE", "LICENSE-SCOPE.md")
 FORMATS = frozenset((".cmake", ".cpp", ".csv", ".hpp", ".html", ".java", ".json", ".jsonl", ".lock",
                       ".md", ".ps1", ".py", ".sh", ".svg", ".txt", ".xml", ".yar", ".yml"))
 PUBLICATION_EXPORTS = {
@@ -96,7 +96,7 @@ def main():
     for path in paths:
         key = path.relative_to(ROOT).as_posix()
         info = inspect(path)
-        if (key not in (".gitignore", ".gitattributes") and path.suffix not in FORMATS and key != "pyproject.toml"
+        if (key not in (".gitignore", ".gitattributes", "LICENSE") and path.suffix not in FORMATS and key != "pyproject.toml"
                 and key not in PUBLICATION_EXPORTS and key not in PUBLICATION_SOURCE) or (
                 not stat.S_ISREG(info.st_mode) or info.st_nlink != 1 or info.st_size > 2_097_152):
             issues.append({"path": key, "check": "file-type-link-count-or-size"})
