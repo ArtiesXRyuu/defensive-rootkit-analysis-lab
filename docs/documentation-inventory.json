@@ -1,16 +1,5 @@
 [
   {
-    "path": "AGENTS.md",
-    "purpose": "Laboratory instructions",
-    "relevance": "current reference",
-    "cli_references": [],
-    "version_references": [],
-    "schema_references": [],
-    "test_evidence": [],
-    "outdated_or_missing": "See Part 11 audit notes for scoped exceptions",
-    "required_update": "Update when contract or observed status changes"
-  },
-  {
     "path": "docs/adr/ADR-001-hybrid-architecture.md",
     "purpose": "ADR-001 — Hybrid C++ and Python architecture",
     "relevance": "current reference",

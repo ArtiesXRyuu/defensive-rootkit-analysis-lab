@@ -4,7 +4,7 @@ An offline educational lab for static file analysis, integrity verification and 
 
 ## Status
 
-**Development and private GitHub delivery: COMPLETE (Parts 01–12, 2026-12-02).** Application version 0.1.0 is merged into `main`; PRs #1–#3 are merged. The delivered source snapshot is `3644a2e1642097ade4506a9c6c87f10ce9254b1d` (370 tracked files).
+**Development and historical private GitHub delivery: COMPLETE (Parts 01–12, 2026-12-02).** Application version 0.1.0 is merged into `main`; PRs #1–#3 are merged. The delivered source snapshot is `3644a2e1642097ade4506a9c6c87f10ce9254b1d` (370 tracked files).
 
 Hosted Windows MSVC Debug and Release and Ubuntu 24.04 GCC/Clang core tests, installed demos and Clang ASan/UBSan have passed. The latest completed hosted run [46942756267](https://github.com/ArtiesXRyuu/defensive-rootkit-analysis-lab/actions/runs/46942756267) tested `aeafdb5df11727e355381bbff50c752f8f07946e`, whose file tree matched the delivered merge snapshot: 6/7 matrix jobs passed. Ubuntu GCC Release passed application tests and the demo but failed the mandatory OS-level network-isolation probe because an unprivileged network namespace was unavailable. Hosted real link tests and Cloud POSIX process cleanup passed; local Windows symlink creation remained blocked. Full mandatory acceptance (S02/V01/V02/L02) has not been granted. V03 retains its historical synthetic holdout PASS. **Final release gate: CLOSED.** No v1.0.0 release is published. See [current readiness](docs/release-readiness.md) for scope and limitations.
 
@@ -63,9 +63,9 @@ The 39-case classroom holdout separates YARA-X file, Sigma event and correlation
 [Part 11 documentation acceptance](evidence/demo/acceptance.md) passed. See the dependency inventory and license scope for distribution terms.
 
 
-## Private project delivery
+## Project delivery and publication status
 
-For the historical delivery record, read [release notes](docs/release-notes.md), [current validation status](docs/release-readiness.md), the [project handover](docs/project-handover.md), and the preserved [historical Part 12 receipt](evidence/release/final-status.md).
+The source repository is now public; mandatory acceptance and stable release remain closed. For the historical delivery record, read [release notes](docs/release-notes.md), [current validation status](docs/release-readiness.md), the [project handover](docs/project-handover.md), and the preserved [historical Part 12 receipt](evidence/release/final-status.md).
 
 ## License
 

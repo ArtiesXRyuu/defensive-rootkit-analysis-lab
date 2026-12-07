@@ -6,7 +6,7 @@ The first two sections below record the original Part 01 and Part 10 environment
 
 Windows 11 Pro 26H2 x64, build 26300. Visual Studio CMake and CTest 4.3.1-msvc1, MSVC 19.52.37029 and Windows SDK 10.0.26100.0. CMake 3.20 is the declared floor. Only 4.3.1-msvc1 with Visual Studio 18 2026 was exercised. Ubuntu 24.04 and the declared minimum remain unverified.
 
-Codex-bundled Python 3.12.14 supports the local checks. Prior discovery found pip 26.2.2 and Git 2.53.0.windows.2. Independent Python and Python 3.13 remain unverified. pytest and jsonschema are unavailable. Use unittest and json for Part 01. The build backend requires setuptools when packaging. Wheel installation remains unverified.
+The recorded bundled Python 3.12.14 (see [dependencies](dependencies.md)) supports the local checks. Prior discovery found pip 26.2.2 and Git 2.53.0.windows.2. Independent Python and Python 3.13 remain unverified. pytest and jsonschema are unavailable. Use unittest and json for Part 01. The build backend requires setuptools when packaging. Wheel installation remains unverified.
 
 Future candidates include pytest, JSON Schema Draft 2020-12, YARA-X 1.25.0 or YARA 4.6.0, Sigma with pySigma, ATT&CK v20.1, Ghidra 12.2 and optional Volatility 3 2.28.2. Verify licenses and platform compatibility before adoption, lock direct and transitive packages with hashes and keep rule revisions separately pinned. These candidates have no project runtime pins.
 

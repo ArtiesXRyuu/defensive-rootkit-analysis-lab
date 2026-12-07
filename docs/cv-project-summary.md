@@ -1,6 +1,6 @@
-# CV and portfolio wording
+# Technical portfolio summary
 
-Use only wording that reflects the responsibilities you can substantiate. Adapt the first-person ownership statements to your actual role.
+These project descriptions summarize implemented capabilities and recorded validation. Development included AI-assisted implementation; individual contributions and reproduced results are distinct from the project's overall scope.
 
 ## Title
 
@@ -16,11 +16,11 @@ Savunma Amaçlı Rootkit ve Tersine Mühendislik Laboratuvarı
 
 **English**
 
-Worked on an AI-assisted offline C++17/Python lab for static PE analysis, SHA-256 integrity and synthetic evidence correlation. Verified the Windows classroom workflow through a clean install and reproducible forensic reports.
+Offline C++17/Python lab for static PE analysis, SHA-256 integrity and synthetic evidence correlation. The recorded Windows classroom workflow includes a clean install and reproducible forensic reports.
 
 **Türkçe**
 
-Statik PE incelemesi, SHA-256 bütünlük doğrulaması ve sentetik kanıt korelasyonu için yapay zekâ destekli çevrimdışı bir C++17/Python laboratuvarı geliştirme çalışmasına katıldım. Windows akışını temiz kurulum ve tekrar üretilebilir adli raporlarla doğruladım.
+Statik PE incelemesi, SHA-256 bütünlük doğrulaması ve sentetik kanıt korelasyonu için çevrimdışı C++17/Python laboratuvarı. Kayıtlı Windows doğrulaması temiz kurulum ve tekrar üretilebilir adli raporları kapsar.
 
 ## Expanded CV description
 

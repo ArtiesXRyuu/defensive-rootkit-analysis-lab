@@ -46,7 +46,7 @@ Part 10 backlog additions: verify the new bridge on Ubuntu and validate its nati
 
 ## Part 05
 
-Set PYTHONPATH to src and use the Codex-bundled Python 3.12.14 with -B -m unittest discover -s tests/unit -v. The three Part 05 suites exercise encoding, canonical output, duplicate IDs, malformed input and limits; lifecycles, parent resolution and independent snapshot outcomes; and the actual CLI with unchanged-input evidence. The pure normalization test denies socket and subprocess use. New CLI tests use the same confined fixture reader as Part 04.
+Set PYTHONPATH to src and use the recorded bundled Python 3.12.14 (see [dependencies](dependencies.md)) with -B -m unittest discover -s tests/unit -v. The three Part 05 suites exercise encoding, canonical output, duplicate IDs, malformed input and limits; lifecycles, parent resolution and independent snapshot outcomes; and the actual CLI with unchanged-input evidence. The pure normalization test denies socket and subprocess use. New CLI tests use the same confined fixture reader as Part 04.
 
 Reuse the unchanged native Debug and Release outputs from build/part04. Run CTest on both configurations and keep evidence in build/part05. The Part 10 backlog continues to track S02 link objects, Linux GCC/Clang and sanitizers, CMake 3.20, full schema validation, independent Python and wheel checks, full application deadlines, dependency security scanning, and the Part 12 prepublication history audit.
 
